@@ -1,93 +1,135 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="default">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact & Support | Ayengee Labs</title>
-  <meta name="description" content="Technical support, developer inquiries, and Google Play Console verification contact for Ayengee Labs.">
+  <title>Contact &amp; Support | Ayengee Labs</title>
+  <meta name="description" content="Technical support, custom Android &amp; AI project inquiries, and registered office details for Ayengee Labs in Nagpur, Maharashtra, India.">
+  <meta name="theme-color" content="#0B0D13">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/logo-32.png">
+  <link rel="apple-touch-icon" sizes="128x128" href="/assets/brand/logo-128.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:title" content="Contact &amp; Support | Ayengee Labs">
+  <meta property="og:image" content="https://ayengeelabs.github.io/assets/brand/logo-512.png">
+  <script>
+    (function(){try{document.documentElement.setAttribute('data-theme',localStorage.getItem('ayengee-theme')||'default');}catch(e){}})();
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/brand/theme.css">
 </head>
-<body class="bg-[#0B0D13] text-gray-200 min-h-screen flex flex-col font-sans selection:bg-violet-500 selection:text-white">
+<body class="min-h-screen flex flex-col font-sans">
   <!-- Header -->
-  <header class="border-b border-gray-800/80 px-6 py-4 flex justify-between items-center max-w-6xl w-full mx-auto">
-    <div class="flex items-center space-x-3">
-      <a href="/" class="text-xl font-bold tracking-tight text-white hover:opacity-90 transition">
-        AYENGEE<span class="text-violet-500">LABS</span>
+  <header class="themed-header sticky top-0 z-40 border-b px-4 sm:px-6 py-3.5">
+    <div class="max-w-6xl w-full mx-auto flex items-center justify-between gap-3">
+      <a href="/" class="inline-flex items-center gap-2.5 hover:opacity-90 transition flex-shrink-0">
+        <span class="brand-logo-wrap">
+          <img src="/assets/brand/logo-64.png" alt="Ayengee Labs logo" width="32" height="32" class="w-8 h-8 object-contain">
+        </span>
+        <span class="text-lg sm:text-xl font-bold tracking-tight text-t-primary">AYENGEE<span class="text-brand">LABS</span></span>
       </a>
+      <div class="flex items-center gap-3 sm:gap-5">
+        <nav class="hidden sm:flex items-center gap-5 text-sm font-medium">
+          <a href="/#apps" class="themed-nav-link">Products</a>
+          <a href="/#services" class="themed-nav-link">Services</a>
+          <a href="/contact.html" class="themed-nav-link is-active">Contact</a>
+        </nav>
+        <div data-theme-switcher></div>
+      </div>
     </div>
-    <nav class="space-x-6 text-sm text-gray-400">
-      <a href="/#apps" class="hover:text-white transition">Apps</a>
-      <a href="/contact.html" class="text-white">Contact & Support</a>
-    </nav>
   </header>
 
   <!-- Main Content -->
-  <main class="flex-grow max-w-3xl w-full mx-auto px-6 py-16">
+  <main class="flex-grow max-w-3xl w-full mx-auto px-4 sm:px-6 py-12 sm:py-16">
     <div class="mb-10">
-      <a href="/" class="text-xs text-violet-400 hover:underline">&larr; Back to Home</a>
-      <h1 class="text-3xl sm:text-4xl font-extrabold text-white mt-3">Developer & Technical Support</h1>
-      <p class="text-gray-400 mt-3 text-base">
-        Ayengee Labs is committed to providing prompt user support, security vulnerability reporting, and verified developer contact for our Google Play products.
+      <a href="/" class="text-xs text-brand-link hover:underline">&larr; Back to Home</a>
+      <div class="flex items-center gap-4 mt-4">
+        <span class="brand-logo-wrap-lg" style="padding: 6px; border-radius: 16px;">
+          <img src="/assets/brand/logo-128.png" alt="Ayengee Labs" width="52" height="52" class="w-12 h-12 sm:w-14 sm:h-14 object-contain">
+        </span>
+        <div>
+          <h1 class="text-2xl sm:text-4xl font-extrabold text-t-primary tracking-tight">Developer &amp; Technical Support</h1>
+          <p class="text-xs font-mono text-t-muted mt-1">Ayengee Labs &bull; Nagpur, Maharashtra, India</p>
+        </div>
+      </div>
+      <p class="text-t-secondary mt-4 text-sm sm:text-base leading-relaxed">
+        Reach out for product support, bug reports, security disclosures, Play Console verification, or custom native Android and applied AI engineering engagements.
       </p>
     </div>
 
     <!-- Contact Cards -->
     <div class="space-y-6">
       <!-- User Support -->
-      <div class="p-6 bg-[#121620] border border-gray-800 rounded-2xl">
-        <h2 class="text-lg font-bold text-white mb-2">Technical Support & User Inquiries</h2>
-        <p class="text-sm text-gray-400 mb-4">
-          For technical issues, bug reports, feature requests, or data privacy questions regarding Pomo-One, Telepath, FortressFi, or Eduplay:
+      <div class="themed-card rounded-2xl p-6">
+        <h2 class="text-lg font-bold text-t-primary mb-2">Technical Support &amp; User Inquiries</h2>
+        <p class="text-sm text-t-secondary mb-4 leading-relaxed">
+          For technical issues, bug reports, feature requests, or data privacy questions regarding Pomo-One, Telepath, FortressFi, Fitrep, myca, or Eduplay:
         </p>
         <div class="flex flex-wrap items-center gap-4">
-          <a href="mailto:support.ayengee@gmail.com" class="px-5 py-2.5 bg-violet-600 hover:bg-violet-500 text-white text-sm font-medium rounded-xl transition inline-block">
+          <a href="mailto:support.ayengee@gmail.com" class="btn-brand px-5 py-2.5 text-sm font-semibold rounded-xl inline-block">
             Email Support &rarr;
           </a>
-          <span class="text-sm text-gray-300 font-mono">support.ayengee@gmail.com</span>
+          <span class="text-sm text-t-primary font-mono break-all">support.ayengee@gmail.com</span>
+        </div>
+      </div>
+
+      <!-- Custom Projects / Hire Us -->
+      <div class="themed-cta-banner rounded-2xl p-6">
+        <span class="pill-brand inline-block text-[10px] font-mono font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full mb-2">Hire Us</span>
+        <h2 class="text-lg font-bold text-t-primary mb-2">Custom Android Apps &amp; AI Systems</h2>
+        <p class="text-sm text-t-secondary mb-4 leading-relaxed">
+          Want Ayengee Labs to build a custom Kotlin/Compose Android app, on-device AI workflow, or token-optimized LLM pipeline? Share your requirements and timeline directly.
+        </p>
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="mailto:ayengee@gmail.com?subject=Custom%20Android%20App%20Inquiry" class="btn-brand px-5 py-2.5 text-sm font-semibold rounded-xl inline-block">
+            Inquire via Email &rarr;
+          </a>
+          <a href="/#services" class="btn-secondary px-5 py-2.5 text-sm font-semibold rounded-xl inline-block">
+            View Engineering Services
+          </a>
         </div>
       </div>
 
       <!-- Developer & B2B -->
-      <div class="p-6 bg-[#121620] border border-gray-800 rounded-2xl">
-        <h2 class="text-lg font-bold text-white mb-2">Developer & Business Inquiries</h2>
-        <p class="text-sm text-gray-400 mb-4">
-          For business development, enterprise inquiries, publisher communication, or developer relations:
+      <div class="themed-card rounded-2xl p-6">
+        <h2 class="text-lg font-bold text-t-primary mb-2">Developer &amp; Business Inquiries</h2>
+        <p class="text-sm text-t-secondary mb-4 leading-relaxed">
+          For business development, partnerships, publisher communication, or developer relations:
         </p>
         <div class="flex flex-wrap items-center gap-4">
-          <a href="mailto:ayengee@gmail.com" class="px-5 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-sm font-medium rounded-xl transition inline-block border border-gray-700">
+          <a href="mailto:ayengee@gmail.com" class="btn-secondary px-5 py-2.5 text-sm font-semibold rounded-xl inline-block">
             Developer Contact &rarr;
           </a>
-          <span class="text-sm text-gray-300 font-mono">ayengee@gmail.com</span>
+          <span class="text-sm text-t-primary font-mono break-all">ayengee@gmail.com</span>
         </div>
       </div>
 
       <!-- Google Play Info -->
-      <div class="p-6 bg-[#121620] border border-gray-800 rounded-2xl">
-        <h2 class="text-lg font-bold text-white mb-2">Google Play Store Developer Information</h2>
+      <div class="themed-card rounded-2xl p-6">
+        <h2 class="text-lg font-bold text-t-primary mb-2">Google Play Store Developer Information</h2>
         <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm mt-4">
           <div>
-            <dt class="text-gray-500 text-xs uppercase font-mono">Developer Entity</dt>
-            <dd class="text-white font-medium mt-1">Ayengee Labs</dd>
+            <dt class="text-t-muted text-xs uppercase font-mono">Developer Entity</dt>
+            <dd class="text-t-primary font-medium mt-1">Ayengee Labs</dd>
           </div>
           <div>
-            <dt class="text-gray-500 text-xs uppercase font-mono">Developer Account Type</dt>
-            <dd class="text-white font-medium mt-1">Google Play Console Registered</dd>
+            <dt class="text-t-muted text-xs uppercase font-mono">Account Status</dt>
+            <dd class="text-t-primary font-medium mt-1">Google Play Console Registered</dd>
           </div>
           <div>
-            <dt class="text-gray-500 text-xs uppercase font-mono">Support Response Window</dt>
-            <dd class="text-white font-medium mt-1">Within 24-48 business hours</dd>
+            <dt class="text-t-muted text-xs uppercase font-mono">Support Response Window</dt>
+            <dd class="text-t-primary font-medium mt-1">Within 24&ndash;48 business hours</dd>
           </div>
           <div>
-            <dt class="text-gray-500 text-xs uppercase font-mono">Public Repository</dt>
-            <dd class="text-violet-400 font-mono text-xs mt-1">
-              <a href="https://github.com/ayengeelabs/ayengeelabs.github.io" target="_blank" rel="noopener noreferrer" class="hover:underline">
+            <dt class="text-t-muted text-xs uppercase font-mono">Public Repository</dt>
+            <dd class="font-mono text-xs mt-1">
+              <a href="https://github.com/ayengeelabs/ayengeelabs.github.io" target="_blank" rel="noopener noreferrer" class="text-brand-link hover:underline">
                 ayengeelabs.github.io
               </a>
             </dd>
           </div>
-          <div class="sm:col-span-2 pt-2 border-t border-gray-800/60">
-            <dt class="text-gray-500 text-xs uppercase font-mono">Registered Office Address</dt>
-            <dd class="text-gray-300 font-medium mt-1 leading-relaxed">
+          <div class="sm:col-span-2 pt-3 border-t themed-divider">
+            <dt class="text-t-muted text-xs uppercase font-mono">Registered Office Address</dt>
+            <dd class="text-t-secondary font-medium mt-1 leading-relaxed">
               Creative Homes Sunshine, Bharatwara Gorewara Road, Near Ayansh Super Shop, Gorewada, Nagpur, Maharashtra, 440013
             </dd>
           </div>
@@ -95,18 +137,32 @@
       </div>
 
       <!-- Security Note -->
-      <div class="p-6 bg-[#121620] border border-gray-800 rounded-2xl">
-        <h2 class="text-lg font-bold text-white mb-2">Security & Privacy Architecture</h2>
-        <p class="text-sm text-gray-400 leading-relaxed">
-          Because our software implements local-first architectures with hardware-backed encryption, your notes and financial records are stored exclusively on your physical device or in your personal private Google Drive sandbox. We have zero central database custody over your notes.
+      <div class="themed-card rounded-2xl p-6">
+        <h2 class="text-lg font-bold text-t-primary mb-2">Security &amp; Privacy Architecture</h2>
+        <p class="text-sm text-t-secondary leading-relaxed">
+          Because our software implements local-first architectures with hardware-backed encryption (Android KeyStore &amp; 256-bit SQLCipher), your notes, focus logs, and financial records remain exclusively on your physical device or inside your personal encrypted Google Drive sandbox. We have zero central database custody over user data.
         </p>
       </div>
     </div>
   </main>
 
   <!-- Footer -->
-  <footer class="border-t border-gray-800/80 py-8 px-6 text-center text-xs text-gray-500">
-    <p>&copy; 2026 Ayengee Labs. All rights reserved.</p>
+  <footer class="themed-footer border-t py-8 px-4 sm:px-6 text-xs">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-2.5">
+        <span class="brand-logo-wrap" style="padding: 2px; border-radius: 7px;">
+          <img src="/assets/brand/logo-64.png" alt="Ayengee Labs" width="24" height="24" class="w-6 h-6 object-contain">
+        </span>
+        <span>&copy; 2026 Ayengee Labs. All rights reserved.</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="/#apps" class="themed-nav-link hover:underline">Products</a>
+        <a href="/#services" class="themed-nav-link hover:underline">Services</a>
+        <a href="https://github.com/ayengeelabs/ayengeelabs.github.io" target="_blank" rel="noopener noreferrer" class="themed-nav-link hover:underline">GitHub</a>
+      </div>
+    </div>
   </footer>
+
+  <script src="/assets/brand/theme.js"></script>
 </body>
 </html>

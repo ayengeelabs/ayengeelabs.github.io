@@ -1,66 +1,95 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="default">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>FortressFi | Ayengee Labs</title>
-  <meta name="description" content="FortressFi - Offline-first wealth tracking and biometric vault management for Android.">
+  <meta name="description" content="FortressFi - Offline-first personal, family, and business financial manager with SQLCipher encryption, biometric vault isolation, 170+ currencies, multilingual voice parsing, and receipt OCR.">
+  <meta name="theme-color" content="#0B0D13">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/logo-32.png">
+  <link rel="apple-touch-icon" sizes="128x128" href="/assets/brand/logo-128.png">
+  <meta property="og:title" content="FortressFi | Ayengee Labs">
+  <meta property="og:image" content="https://ayengeelabs.github.io/assets/brand/logo-512.png">
+  <script>
+    (function(){try{document.documentElement.setAttribute('data-theme',localStorage.getItem('ayengee-theme')||'default');}catch(e){}})();
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/brand/theme.css">
 </head>
-<body class="bg-[#0B0D13] text-gray-200 min-h-screen flex flex-col font-sans selection:bg-emerald-500 selection:text-white">
+<body class="min-h-screen flex flex-col font-sans">
   <!-- Header -->
-  <header class="border-b border-gray-800 px-6 py-4 max-w-5xl w-full mx-auto flex justify-between items-center">
-    <a href="/" class="text-sm text-gray-400 hover:text-white transition">&larr; Back to Ayengee Labs</a>
-    <span class="text-xs font-mono text-emerald-400 bg-emerald-950/60 px-2.5 py-1 rounded-full border border-emerald-800/40">ID: com.ayengee.fortressfi</span>
+  <header class="themed-header sticky top-0 z-40 border-b px-4 sm:px-6 py-3.5">
+    <div class="max-w-5xl w-full mx-auto flex items-center justify-between gap-3">
+      <a href="/" class="inline-flex items-center gap-2.5 text-sm themed-nav-link font-medium">
+        <span class="brand-logo-wrap" style="padding: 2px; border-radius: 7px;">
+          <img src="/assets/brand/logo-64.png" alt="Ayengee Labs" width="24" height="24" class="w-6 h-6 object-contain">
+        </span>
+        <span>&larr; Ayengee Labs</span>
+      </a>
+      <div class="flex items-center gap-3 sm:gap-4 text-xs">
+        <a href="/privacy/fortressfi.html" class="hidden sm:inline themed-nav-link">Privacy</a>
+        <a href="/contact.html" class="hidden sm:inline link-fortress font-semibold hover:underline">Support</a>
+        <div data-theme-switcher></div>
+      </div>
+    </div>
   </header>
 
-  <main class="max-w-4xl w-full mx-auto px-6 py-12 flex-grow">
+  <main class="max-w-4xl w-full mx-auto px-4 sm:px-6 py-12 flex-grow">
     <!-- App Header -->
-    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-8 border-b border-gray-800">
+    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-8 border-b themed-divider">
       <div>
-        <h1 class="text-4xl font-extrabold text-white tracking-tight">FortressFi</h1>
-        <p class="text-gray-400 mt-2 text-lg">Offline-first personal wealth tracking & biometric vault management.</p>
-        <p class="text-xs font-mono text-gray-500 mt-2">Publisher: Ayengee Labs &bull; Platform: Android &bull; Status: Active Release</p>
+        <span class="badge-fortress inline-flex items-center gap-1.5 text-[11px] font-mono font-semibold px-3 py-1 rounded-full mb-3">
+          Under Development &bull; Android
+        </span>
+        <h1 class="text-4xl font-extrabold text-t-primary tracking-tight">FortressFi</h1>
+        <p class="text-t-secondary mt-2 text-base sm:text-lg leading-relaxed max-w-2xl">
+          An offline-first personal, family, and business financial manager engineered with SQLCipher database encryption and hardware-backed biometric vault isolation.
+        </p>
+        <p class="text-xs font-mono text-t-muted mt-3">Publisher: Ayengee Labs &bull; Platform: Android &bull; Status: Under Development</p>
       </div>
-      <a href="https://play.google.com/store/apps/details?id=com.ayengee.fortressfi" class="px-6 py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-medium rounded-xl transition inline-block text-center shadow-lg shadow-emerald-600/30">
-        Get on Google Play
+      <a href="/contact.html" class="btn-secondary px-6 py-3 font-semibold rounded-xl text-sm whitespace-nowrap">
+        Inquire / Updates &rarr;
       </a>
     </div>
 
-    <!-- Core Features Section for Store Verification -->
+    <!-- Core Features Section -->
     <section class="py-10">
-      <h2 class="text-xl font-bold text-white mb-6">Key Specifications & Features</h2>
+      <h2 class="text-xl font-bold text-t-primary mb-6">Planned Capabilities &amp; Architecture</h2>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-        <div class="p-5 bg-[#121620] border border-gray-800 rounded-xl">
-          <h3 class="font-semibold text-white mb-1">Hardware-Backed Keystore Security</h3>
-          <p class="text-sm text-gray-400">All sensitive financial accounts and balances are encrypted using Android Keystore System keys bound to biometric authentication.</p>
+        <div class="themed-card rounded-2xl p-5">
+          <h3 class="font-bold text-t-primary mb-1.5">Hardware-Backed Biometric Vaults</h3>
+          <p class="text-sm text-t-secondary leading-relaxed">Personal, family, and business ledgers isolated inside SQLCipher 256-bit encrypted vaults bound to Android KeyStore &amp; BiometricPrompt CryptoObject authentication.</p>
         </div>
-        <div class="p-5 bg-[#121620] border border-gray-800 rounded-xl">
-          <h3 class="font-semibold text-white mb-1">100% Offline Ledger</h3>
-          <p class="text-sm text-gray-400">Zero connection to central banking servers or analytics aggregators. You own your financial telemetry completely.</p>
+        <div class="themed-card rounded-2xl p-5">
+          <h3 class="font-bold text-t-primary mb-1.5">170+ Currencies &amp; Localized Notation</h3>
+          <p class="text-sm text-t-secondary leading-relaxed">Global multi-currency support with seamless switching between localized Indian (Lakhs / Crores) and Western number formatting conventions.</p>
         </div>
-        <div class="p-5 bg-[#121620] border border-gray-800 rounded-xl">
-          <h3 class="font-semibold text-white mb-1">Multi-Currency & Localized Notation</h3>
-          <p class="text-sm text-gray-400">Flexible exchange rate modeling supporting international fiat, localized numbering conventions (Lakhs/Crores), and commodities.</p>
+        <div class="themed-card rounded-2xl p-5">
+          <h3 class="font-bold text-t-primary mb-1.5">Multilingual Voice Expense Parsing</h3>
+          <p class="text-sm text-t-secondary leading-relaxed">Offline voice transaction parsing across 10+ languages—log expenses naturally by speaking without sending financial speech to external servers.</p>
         </div>
-        <div class="p-5 bg-[#121620] border border-gray-800 rounded-xl">
-          <h3 class="font-semibold text-white mb-1">Encrypted Encapsulated Backups</h3>
-          <p class="text-sm text-gray-400">Export password-protected, encrypted SQLite snapshots or sync via user-owned Google Drive sandboxes.</p>
+        <div class="themed-card rounded-2xl p-5">
+          <h3 class="font-bold text-t-primary mb-1.5">On-Device ML Kit Receipt OCR</h3>
+          <p class="text-sm text-t-secondary leading-relaxed">Multi-script receipt scanning powered directly on-device via Google ML Kit with zero connection to central banking servers or ad telemetry.</p>
         </div>
       </div>
     </section>
 
     <!-- App Verification & Legal Links -->
-    <section class="border-t border-gray-800 pt-8 mt-4 flex flex-wrap items-center gap-6 text-sm text-gray-400">
-      <a href="/privacy/fortressfi.html" class="text-emerald-400 hover:underline font-medium">Privacy Policy</a>
-      <a href="/contact.html" class="hover:underline">Technical Support</a>
-      <span class="text-gray-600">&bull;</span>
-      <span>Package Name: <code class="text-xs bg-gray-900 px-2 py-1 rounded text-gray-300 font-mono">com.ayengee.fortressfi</code></span>
+    <section class="border-t themed-divider pt-8 mt-4 flex flex-wrap items-center justify-between gap-4 text-sm text-t-muted">
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="/privacy/fortressfi.html" class="link-fortress hover:underline font-medium">Privacy Policy</a>
+        <span>&bull;</span>
+        <a href="/contact.html" class="themed-nav-link hover:underline">Technical Support</a>
+      </div>
+      <span class="text-xs font-mono">Built natively with Kotlin &amp; Jetpack Compose</span>
     </section>
   </main>
 
-  <footer class="border-t border-gray-800 py-6 text-center text-xs text-gray-500">
+  <footer class="themed-footer border-t py-6 px-4 text-center text-xs">
     &copy; 2026 Ayengee Labs. Built for Android.
   </footer>
+
+  <script src="/assets/brand/theme.js"></script>
 </body>
 </html>

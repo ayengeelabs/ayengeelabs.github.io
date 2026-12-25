@@ -1,330 +1,346 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="default">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Telepath: Notes to Self | Ayengee Labs</title>
-  <meta name="description" content="Telepath: Notes to Self - Chat with yourself, minus the mess. Voice or text. 100% offline-first and hardware-encrypted for Android.">
+  <meta name="description" content="Telepath: Notes to Self - Private, local-first self-chat and thought-organization app secured by 256-bit SQLCipher encryption, with on-device semantic search and client-side encrypted Google Drive backups.">
+  <meta name="theme-color" content="#0B0D13">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/logo-32.png">
+  <link rel="apple-touch-icon" sizes="128x128" href="/assets/brand/logo-128.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:title" content="Telepath: Notes to Self | Ayengee Labs">
+  <meta property="og:description" content="Chat with yourself, minus the mess. Voice or text. 256-bit SQLCipher encrypted, on-device semantic search, and zero ads.">
+  <meta property="og:image" content="https://ayengeelabs.github.io/assets/brand/logo-512.png">
+  <script>
+    (function(){try{document.documentElement.setAttribute('data-theme',localStorage.getItem('ayengee-theme')||'default');}catch(e){}})();
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/brand/theme.css">
 </head>
-<body class="bg-[#0B0D13] text-gray-200 min-h-screen flex flex-col font-sans selection:bg-violet-500 selection:text-white">
-  <!-- Header -->
-  <header class="border-b border-gray-800/80 px-6 py-4 max-w-6xl w-full mx-auto flex justify-between items-center">
-    <a href="/" class="text-sm text-gray-400 hover:text-white transition flex items-center gap-2">
-      <span>&larr;</span> <span>Ayengee Labs</span>
-    </a>
-    <div class="flex items-center space-x-4 text-xs">
-      <a href="/guide/telepath.html" class="text-gray-400 hover:text-white">User Guide</a>
-      <a href="#faq" class="text-gray-400 hover:text-white">FAQ</a>
-      <a href="/terms/telepath.html" class="text-gray-400 hover:text-white">Terms</a>
-      <a href="/privacy/telepath.html" class="text-gray-400 hover:text-white">Privacy</a>
-      <a href="/contact.html" class="text-violet-400 hover:text-violet-300 font-medium">Support</a>
+<body class="min-h-screen flex flex-col font-sans">
+  <!-- Sticky Header -->
+  <header class="themed-header sticky top-0 z-40 border-b px-4 sm:px-6 py-3.5">
+    <div class="max-w-6xl w-full mx-auto flex items-center justify-between gap-3">
+      <a href="/" class="inline-flex items-center gap-2.5 text-sm themed-nav-link font-medium">
+        <span class="brand-logo-wrap" style="padding: 2px; border-radius: 7px;">
+          <img src="/assets/brand/logo-64.png" alt="Ayengee Labs" width="24" height="24" class="w-6 h-6 object-contain">
+        </span>
+        <span>&larr; Ayengee Labs</span>
+      </a>
+      <div class="flex items-center gap-3 sm:gap-4 text-xs">
+        <a href="/guide/telepath.html" class="hidden md:inline themed-nav-link">User Guide</a>
+        <a href="#faq" class="hidden md:inline themed-nav-link">FAQ</a>
+        <a href="/terms/telepath.html" class="hidden sm:inline themed-nav-link">Terms</a>
+        <a href="/privacy/telepath.html" class="hidden sm:inline themed-nav-link">Privacy</a>
+        <a href="/contact.html" class="hidden sm:inline link-telepath font-semibold hover:underline">Support</a>
+        <div data-theme-switcher></div>
+      </div>
     </div>
   </header>
 
-  <main class="max-w-5xl w-full mx-auto px-6 py-12 flex-grow">
+  <main class="max-w-5xl w-full mx-auto px-4 sm:px-6 py-12 flex-grow">
     <!-- Hero Section -->
-    <div class="pb-12 border-b border-gray-800/80">
-      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-violet-950/70 border border-violet-800/40 text-violet-300 text-xs font-mono mb-4">
-        <span>Early Access</span> &bull; <span>Android</span> &bull; <span>Zero Cloud Custody</span>
+    <div class="pb-12 border-b themed-divider">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full badge-telepath text-xs font-mono font-semibold mb-4">
+        <span>Under Development</span> &bull; <span>Android</span> &bull; <span>Zero Cloud Custody</span>
       </div>
-      <h1 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-tight">
+      <h1 class="text-4xl sm:text-6xl font-extrabold text-t-primary tracking-tight leading-tight">
         Stop texting yourself in WhatsApp.
       </h1>
-      <p class="text-xl sm:text-2xl text-violet-300 font-medium mt-3">
+      <p class="text-xl sm:text-2xl link-telepath font-semibold mt-3">
         Telepath: Notes to Self
       </p>
-      <p class="text-gray-400 mt-4 text-base sm:text-lg max-w-2xl leading-relaxed">
-        The private self-chat that turns fleeting thoughts into structured projects, actionable to-dos, and lasting ideas. Chat with yourself, minus the mess. Voice or text.
+      <p class="text-t-secondary mt-4 text-base sm:text-lg max-w-2xl leading-relaxed">
+        A private, local-first self-chat and thought-organization app secured by 256-bit SQLCipher encryption. Transforms fragmented text, voice notes, links, and images into structured follow-up threads, actionable tasks, and project workspaces&mdash;with on-device semantic search and client-side encrypted Google Drive backups.
       </p>
 
       <!-- CTA and Micro-trust -->
-      <div class="mt-8 flex flex-wrap items-center gap-4">
-        <a href="https://play.google.com/store/apps" class="px-7 py-3.5 bg-violet-600 hover:bg-violet-500 text-white font-medium rounded-xl transition inline-block text-center shadow-lg shadow-violet-600/30">
-          Get on Google Play &rarr;
+      <div class="mt-8 flex flex-wrap items-center gap-3.5">
+        <a href="/contact.html" class="px-7 py-3.5 bg-violet-600 hover:bg-violet-500 text-white font-semibold rounded-xl transition inline-block text-center shadow-lg shadow-violet-600/25">
+          Request Early Access &rarr;
         </a>
-        <a href="#how-it-works" class="px-6 py-3.5 bg-[#121620] hover:bg-gray-800 border border-gray-800 hover:border-gray-700 text-gray-300 font-medium rounded-xl transition">
+        <a href="#how-it-works" class="btn-secondary px-6 py-3.5 font-semibold rounded-xl text-sm">
           See How It Works
         </a>
-        <a href="/guide/telepath.html" class="px-6 py-3.5 bg-transparent hover:bg-gray-900 border border-gray-800 text-violet-400 font-medium rounded-xl transition">
+        <a href="/guide/telepath.html" class="btn-secondary px-6 py-3.5 font-semibold rounded-xl text-sm link-telepath">
           Read User Manual &rarr;
         </a>
       </div>
 
-      <div class="mt-6 flex flex-wrap gap-4 text-xs font-mono text-gray-500">
+      <div class="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-xs font-mono text-t-muted">
         <span>&bull; 100% Offline-First</span>
-        <span>&bull; Hardware Encrypted on Device</span>
+        <span>&bull; 256-bit SQLCipher Encrypted</span>
+        <span>&bull; On-Device Semantic Search</span>
         <span>&bull; Zero Ads Forever</span>
-        <span>&bull; No Account Required</span>
       </div>
     </div>
 
+    <!-- Development Notice -->
+    <div class="themed-card-sub rounded-2xl p-5 mt-8 text-sm text-t-secondary">
+      <strong class="text-t-primary">Development Status:</strong> Telepath is actively under development and not yet publicly launched on Google Play. Our flagship release preparing for launch is <a href="/apps/pomoone.html" class="text-brand-link font-medium hover:underline">Pomo-One</a>.
+    </div>
+
     <!-- The Problem & Solution -->
-    <section id="how-it-works" class="py-14 border-b border-gray-800/80">
+    <section id="how-it-works" class="scroll-mt-20 py-14 border-b themed-divider">
       <div class="max-w-2xl mb-10">
-        <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">The Messy Reality of "Self-Texting"</h2>
-        <p class="text-gray-400 mt-3 text-sm sm:text-base">
-          Most people text themselves on WhatsApp or Slack. It's fast, but quickly becomes an unmanageable junkyard: startup ideas get buried beneath grocery lists, voice memos can't be searched, and notes sit unencrypted on remote servers.
+        <h2 class="text-2xl sm:text-3xl font-bold text-t-primary tracking-tight">The Messy Reality of &ldquo;Self-Texting&rdquo;</h2>
+        <p class="text-t-secondary mt-3 text-sm sm:text-base">
+          Most people text themselves on WhatsApp or Slack. It&rsquo;s fast, but quickly becomes an unmanageable junkyard: startup ideas get buried beneath grocery lists, voice memos can&rsquo;t be searched, and notes sit on remote servers.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div class="p-6 bg-[#121620] border border-gray-800/80 rounded-2xl hover:border-violet-500/40 transition">
+        <div class="themed-card rounded-2xl p-6">
           <div class="text-2xl mb-3">💬</div>
-          <h3 class="text-lg font-bold text-white mb-2">The Self-Chat Interface You Already Know</h3>
-          <p class="text-sm text-gray-400 leading-relaxed">
+          <h3 class="text-lg font-bold text-t-primary mb-2">The Self-Chat Interface You Already Know</h3>
+          <p class="text-sm text-t-secondary leading-relaxed">
             Fast capture dock always at your thumb. Type a quick note, dictate a voice thought, or attach screenshots without pre-formatting friction.
           </p>
         </div>
 
-        <div class="p-6 bg-[#121620] border border-gray-800/80 rounded-2xl hover:border-violet-500/40 transition">
+        <div class="themed-card rounded-2xl p-6">
           <div class="text-2xl mb-3">🌿</div>
-          <h3 class="text-lg font-bold text-white mb-2">Follow-up Threads That Never Get Lost</h3>
-          <p class="text-sm text-gray-400 leading-relaxed">
-            Tap "Follow-up" to attach sub-notes, iterations, and attachments directly under the original idea. Ideas grow into organized branches without confusing, infinite nested folders.
+          <h3 class="text-lg font-bold text-t-primary mb-2">Follow-up Threads That Never Get Lost</h3>
+          <p class="text-sm text-t-secondary leading-relaxed">
+            Tap &ldquo;Follow-up&rdquo; to attach sub-notes, iterations, and attachments directly under the original idea. Ideas grow into organized branches without confusing, infinite nested folders.
           </p>
         </div>
 
-        <div class="p-6 bg-[#121620] border border-gray-800/80 rounded-2xl hover:border-violet-500/40 transition">
+        <div class="themed-card rounded-2xl p-6">
           <div class="text-2xl mb-3">✅</div>
-          <h3 class="text-lg font-bold text-white mb-2">From Passing Thought to Done Task in One Tap</h3>
-          <p class="text-sm text-gray-400 leading-relaxed">
-            Convert any root thought or child follow-up into an interactive checkbox with "Make Task". Revert back to notes anytime with "Undo Task" with zero context loss.
+          <h3 class="text-lg font-bold text-t-primary mb-2">From Passing Thought to Done Task in One Tap</h3>
+          <p class="text-sm text-t-secondary leading-relaxed">
+            Convert any root thought or child follow-up into an interactive checkbox with &ldquo;Make Task&rdquo;. Revert back to notes anytime with &ldquo;Undo Task&rdquo; with zero context loss.
           </p>
         </div>
 
-        <div class="p-6 bg-[#121620] border border-gray-800/80 rounded-2xl hover:border-violet-500/40 transition">
+        <div class="themed-card rounded-2xl p-6">
           <div class="text-2xl mb-3">🎙️</div>
-          <h3 class="text-lg font-bold text-white mb-2">Voice Dictation Across 25+ Languages</h3>
-          <p class="text-sm text-gray-400 leading-relaxed">
-            Private speech recognition transcribes your words in real time with animated sound waveforms. Instant switching between English, Hindi, Spanish, French, German, and more. Audio is never stored or uploaded.
+          <h3 class="text-lg font-bold text-t-primary mb-2">Voice Dictation Across 25+ Languages</h3>
+          <p class="text-sm text-t-secondary leading-relaxed">
+            Private speech recognition transcribes your words in real time with animated sound waveforms. Switch instantly between English, Hindi, Spanish, French, German, and more. Audio is never stored or uploaded.
           </p>
         </div>
 
-        <div class="p-6 bg-[#121620] border border-gray-800/80 rounded-2xl hover:border-violet-500/40 transition">
-          <div class="text-2xl mb-3">🔒</div>
-          <h3 class="text-lg font-bold text-white mb-2">Hardware-Backed On-Device Privacy</h3>
-          <p class="text-sm text-gray-400 leading-relaxed">
-            Protected by 256-bit AES encryption with security keys stored inside Android Keystore. Protect your thoughts with Biometric App Lock (Fingerprint/Face).
+        <div class="themed-card rounded-2xl p-6">
+          <div class="text-2xl mb-3">🔎</div>
+          <h3 class="text-lg font-bold text-t-primary mb-2">On-Device Semantic Search &amp; 256-bit Encryption</h3>
+          <p class="text-sm text-t-secondary leading-relaxed">
+            TF-IDF and cosine similarity clustering surfaces related thoughts right on your device while every record stays secured with 256-bit SQLCipher encryption and Android KeyStore keys.
           </p>
         </div>
 
-        <div class="p-6 bg-[#121620] border border-gray-800/80 rounded-2xl hover:border-violet-500/40 transition">
+        <div class="themed-card rounded-2xl p-6">
           <div class="text-2xl mb-3">☁️</div>
-          <h3 class="text-lg font-bold text-white mb-2">Sovereign Google Drive Backup & Clean Exports</h3>
-          <p class="text-sm text-gray-400 leading-relaxed">
-            Optional backups upload strictly to your personal Google Drive in an isolated folder. Export anytime to Obsidian-ready Markdown (.md), structured JSON, or CSV spreadsheets.
+          <h3 class="text-lg font-bold text-t-primary mb-2">Client-Side Encrypted Drive Backup &amp; Exports</h3>
+          <p class="text-sm text-t-secondary leading-relaxed">
+            Optional AES-256-GCM encrypted backups upload strictly to your personal Google Drive folder. Export anytime to Obsidian-ready Markdown (.md), structured JSON, or CSV spreadsheets.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- Pricing & Plans -->
-    <section class="py-14 border-b border-gray-800/80">
+    <!-- Pricing & Plans (Planned) -->
+    <section class="py-14 border-b themed-divider">
       <div class="text-center max-w-xl mx-auto mb-10">
-        <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Simple, Respectful Pricing</h2>
-        <p class="text-gray-400 mt-2 text-sm">Start free forever. Upgrade only when you want unlimited project depth.</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-t-primary tracking-tight">Planned Respectful Pricing</h2>
+        <p class="text-t-secondary mt-2 text-sm">Designed to start free forever. Upgrade only when you want unlimited project depth.</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto">
         <!-- Free Tier -->
-        <div class="p-6 bg-[#121620] border border-gray-800 rounded-2xl flex flex-col justify-between">
+        <div class="themed-card rounded-2xl p-6 flex flex-col justify-between">
           <div>
             <div class="flex justify-between items-center mb-4">
-              <h3 class="text-xl font-bold text-white">Telepath Free</h3>
-              <span class="text-xs font-mono bg-gray-800 text-gray-300 px-2.5 py-1 rounded-full">Forever Free</span>
+              <h3 class="text-xl font-bold text-t-primary">Telepath Free</h3>
+              <span class="chip-neutral text-xs font-mono px-2.5 py-1 rounded-full">Forever Free</span>
             </div>
-            <p class="text-3xl font-extrabold text-white mb-4">₹0 <span class="text-sm font-normal text-gray-400">/ $0</span></p>
-            <ul class="text-sm text-gray-300 space-y-2 mb-6">
-              <li class="flex items-center gap-2">✓ Unlimited text &amp; voice capture</li>
-              <li class="flex items-center gap-2">✓ Threaded follow-ups &amp; evolutions</li>
-              <li class="flex items-center gap-2">✓ One-tap task conversions</li>
-              <li class="flex items-center gap-2">✓ 256-bit AES on-device encryption</li>
-              <li class="flex items-center gap-2">✓ General folder + up to 3 custom projects</li>
-              <li class="flex items-center gap-2">✓ Single exact reminders &amp; 30-day trash</li>
-              <li class="flex items-center gap-2">✓ Manual Google Drive backup &amp; Markdown export</li>
-              <li class="flex items-center gap-2 text-violet-400">✓ 100% Ad-Free Forever</li>
+            <p class="text-3xl font-extrabold text-t-primary mb-4">&#8377;0 <span class="text-sm font-normal text-t-muted">/ $0</span></p>
+            <ul class="text-sm text-t-secondary space-y-2 mb-6">
+              <li class="flex items-center gap-2">&#10003; Unlimited text &amp; voice capture</li>
+              <li class="flex items-center gap-2">&#10003; Threaded follow-ups &amp; evolutions</li>
+              <li class="flex items-center gap-2">&#10003; One-tap task conversions</li>
+              <li class="flex items-center gap-2">&#10003; 256-bit AES on-device encryption</li>
+              <li class="flex items-center gap-2">&#10003; General folder + up to 3 custom projects</li>
+              <li class="flex items-center gap-2">&#10003; Single exact reminders &amp; 30-day trash</li>
+              <li class="flex items-center gap-2">&#10003; Manual Drive backup &amp; Markdown export</li>
+              <li class="flex items-center gap-2 link-telepath font-medium">&#10003; 100% Ad-Free Forever</li>
             </ul>
           </div>
-          <div class="text-xs text-gray-500 pt-4 border-t border-gray-800">
+          <div class="text-xs text-t-muted pt-4 border-t themed-divider">
             Automatically test 14 days of Pro at 10 notes without credit card.
           </div>
         </div>
 
         <!-- Pro Tier -->
-        <div class="p-6 bg-[#161a26] border border-violet-500/60 rounded-2xl flex flex-col justify-between relative shadow-xl shadow-violet-950/20">
+        <div class="themed-card rounded-2xl p-6 flex flex-col justify-between relative" style="border-color: var(--badge-border-telepath);">
           <div class="absolute -top-3 right-6 bg-violet-600 text-white text-[10px] font-mono uppercase tracking-wider px-2.5 py-0.5 rounded-full">
             Power Users
           </div>
           <div>
             <div class="flex justify-between items-center mb-4">
-              <h3 class="text-xl font-bold text-white">Telepath Pro</h3>
-              <span class="text-xs font-mono bg-violet-950 text-violet-300 px-2.5 py-1 rounded-full border border-violet-800/40">14-Day Free Trial</span>
+              <h3 class="text-xl font-bold text-t-primary">Telepath Pro</h3>
+              <span class="badge-telepath text-xs font-mono px-2.5 py-1 rounded-full">14-Day Free Trial</span>
             </div>
-            <p class="text-3xl font-extrabold text-white mb-1">₹699 <span class="text-sm font-normal text-gray-400">/ yr (~₹58/mo)</span></p>
-            <p class="text-xs text-gray-400 mb-4">or ₹99/month &bull; Lifetime pass ₹1,499</p>
-            <ul class="text-sm text-gray-300 space-y-2 mb-6">
-              <li class="flex items-center gap-2">★ <strong>Unlimited Project Folders</strong></li>
-              <li class="flex items-center gap-2">★ <strong>Recurring Reminders Engine</strong> (Daily/Weekly)</li>
-              <li class="flex items-center gap-2">★ <strong>Multi-Cycle Reviews</strong> &amp; Reflection Analytics</li>
-              <li class="flex items-center gap-2">★ <strong>Automated Background Cloud Sync</strong> (6h, 12h, 24h)</li>
-              <li class="flex items-center gap-2">★ <strong>Lossless JSON &amp; Spreadsheet CSV Exports</strong></li>
-              <li class="flex items-center gap-2">★ <strong>Complete Signature Theme Accents Palette</strong></li>
-              <li class="flex items-center gap-2">★ <strong>Graceful Downgrade Guarantee:</strong> Notes never deleted</li>
+            <p class="text-3xl font-extrabold text-t-primary mb-1">&#8377;699 <span class="text-sm font-normal text-t-muted">/ yr (~&#8377;58/mo)</span></p>
+            <p class="text-xs text-t-muted mb-4">or &#8377;99/month &bull; Lifetime pass &#8377;1,499</p>
+            <ul class="text-sm text-t-secondary space-y-2 mb-6">
+              <li class="flex items-center gap-2">&#9733; <strong class="text-t-primary">Unlimited Project Folders</strong></li>
+              <li class="flex items-center gap-2">&#9733; <strong class="text-t-primary">Recurring Reminders Engine</strong> (Daily/Weekly)</li>
+              <li class="flex items-center gap-2">&#9733; <strong class="text-t-primary">Multi-Cycle Reviews</strong> &amp; Analytics</li>
+              <li class="flex items-center gap-2">&#9733; <strong class="text-t-primary">Automated Background Sync</strong> (6h, 12h, 24h)</li>
+              <li class="flex items-center gap-2">&#9733; <strong class="text-t-primary">Lossless JSON &amp; CSV Exports</strong></li>
+              <li class="flex items-center gap-2">&#9733; <strong class="text-t-primary">Signature Theme Accents Palette</strong></li>
+              <li class="flex items-center gap-2">&#9733; <strong class="text-t-primary">Graceful Downgrade:</strong> Notes never deleted</li>
             </ul>
           </div>
-          <div class="text-xs text-violet-400 pt-4 border-t border-gray-800">
-            Managed safely through Google Play In-App Billing.
+          <div class="text-xs link-telepath pt-4 border-t themed-divider">
+            Planned via Google Play In-App Billing.
           </div>
         </div>
       </div>
     </section>
 
     <!-- Social Proof Quotes -->
-    <section class="py-14 border-b border-gray-800/80">
-      <h2 class="text-xl font-bold text-white mb-8 text-center">Built for Mind Clarity</h2>
+    <section class="py-14 border-b themed-divider">
+      <h2 class="text-xl font-bold text-t-primary mb-8 text-center">Built for Mind Clarity</h2>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <blockquote class="p-5 bg-[#121620] border border-gray-800 rounded-xl text-sm text-gray-300 flex flex-col justify-between">
-          <p class="italic mb-4">"I used to have a WhatsApp group where I was the only member. Finding anything from two weeks ago was impossible. Telepath gave me the speed, but with the structure I desperately needed."</p>
-          <footer class="text-xs text-violet-400 font-mono">&mdash; Rohan S., Indie Hacker</footer>
+        <blockquote class="themed-card rounded-xl p-5 text-sm text-t-secondary flex flex-col justify-between">
+          <p class="italic mb-4">&ldquo;I used to have a WhatsApp group where I was the only member. Finding anything from two weeks ago was impossible. Telepath gave me the speed, but with the structure I desperately needed.&rdquo;</p>
+          <footer class="text-xs link-telepath font-mono">&mdash; Rohan S., Indie Hacker</footer>
         </blockquote>
-        <blockquote class="p-5 bg-[#121620] border border-gray-800 rounded-xl text-sm text-gray-300 flex flex-col justify-between">
-          <p class="italic mb-4">"The voice dictation in Hindi and English combined with on-device encryption made this my daily driver for private journaling and client takeaways."</p>
-          <footer class="text-xs text-violet-400 font-mono">&mdash; Priya M., Product Designer</footer>
+        <blockquote class="themed-card rounded-xl p-5 text-sm text-t-secondary flex flex-col justify-between">
+          <p class="italic mb-4">&ldquo;The voice dictation in Hindi and English combined with on-device encryption made this my daily driver for private journaling and client takeaways.&rdquo;</p>
+          <footer class="text-xs link-telepath font-mono">&mdash; Priya M., Product Designer</footer>
         </blockquote>
-        <blockquote class="p-5 bg-[#121620] border border-gray-800 rounded-xl text-sm text-gray-300 flex flex-col justify-between">
-          <p class="italic mb-4">"A note-taking app that doesn't force me to create a database before writing down a simple idea. It's calm, fast, and completely private."</p>
-          <footer class="text-xs text-violet-400 font-mono">&mdash; David K., Software Architect</footer>
+        <blockquote class="themed-card rounded-xl p-5 text-sm text-t-secondary flex flex-col justify-between">
+          <p class="italic mb-4">&ldquo;A note-taking app that doesn&rsquo;t force me to create a database before writing down a simple idea. It&rsquo;s calm, fast, and completely private.&rdquo;</p>
+          <footer class="text-xs link-telepath font-mono">&mdash; David K., Software Architect</footer>
         </blockquote>
       </div>
     </section>
 
     <!-- FAQ Section -->
-    <section id="faq" class="py-14 border-b border-gray-800/80">
+    <section id="faq" class="scroll-mt-20 py-14 border-b themed-divider">
       <div class="max-w-2xl mb-10">
-        <span class="text-xs uppercase tracking-widest text-violet-400 font-mono">Answers</span>
-        <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mt-2">Frequently Asked Questions</h2>
-        <p class="text-gray-400 mt-2 text-sm">
+        <span class="text-xs uppercase tracking-widest link-telepath font-mono font-semibold">Answers</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-t-primary tracking-tight mt-2">Frequently Asked Questions</h2>
+        <p class="text-t-secondary mt-2 text-sm">
           Everything you need to know about how Telepath protects your thoughts and helps you stay organized.
         </p>
       </div>
 
       <div class="space-y-4">
-        <!-- FAQ 1 -->
-        <details class="group bg-[#121620] border border-gray-800 rounded-2xl p-6 [&_summary::-webkit-details-marker]:hidden">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-white text-base">
+        <details class="themed-details group themed-card rounded-2xl p-6">
+          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
             <span>What makes Telepath different from standard note apps like Google Keep or Notion?</span>
-            <span class="ml-4 text-violet-400 group-open:rotate-180 transition-transform">▼</span>
+            <span class="ml-4 link-telepath group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
-          <p class="mt-4 text-sm text-gray-400 leading-relaxed">
+          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
             Most note-taking apps force you into a document mental model: you have to pick a title, choose a folder, and format text before capturing an idea. This friction leads many people to simply text themselves on WhatsApp or Slack instead, where notes quickly get buried. Telepath gives you the speed of texting yourself with a familiar chat interface and pairs it with structured note-taking tools: threaded follow-ups, one-tap task conversions, project workspaces, and hardware-backed on-device encryption.
           </p>
         </details>
 
-        <!-- FAQ 2 -->
-        <details class="group bg-[#121620] border border-gray-800 rounded-2xl p-6 [&_summary::-webkit-details-marker]:hidden">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-white text-base">
+        <details class="themed-details group themed-card rounded-2xl p-6">
+          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
             <span>Do I need to create an account?</span>
-            <span class="ml-4 text-violet-400 group-open:rotate-180 transition-transform">▼</span>
+            <span class="ml-4 link-telepath group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
-          <p class="mt-4 text-sm text-gray-400 leading-relaxed">
+          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
             No. Telepath works 100% offline the moment you open it. You do not need to register, verify an email, or remember a password. You can optionally sign in with your Google Account only if you voluntarily enable cloud backups to your personal Google Drive.
           </p>
         </details>
 
-        <!-- FAQ 3 -->
-        <details class="group bg-[#121620] border border-gray-800 rounded-2xl p-6 [&_summary::-webkit-details-marker]:hidden">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-white text-base">
+        <details class="themed-details group themed-card rounded-2xl p-6">
+          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
             <span>Where are my notes stored? Can Ayengee Labs read them?</span>
-            <span class="ml-4 text-violet-400 group-open:rotate-180 transition-transform">▼</span>
+            <span class="ml-4 link-telepath group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
-          <p class="mt-4 text-sm text-gray-400 leading-relaxed">
-            All notes, tasks, and tags are stored strictly in an encrypted database on your physical device. We operate no central servers, analytics clouds, or user databases. Your database is secured by 256-bit AES encryption using keys held in your phone's hardware security module (Android Keystore). Ayengee Labs has zero access to your thoughts.
+          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
+            All notes, tasks, and tags are stored strictly in an encrypted database on your physical device. We operate no central servers, analytics clouds, or user databases. Your database is secured by 256-bit AES encryption using keys held in your phone&rsquo;s hardware security module (Android KeyStore). Ayengee Labs has zero access to your thoughts.
           </p>
         </details>
 
-        <!-- FAQ 4 -->
-        <details class="group bg-[#121620] border border-gray-800 rounded-2xl p-6 [&_summary::-webkit-details-marker]:hidden">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-white text-base">
+        <details class="themed-details group themed-card rounded-2xl p-6">
+          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
             <span>How does Voice Dictation work? Is my audio sent to third-party servers?</span>
-            <span class="ml-4 text-violet-400 group-open:rotate-180 transition-transform">▼</span>
+            <span class="ml-4 link-telepath group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
-          <p class="mt-4 text-sm text-gray-400 leading-relaxed">
-            No audio is ever recorded to disk, retained, or sent to Ayengee Labs. Telepath connects directly to Android's built-in on-device speech recognizer. Audio is transcribed in real-time across 25+ global languages and accents. As soon as you tap Save, only the text transcript is saved into your encrypted database and the temporary audio stream is destroyed.
+          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
+            No audio is ever recorded to disk, retained, or sent to Ayengee Labs. Telepath connects directly to Android&rsquo;s built-in on-device speech recognizer. Audio is transcribed in real-time across 25+ global languages and accents. As soon as you tap Save, only the text transcript is saved into your encrypted database and the temporary audio stream is destroyed.
           </p>
         </details>
 
-        <!-- FAQ 5 -->
-        <details class="group bg-[#121620] border border-gray-800 rounded-2xl p-6 [&_summary::-webkit-details-marker]:hidden">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-white text-base">
+        <details class="themed-details group themed-card rounded-2xl p-6">
+          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
             <span>How does Google Drive Cloud Backup work?</span>
-            <span class="ml-4 text-violet-400 group-open:rotate-180 transition-transform">▼</span>
+            <span class="ml-4 link-telepath group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
-          <p class="mt-4 text-sm text-gray-400 leading-relaxed">
-            Telepath authenticates using the restricted <code class="text-xs bg-gray-900 px-1 py-0.5 rounded text-gray-300 font-mono">drive.file</code> scope. It only has permission to view and manage files that Telepath itself creates inside a dedicated <code class="text-xs bg-gray-900 px-1 py-0.5 rounded text-gray-300 font-mono">Telepath_Backups</code> folder in your personal Google Drive. Telepath has zero access to your personal photos, files, or other Drive directories.
+          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
+            Telepath authenticates using the restricted <code class="themed-code text-xs px-1 py-0.5 rounded font-mono">drive.file</code> scope. It only has permission to view and manage files that Telepath itself creates inside a dedicated <code class="themed-code text-xs px-1 py-0.5 rounded font-mono">Telepath_Backups</code> folder in your personal Google Drive. Telepath has zero access to your personal photos, files, or other Drive directories.
           </p>
         </details>
 
-        <!-- FAQ 6 -->
-        <details class="group bg-[#121620] border border-gray-800 rounded-2xl p-6 [&_summary::-webkit-details-marker]:hidden">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-white text-base">
+        <details class="themed-details group themed-card rounded-2xl p-6">
+          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
             <span>What happens if I have more than 3 custom project folders and my Pro subscription ends?</span>
-            <span class="ml-4 text-violet-400 group-open:rotate-180 transition-transform">▼</span>
+            <span class="ml-4 link-telepath group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
-          <p class="mt-4 text-sm text-gray-400 leading-relaxed">
-            None of your notes are ever deleted. You simply select which 3 custom folders remain active. Unselected folders transition into a calm "Locked Archive" state—all notes inside them remain 100% readable and searchable in your main stream.
+          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
+            None of your notes are ever deleted. You simply select which 3 custom folders remain active. Unselected folders transition into a calm &ldquo;Locked Archive&rdquo; state&mdash;all notes inside them remain 100% readable and searchable in your main stream.
           </p>
         </details>
 
-        <!-- FAQ 7 -->
-        <details class="group bg-[#121620] border border-gray-800 rounded-2xl p-6 [&_summary::-webkit-details-marker]:hidden">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-white text-base">
+        <details class="themed-details group themed-card rounded-2xl p-6">
+          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
             <span>Can I export my data if I want to switch apps?</span>
-            <span class="ml-4 text-violet-400 group-open:rotate-180 transition-transform">▼</span>
+            <span class="ml-4 link-telepath group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
-          <p class="mt-4 text-sm text-gray-400 leading-relaxed">
-            Yes. Telepath champions data portability. You can export your entire thought archive at any time to Obsidian-ready Markdown (<code class="text-xs bg-gray-900 px-1 py-0.5 rounded text-gray-300 font-mono">.md</code>) with YAML frontmatter, structured JSON (<code class="text-xs bg-gray-900 px-1 py-0.5 rounded text-gray-300 font-mono">.json</code>), or spreadsheet CSV (<code class="text-xs bg-gray-900 px-1 py-0.5 rounded text-gray-300 font-mono">.csv</code>).
+          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
+            Yes. Telepath champions data portability. You can export your entire thought archive at any time to Obsidian-ready Markdown (<code class="themed-code text-xs px-1 py-0.5 rounded font-mono">.md</code>) with YAML frontmatter, structured JSON (<code class="themed-code text-xs px-1 py-0.5 rounded font-mono">.json</code>), or spreadsheet CSV (<code class="themed-code text-xs px-1 py-0.5 rounded font-mono">.csv</code>).
           </p>
         </details>
 
-        <!-- FAQ 8 -->
-        <details class="group bg-[#121620] border border-gray-800 rounded-2xl p-6 [&_summary::-webkit-details-marker]:hidden">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-white text-base">
+        <details class="themed-details group themed-card rounded-2xl p-6">
+          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
             <span>Are there advertisements in Telepath?</span>
-            <span class="ml-4 text-violet-400 group-open:rotate-180 transition-transform">▼</span>
+            <span class="ml-4 link-telepath group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
-          <p class="mt-4 text-sm text-gray-400 leading-relaxed">
-            Never. We believe your thoughts deserve an ad-free, respectful sanctuary. Telepath contains zero advertisement SDKs and zero behavioral trackers. The app is supported solely through voluntary Pro subscriptions.
+          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
+            Never. We believe your thoughts deserve an ad-free, respectful sanctuary. Telepath contains zero advertisement SDKs and zero behavioral trackers.
           </p>
         </details>
       </div>
 
       <div class="mt-8 text-center">
-        <a href="/guide/telepath.html" class="text-sm font-medium text-violet-400 hover:text-violet-300 inline-flex items-center gap-1">
+        <a href="/guide/telepath.html" class="text-sm font-semibold link-telepath hover:underline inline-flex items-center gap-1">
           <span>Looking for the complete manual? Read the full User Guide</span> <span>&rarr;</span>
         </a>
       </div>
     </section>
 
     <!-- App Verification & Legal Links -->
-    <section class="pt-10 flex flex-wrap items-center justify-between gap-6 text-sm text-gray-400">
+    <section class="pt-10 flex flex-wrap items-center justify-between gap-6 text-sm text-t-muted">
       <div class="flex flex-wrap items-center gap-4">
-        <a href="/guide/telepath.html" class="text-gray-300 hover:underline">User Guide</a>
+        <a href="/guide/telepath.html" class="themed-nav-link hover:underline">User Guide</a>
         <span>&bull;</span>
-        <a href="/privacy/telepath.html" class="text-violet-400 hover:underline font-medium">Privacy Policy</a>
+        <a href="/privacy/telepath.html" class="link-telepath hover:underline font-medium">Privacy Policy</a>
         <span>&bull;</span>
-        <a href="/terms/telepath.html" class="text-violet-400 hover:underline font-medium">Terms of Service</a>
+        <a href="/terms/telepath.html" class="link-telepath hover:underline font-medium">Terms of Service</a>
         <span>&bull;</span>
-        <a href="/contact.html" class="hover:underline">Contact &amp; Support</a>
+        <a href="/contact.html" class="themed-nav-link hover:underline">Contact &amp; Support</a>
       </div>
-      <div class="text-xs text-gray-500 font-mono">
+      <div class="text-xs font-mono">
         Published by Ayengee Labs &bull; Platform: Android 8.0+
       </div>
     </section>
   </main>
 
-  <footer class="border-t border-gray-800 py-6 text-center text-xs text-gray-500">
-    &copy; 2026 Ayengee Labs. All rights reserved.
+  <footer class="themed-footer border-t py-6 px-4 text-center text-xs">
+    &copy; 2026 Ayengee Labs &bull; Nagpur, Maharashtra, India
   </footer>
+
+  <script src="/assets/brand/theme.js"></script>
 </body>
 </html>

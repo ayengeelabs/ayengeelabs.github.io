@@ -1,25 +1,43 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="default">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy - Telepath | Ayengee Labs</title>
   <meta name="description" content="Privacy Policy for Telepath: Notes to Self developed by Ayengee Labs. Mandatory Play Store compliance disclosure.">
+  <meta name="theme-color" content="#0B0D13">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/logo-32.png">
+  <link rel="apple-touch-icon" sizes="128x128" href="/assets/brand/logo-128.png">
+  <script>
+    (function(){try{document.documentElement.setAttribute('data-theme',localStorage.getItem('ayengee-theme')||'default');}catch(e){}})();
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/brand/theme.css">
 </head>
-<body class="bg-[#0B0D13] text-gray-300 min-h-screen font-sans py-12 px-6 selection:bg-violet-500 selection:text-white">
-  <div class="max-w-3xl mx-auto">
-    <div class="flex items-center justify-between pb-6 border-b border-gray-800">
-      <a href="/apps/telepath.html" class="text-xs text-violet-400 hover:underline">&larr; Return to Telepath App Details</a>
-      <a href="/terms/telepath.html" class="text-xs text-gray-400 hover:text-white">Terms of Service</a>
+<body class="min-h-screen flex flex-col font-sans">
+  <header class="themed-header sticky top-0 z-40 border-b px-4 sm:px-6 py-3.5">
+    <div class="max-w-3xl w-full mx-auto flex items-center justify-between gap-3">
+      <a href="/apps/telepath.html" class="inline-flex items-center gap-2.5 text-xs sm:text-sm themed-nav-link font-medium">
+        <span class="brand-logo-wrap" style="padding: 2px; border-radius: 7px;">
+          <img src="/assets/brand/logo-64.png" alt="Ayengee Labs" width="24" height="24" class="w-6 h-6 object-contain">
+        </span>
+        <span>&larr; Telepath</span>
+      </a>
+      <div class="flex items-center gap-3 sm:gap-4 text-xs">
+        <a href="/terms/telepath.html" class="hidden sm:inline themed-nav-link">Terms</a>
+        <a href="/contact.html" class="hidden sm:inline themed-nav-link">Support</a>
+        <div data-theme-switcher></div>
+      </div>
     </div>
+  </header>
 
-    <h1 class="text-3xl font-extrabold text-white mt-6 mb-2">Privacy Policy for Telepath</h1>
-    <p class="text-xs text-gray-500 font-mono mb-8">Effective Date: October 19, 2026 &bull; Published by Ayengee Labs</p>
+  <main class="max-w-3xl w-full mx-auto px-4 sm:px-6 py-12 flex-grow">
+    <h1 class="text-3xl font-extrabold text-t-primary mb-2">Privacy Policy for Telepath</h1>
+    <p class="text-xs text-t-muted font-mono mb-8">Effective Date: October 19, 2026 &bull; Published by Ayengee Labs</p>
 
-    <div class="space-y-6 text-sm leading-relaxed text-gray-400">
+    <div class="space-y-6 text-sm leading-relaxed prose-themed">
       <section>
-        <h2 class="text-base font-bold text-white mb-2">1. Introduction & Privacy Philosophy</h2>
+        <h2 class="text-base font-bold mb-2">1. Introduction &amp; Privacy Philosophy</h2>
         <p>At <strong>Ayengee Labs</strong>, we believe that personal notes, voice thoughts, and mind-maps are among the most sensitive information a person generates. Your thoughts deserve an uncompromising sanctuary.</p>
         <p class="mt-2"><strong>Telepath: Notes to Self</strong> is engineered from the ground up as an <strong>offline-first, zero-knowledge, hardware-encrypted</strong> application.</p>
         <ul class="list-disc pl-5 mt-2 space-y-1">
@@ -31,13 +49,13 @@
       </section>
 
       <section>
-        <h2 class="text-base font-bold text-white mb-2">2. Information We Collect and Process</h2>
+        <h2 class="text-base font-bold mb-2">2. Information We Collect and Process</h2>
         <div class="space-y-3">
-          <p><strong class="text-white">A. Information Stored Locally on Your Device (Encrypted):</strong> Note text, follow-up evolutions, task checklists, speech transcription text, tags, project categories, reminder timestamps, and local UI preferences. Ayengee Labs has no technical ability to read, decrypt, or access your database.</p>
-          <p><strong class="text-white">B. Device Permissions & Justification:</strong></p>
+          <p><strong>A. Information Stored Locally on Your Device (Encrypted):</strong> Note text, follow-up evolutions, task checklists, speech transcription text, tags, project categories, reminder timestamps, and local UI preferences. Ayengee Labs has no technical ability to read, decrypt, or access your database.</p>
+          <p><strong>B. Device Permissions &amp; Justification:</strong></p>
           <ul class="list-disc pl-5 space-y-1">
             <li><strong>Microphone (RECORD_AUDIO):</strong> Used exclusively during active speech dictation. Audio is transcribed on-device in real-time. Raw audio is never stored to disk or transmitted to any server.</li>
-            <li><strong>Exact Alarms & Notifications:</strong> Used to deliver your configured task and thought reminders.</li>
+            <li><strong>Exact Alarms &amp; Notifications:</strong> Used to deliver your configured task and thought reminders.</li>
             <li><strong>Biometrics:</strong> Used strictly via Android BiometricPrompt to unlock protected notes locally. Biometric templates are never visible to the application.</li>
             <li><strong>Internet Access:</strong> Used only for optional Google Drive backups, resolving user-pasted Markdown image links, and Google Play Billing subscription validation.</li>
           </ul>
@@ -45,12 +63,12 @@
       </section>
 
       <section>
-        <h2 class="text-base font-bold text-white mb-2">3. Google Drive Cloud Backup (Optional)</h2>
-        <p>If you voluntarily choose to connect your Google Account for cloud backups, authentication occurs through Google Play Services OAuth using the restricted <code class="text-xs bg-gray-900 px-1.5 py-0.5 rounded text-gray-300 font-mono">drive.file</code> scope. Telepath only has access to files it creates inside an isolated <code class="text-xs bg-gray-900 px-1.5 py-0.5 rounded text-gray-300 font-mono">Telepath_Backups</code> folder. It cannot read, view, or modify any other files in your personal Google Drive.</p>
+        <h2 class="text-base font-bold mb-2">3. Google Drive Cloud Backup (Optional)</h2>
+        <p>If you voluntarily choose to connect your Google Account for cloud backups, authentication occurs through Google Play Services OAuth using the restricted <code class="themed-code text-xs px-1.5 py-0.5 rounded font-mono">drive.file</code> scope. Telepath only has access to files it creates inside an isolated <code class="themed-code text-xs px-1.5 py-0.5 rounded font-mono">Telepath_Backups</code> folder. It cannot read, view, or modify any other files in your personal Google Drive.</p>
       </section>
 
       <section>
-        <h2 class="text-base font-bold text-white mb-2">4. Data Retention & Deletion Policy</h2>
+        <h2 class="text-base font-bold mb-2">4. Data Retention &amp; Deletion Policy</h2>
         <ul class="list-disc pl-5 space-y-1">
           <li><strong>30-Day Recycle Bin:</strong> Deleted thoughts and projects are safely kept for 30 days before automatic purge, with instant restore options.</li>
           <li><strong>Immediate Permanent Deletion:</strong> Tapping "Delete Forever" immediately purges records and relational nodes from local disk.</li>
@@ -60,22 +78,28 @@
       </section>
 
       <section>
-        <h2 class="text-base font-bold text-white mb-2">5. Children's Privacy</h2>
+        <h2 class="text-base font-bold mb-2">5. Children&rsquo;s Privacy</h2>
         <p>Telepath is not directed to individuals under the age of 13. Because all data is held locally on your device without central servers, we do not knowingly solicit or maintain personal information from children.</p>
       </section>
 
       <section>
-        <h2 class="text-base font-bold text-white mb-2">6. Security Practices</h2>
-        <p>We implement SQLCipher 256-bit AES database encryption, Android Keystore hardware-backed keys, and TLS 1.3 transport security for Google Drive API synchronization within Android's sandboxed process boundary.</p>
+        <h2 class="text-base font-bold mb-2">6. Security Practices</h2>
+        <p>We implement SQLCipher 256-bit AES database encryption, Android Keystore hardware-backed keys, and TLS 1.3 transport security for Google Drive API synchronization within Android&rsquo;s sandboxed process boundary.</p>
       </section>
 
-      <section class="border-t border-gray-800 pt-6">
-        <h2 class="text-base font-bold text-white mb-2">7. Contact Us & Privacy Inquiries</h2>
+      <section class="border-t themed-divider pt-6">
+        <h2 class="text-base font-bold mb-2">7. Contact Us &amp; Privacy Inquiries</h2>
         <p>For questions or privacy-related requests regarding this Privacy Policy:</p>
-        <p class="mt-1 font-mono text-white">Support: <a href="mailto:support.ayengee@gmail.com" class="text-violet-400 hover:underline">support.ayengee@gmail.com</a></p>
-        <p class="mt-0.5 font-mono text-white">Developer / Inquiries: <a href="mailto:ayengee@gmail.com" class="text-violet-400 hover:underline">ayengee@gmail.com</a></p>
+        <p class="mt-1 font-mono">Support: <a href="mailto:support.ayengee@gmail.com" class="hover:underline">support.ayengee@gmail.com</a></p>
+        <p class="mt-0.5 font-mono">Developer / Inquiries: <a href="mailto:ayengee@gmail.com" class="hover:underline">ayengee@gmail.com</a></p>
       </section>
     </div>
-  </div>
+  </main>
+
+  <footer class="themed-footer border-t py-6 px-4 text-center text-xs">
+    &copy; 2026 Ayengee Labs &bull; Nagpur, Maharashtra, India
+  </footer>
+
+  <script src="/assets/brand/theme.js"></script>
 </body>
 </html>

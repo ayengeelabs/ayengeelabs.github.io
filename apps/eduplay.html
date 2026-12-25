@@ -1,66 +1,112 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="default">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Eduplay | Ayengee Labs</title>
-  <meta name="description" content="Eduplay - Adaptive cognitive learning and interactive knowledge retention apps for Android.">
+  <title>Eduplay | Educational Sub-Branch of Ayengee Labs</title>
+  <meta name="description" content="Eduplay is Ayengee Labs' educational applications sub-branch building adaptive spaced-repetition tools, exam-prep platforms like myca, and family-safe learning suites.">
+  <meta name="theme-color" content="#0B0D13">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/logo-32.png">
+  <link rel="apple-touch-icon" sizes="128x128" href="/assets/brand/logo-128.png">
+  <meta property="og:title" content="Eduplay | Ayengee Labs EdTech Sub-Branch">
+  <meta property="og:image" content="https://ayengeelabs.github.io/assets/brand/logo-512.png">
+  <script>
+    (function(){try{document.documentElement.setAttribute('data-theme',localStorage.getItem('ayengee-theme')||'default');}catch(e){}})();
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/brand/theme.css">
 </head>
-<body class="bg-[#0B0D13] text-gray-200 min-h-screen flex flex-col font-sans selection:bg-amber-500 selection:text-white">
+<body class="min-h-screen flex flex-col font-sans">
   <!-- Header -->
-  <header class="border-b border-gray-800 px-6 py-4 max-w-5xl w-full mx-auto flex justify-between items-center">
-    <a href="/" class="text-sm text-gray-400 hover:text-white transition">&larr; Back to Ayengee Labs</a>
-    <span class="text-xs font-mono text-amber-400 bg-amber-950/60 px-2.5 py-1 rounded-full border border-amber-800/40">ID: com.ayengee.eduplay</span>
+  <header class="themed-header sticky top-0 z-40 border-b px-4 sm:px-6 py-3.5">
+    <div class="max-w-5xl w-full mx-auto flex items-center justify-between gap-3">
+      <a href="/" class="inline-flex items-center gap-2.5 text-sm themed-nav-link font-medium">
+        <span class="brand-logo-wrap" style="padding: 2px; border-radius: 7px;">
+          <img src="/assets/brand/logo-64.png" alt="Ayengee Labs" width="24" height="24" class="w-6 h-6 object-contain">
+        </span>
+        <span>&larr; Ayengee Labs</span>
+      </a>
+      <div class="flex items-center gap-3 sm:gap-4 text-xs">
+        <a href="/privacy/eduplay.html" class="hidden sm:inline themed-nav-link">Privacy</a>
+        <a href="/contact.html" class="hidden sm:inline link-eduplay font-semibold hover:underline">Support</a>
+        <div data-theme-switcher></div>
+      </div>
+    </div>
   </header>
 
-  <main class="max-w-4xl w-full mx-auto px-6 py-12 flex-grow">
-    <!-- App Header -->
-    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-8 border-b border-gray-800">
+  <main class="max-w-4xl w-full mx-auto px-4 sm:px-6 py-12 flex-grow">
+    <!-- Division Header -->
+    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-8 border-b themed-divider">
       <div>
-        <h1 class="text-4xl font-extrabold text-white tracking-tight">Eduplay</h1>
-        <p class="text-gray-400 mt-2 text-lg">Adaptive cognitive learning and interactive skill retention modules.</p>
-        <p class="text-xs font-mono text-gray-500 mt-2">Publisher: Ayengee Labs &bull; Platform: Android &bull; Status: In Development</p>
+        <span class="badge-eduplay inline-flex items-center gap-1.5 text-[11px] font-mono font-semibold px-3 py-1 rounded-full mb-3">
+          Educational Sub-Branch &bull; Ayengee Labs
+        </span>
+        <h1 class="text-4xl font-extrabold text-t-primary tracking-tight">Eduplay</h1>
+        <p class="text-t-secondary mt-2 text-base sm:text-lg leading-relaxed max-w-2xl">
+          The dedicated educational applications division of Ayengee Labs—focused on cognitive science, spaced repetition, automated syllabus structuring, and distraction-free study software.
+        </p>
+        <p class="text-xs font-mono text-t-muted mt-3">Division: Ayengee Labs EdTech &bull; Platform: Android &bull; Zero Ads &amp; Child-Safe</p>
       </div>
-      <a href="https://play.google.com/store/apps/details?id=com.ayengee.eduplay" class="px-6 py-3 bg-amber-600 hover:bg-amber-500 text-white font-medium rounded-xl transition inline-block text-center shadow-lg shadow-amber-600/30">
-        Get on Google Play
+      <a href="/contact.html" class="btn-secondary px-6 py-3 font-semibold rounded-xl text-sm whitespace-nowrap">
+        Partner With Us &rarr;
       </a>
     </div>
 
-    <!-- Core Features Section for Store Verification -->
+    <!-- Apps Under Eduplay -->
+    <section class="py-10 border-b themed-divider">
+      <h2 class="text-xl font-bold text-t-primary mb-5">Applications Under Eduplay</h2>
+      <div class="themed-card themed-card-interactive rounded-2xl p-6 max-w-xl">
+        <div class="flex items-center justify-between gap-3 mb-3">
+          <h3 class="text-xl font-bold text-t-primary">myca</h3>
+          <span class="badge-myca text-[11px] font-mono font-medium px-2.5 py-1 rounded-full">Under Development</span>
+        </div>
+        <p class="text-sm text-t-secondary leading-relaxed mb-4">
+          An offline-first revision platform for CA Intermediate candidates preparing for Financial Management and Strategic Management—combining SuperMemo SM-2 spaced repetition with 3D flip flashcards, micro-tests, and exam readiness analytics.
+        </p>
+        <a href="/apps/myca.html" class="link-myca text-sm font-semibold hover:underline">
+          View myca Preview &rarr;
+        </a>
+      </div>
+    </section>
+
+    <!-- Core Pillars -->
     <section class="py-10">
-      <h2 class="text-xl font-bold text-white mb-6">Key Specifications & Features</h2>
+      <h2 class="text-xl font-bold text-t-primary mb-6">Division Principles &amp; Standards</h2>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-        <div class="p-5 bg-[#121620] border border-gray-800 rounded-xl">
-          <h3 class="font-semibold text-white mb-1">Spaced Repetition & Micro-Drills</h3>
-          <p class="text-sm text-gray-400">Scientifically engineered flash challenges and memory reinforcement algorithms that work entirely offline.</p>
+        <div class="themed-card rounded-2xl p-5">
+          <h3 class="font-bold text-t-primary mb-1.5">Spaced Repetition &amp; Micro-Drills</h3>
+          <p class="text-sm text-t-secondary leading-relaxed">Scientifically engineered flash challenges, SM-2 scheduling, and memory reinforcement modules designed to work entirely offline.</p>
         </div>
-        <div class="p-5 bg-[#121620] border border-gray-800 rounded-xl">
-          <h3 class="font-semibold text-white mb-1">Child-Safe & Family Policy Compliant</h3>
-          <p class="text-sm text-gray-400">Zero ad SDKs, zero user tracking, and strictly no behavioral profiling. Compliant with Google Play Families Policy.</p>
+        <div class="themed-card rounded-2xl p-5">
+          <h3 class="font-bold text-t-primary mb-1.5">Child-Safe &amp; Family Policy Compliant</h3>
+          <p class="text-sm text-t-secondary leading-relaxed">Zero ad SDKs, zero user tracking, and strictly no behavioral profiling. Built to honor Google Play Families Policy requirements.</p>
         </div>
-        <div class="p-5 bg-[#121620] border border-gray-800 rounded-xl">
-          <h3 class="font-semibold text-white mb-1">Local Progress Tracking</h3>
-          <p class="text-sm text-gray-400">Scores, milestones, and achievements are stored directly in your device sandbox without telemetry backends.</p>
+        <div class="themed-card rounded-2xl p-5">
+          <h3 class="font-bold text-t-primary mb-1.5">Automated Syllabus Structuring</h3>
+          <p class="text-sm text-t-secondary leading-relaxed">Backed by Ayengee Labs' PDF-to-JSON document intelligence pipelines converting hundreds of textbook pages into structured study placards.</p>
         </div>
-        <div class="p-5 bg-[#121620] border border-gray-800 rounded-xl">
-          <h3 class="font-semibold text-white mb-1">Tactile & Adaptive Interface</h3>
-          <p class="text-sm text-gray-400">Designed with modern responsive controls optimized for both handheld Android phones and Android tablets.</p>
+        <div class="themed-card rounded-2xl p-5">
+          <h3 class="font-bold text-t-primary mb-1.5">Local Progress &amp; Adaptive UI</h3>
+          <p class="text-sm text-t-secondary leading-relaxed">Scores, streaks, and mastery analytics stay inside your device sandbox with responsive layouts across phones and tablets.</p>
         </div>
       </div>
     </section>
 
-    <!-- App Verification & Legal Links -->
-    <section class="border-t border-gray-800 pt-8 mt-4 flex flex-wrap items-center gap-6 text-sm text-gray-400">
-      <a href="/privacy/eduplay.html" class="text-amber-400 hover:underline font-medium">Privacy Policy</a>
-      <a href="/contact.html" class="hover:underline">Technical Support</a>
-      <span class="text-gray-600">&bull;</span>
-      <span>Package Name: <code class="text-xs bg-gray-900 px-2 py-1 rounded text-gray-300 font-mono">com.ayengee.eduplay</code></span>
+    <!-- Links -->
+    <section class="border-t themed-divider pt-8 mt-4 flex flex-wrap items-center justify-between gap-4 text-sm text-t-muted">
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="/privacy/eduplay.html" class="link-eduplay hover:underline font-medium">Privacy Policy</a>
+        <span>&bull;</span>
+        <a href="/contact.html" class="themed-nav-link hover:underline">Technical Support</a>
+      </div>
+      <span class="text-xs font-mono">Eduplay &bull; A Sub-Branch of Ayengee Labs</span>
     </section>
   </main>
 
-  <footer class="border-t border-gray-800 py-6 text-center text-xs text-gray-500">
-    &copy; 2026 Ayengee Labs. Built for Android.
+  <footer class="themed-footer border-t py-6 px-4 text-center text-xs">
+    &copy; 2026 Ayengee Labs (Eduplay Division). Built for Android.
   </footer>
+
+  <script src="/assets/brand/theme.js"></script>
 </body>
 </html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="default">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>myca | Eduplay &bull; Ayengee Labs</title>
+  <meta name="description" content="myca is an offline-first CA Intermediate revision platform under Ayengee Labs' Eduplay division, featuring SuperMemo SM-2 spaced repetition, 3D flashcards, micro-tests, and readiness analytics.">
+  <meta name="theme-color" content="#0B0D13">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/logo-32.png">
+  <link rel="apple-touch-icon" sizes="128x128" href="/assets/brand/logo-128.png">
+  <meta property="og:title" content="myca | Eduplay &bull; Ayengee Labs">
+  <meta property="og:image" content="https://ayengeelabs.github.io/assets/brand/logo-512.png">
+  <script>
+    (function(){try{document.documentElement.setAttribute('data-theme',localStorage.getItem('ayengee-theme')||'default');}catch(e){}})();
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/brand/theme.css">
+</head>
+<body class="min-h-screen flex flex-col font-sans">
+  <!-- Header -->
+  <header class="themed-header sticky top-0 z-40 border-b px-4 sm:px-6 py-3.5">
+    <div class="max-w-5xl w-full mx-auto flex items-center justify-between gap-3">
+      <a href="/" class="inline-flex items-center gap-2.5 text-sm themed-nav-link font-medium">
+        <span class="brand-logo-wrap" style="padding: 2px; border-radius: 7px;">
+          <img src="/assets/brand/logo-64.png" alt="Ayengee Labs" width="24" height="24" class="w-6 h-6 object-contain">
+        </span>
+        <span>&larr; Ayengee Labs</span>
+      </a>
+      <div class="flex items-center gap-3 sm:gap-4 text-xs">
+        <a href="/apps/eduplay.html" class="hidden sm:inline themed-nav-link">Eduplay</a>
+        <a href="/contact.html" class="hidden sm:inline link-myca font-semibold hover:underline">Contact</a>
+        <div data-theme-switcher></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-4xl w-full mx-auto px-4 sm:px-6 py-12 flex-grow">
+    <!-- Hero -->
+    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-8 border-b themed-divider">
+      <div>
+        <div class="flex flex-wrap items-center gap-2 mb-3">
+          <span class="badge-myca text-[11px] font-mono font-semibold px-3 py-1 rounded-full">Under Development &bull; Android</span>
+          <a href="/apps/eduplay.html" class="badge-eduplay text-[11px] font-mono font-medium px-3 py-1 rounded-full hover:opacity-90">Eduplay Sub-Branch</a>
+        </div>
+        <h1 class="text-4xl font-extrabold text-t-primary tracking-tight">myca</h1>
+        <p class="text-t-secondary mt-2 text-base sm:text-lg leading-relaxed max-w-2xl">
+          An offline-first revision platform designed for CA Intermediate candidates preparing for Financial Management and Strategic Management—combining cognitive spaced repetition with calm, distraction-free study tools.
+        </p>
+        <p class="text-xs font-mono text-t-muted mt-3">Division: Eduplay (Ayengee Labs) &bull; Status: Under Development (Not Yet Launched)</p>
+      </div>
+      <a href="/contact.html" class="btn-secondary px-6 py-3 font-semibold rounded-xl text-sm whitespace-nowrap">
+        Request Updates &rarr;
+      </a>
+    </div>
+
+    <!-- Development Notice -->
+    <div class="themed-card-sub rounded-2xl p-5 mt-8 text-sm text-t-secondary">
+      <strong class="text-t-primary">Development Status:</strong> myca is currently under active development inside Ayengee Labs&rsquo; <a href="/apps/eduplay.html" class="link-eduplay font-medium hover:underline">Eduplay</a> educational division and is not yet publicly launched on Google Play. Our flagship launch app is <a href="/apps/pomoone.html" class="text-brand-link font-medium hover:underline">Pomo-One</a>.
+    </div>
+
+    <!-- Feature Grid -->
+    <section class="py-10">
+      <h2 class="text-xl font-bold text-t-primary mb-6">Planned Capabilities &amp; Study Engine</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <div class="themed-card rounded-2xl p-5">
+          <h3 class="font-bold text-t-primary mb-1.5">SuperMemo SM-2 Spaced Repetition</h3>
+          <p class="text-sm text-t-secondary leading-relaxed">Proven interval scheduling prioritizes high-yield concepts right before forgetting occurs—maximizing retention across FM &amp; SM syllabi.</p>
+        </div>
+        <div class="themed-card rounded-2xl p-5">
+          <h3 class="font-bold text-t-primary mb-1.5">Interactive 3D Flip Flashcards</h3>
+          <p class="text-sm text-t-secondary leading-relaxed">Smooth Compose-powered 3D flip flashcards backed by structured 25-field JSON knowledge placards distilled from 500+ pages of study material.</p>
+        </div>
+        <div class="themed-card rounded-2xl p-5">
+          <h3 class="font-bold text-t-primary mb-1.5">Micro-Tests &amp; Readiness Analytics</h3>
+          <p class="text-sm text-t-secondary leading-relaxed">Short topic quizzes paired with exam readiness scoring help candidates spot weak chapters weeks ahead of exam day.</p>
+        </div>
+        <div class="themed-card rounded-2xl p-5">
+          <h3 class="font-bold text-t-primary mb-1.5">Draggable Motivational Overlay</h3>
+          <p class="text-sm text-t-secondary leading-relaxed">A calm, repositionable study encouragement widget built to keep learners grounded through long CA Intermediate revision sprints.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Links -->
+    <section class="border-t themed-divider pt-8 mt-4 flex flex-wrap items-center justify-between gap-4 text-sm text-t-muted">
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="/apps/eduplay.html" class="link-eduplay hover:underline font-medium">Eduplay Division</a>
+        <span>&bull;</span>
+        <a href="/privacy/eduplay.html" class="themed-nav-link hover:underline">Eduplay Privacy Policy</a>
+        <span>&bull;</span>
+        <a href="/contact.html" class="themed-nav-link hover:underline">Contact</a>
+      </div>
+      <span class="text-xs font-mono">Kotlin &bull; Compose &bull; Room &bull; SM-2</span>
+    </section>
+  </main>
+
+  <footer class="themed-footer border-t py-6 px-4 text-center text-xs">
+    &copy; 2026 Ayengee Labs (Eduplay Division). Built for Android.
+  </footer>
+
+  <script src="/assets/brand/theme.js"></script>
+</body>
+</html>

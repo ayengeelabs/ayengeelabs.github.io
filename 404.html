@@ -1,21 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="default">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Page Not Found | Ayengee Labs</title>
+  <meta name="theme-color" content="#0B0D13">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/logo-32.png">
+  <link rel="apple-touch-icon" sizes="128x128" href="/assets/brand/logo-128.png">
+  <script>
+    (function(){try{document.documentElement.setAttribute('data-theme',localStorage.getItem('ayengee-theme')||'default');}catch(e){}})();
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/brand/theme.css">
 </head>
-<body class="bg-[#0B0D13] text-gray-200 min-h-screen flex flex-col justify-center items-center font-sans px-6 text-center">
-  <div class="max-w-md">
-    <span class="text-xs uppercase tracking-widest text-violet-400 font-mono">Error 404</span>
-    <h1 class="text-4xl font-extrabold text-white mt-2 mb-4">Page Not Found</h1>
-    <p class="text-gray-400 text-sm mb-8 leading-relaxed">
-      The requested page or documentation path does not exist or has been relocated.
-    </p>
-    <a href="/" class="px-6 py-3 bg-violet-600 hover:bg-violet-500 text-white font-medium rounded-xl transition inline-block text-sm">
-      Return to Ayengee Labs
-    </a>
-  </div>
+<body class="min-h-screen flex flex-col font-sans">
+  <header class="themed-header border-b px-4 sm:px-6 py-3.5">
+    <div class="max-w-6xl w-full mx-auto flex items-center justify-between gap-3">
+      <a href="/" class="inline-flex items-center gap-2.5 hover:opacity-90 transition">
+        <span class="brand-logo-wrap">
+          <img src="/assets/brand/logo-64.png" alt="Ayengee Labs logo" width="32" height="32" class="w-8 h-8 object-contain">
+        </span>
+        <span class="text-lg font-bold tracking-tight text-t-primary">AYENGEE<span class="text-brand">LABS</span></span>
+      </a>
+      <div data-theme-switcher></div>
+    </div>
+  </header>
+
+  <main class="flex-grow flex flex-col justify-center items-center px-6 py-16 text-center">
+    <div class="themed-card rounded-3xl p-8 sm:p-10 max-w-md w-full">
+      <span class="brand-logo-wrap-lg mx-auto mb-6" style="padding: 8px; border-radius: 18px;">
+        <img src="/assets/brand/logo-128.png" alt="Ayengee Labs" width="56" height="56" class="w-14 h-14 object-contain">
+      </span>
+      <span class="text-xs uppercase tracking-widest text-brand font-mono font-semibold">Error 404</span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-t-primary mt-2 mb-3">Page Not Found</h1>
+      <p class="text-t-secondary text-sm mb-8 leading-relaxed">
+        The requested page or documentation path does not exist or has been relocated.
+      </p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="/" class="btn-brand px-6 py-3 font-semibold rounded-xl text-sm">
+          Return Home &rarr;
+        </a>
+        <a href="/contact.html" class="btn-secondary px-6 py-3 font-semibold rounded-xl text-sm">
+          Contact Support
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="themed-footer border-t py-6 px-6 text-center text-xs">
+    &copy; 2026 Ayengee Labs. All rights reserved.
+  </footer>
+
+  <script src="/assets/brand/theme.js"></script>
 </body>
 </html>
