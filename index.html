@@ -1,30 +1,28 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="warm-slate">
+
+<html data-i18n-desc="index.metaDesc" data-i18n-title="index.metaTitle" data-theme="warm-slate" lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ayengee Labs | Privacy-First Mobile &amp; Applied AI Engineering Studio</title>
-  <meta name="description" content="Ayengee Labs is an independent software and applied AI engineering studio in Maharashtra, India, building privacy-first native Android apps, token-optimized LLM pipelines, and offline-first data platforms.">
-  <meta name="theme-color" content="#F8F9FA">
-
-  <!-- Icons & Manifest -->
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/logo-32.png">
-  <link rel="apple-touch-icon" sizes="128x128" href="/assets/brand/logo-128.png">
-  <link rel="manifest" href="/site.webmanifest">
-
-  <!-- Open Graph / Social Preview -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://ayengeelabs.github.io/">
-  <meta property="og:title" content="Ayengee Labs | Privacy-First Mobile &amp; Applied AI Studio">
-  <meta property="og:description" content="Engineering privacy-first native Android applications, token-optimized LLM pipelines, and offline-first data platforms from Maharashtra, India.">
-  <meta property="og:image" content="https://ayengeelabs.github.io/assets/brand/logo-512.png">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Ayengee Labs | Privacy-First Mobile &amp; Applied AI Studio">
-  <meta name="twitter:description" content="Engineering privacy-first native Android applications, token-optimized LLM pipelines, and offline-first data platforms.">
-  <meta name="twitter:image" content="https://ayengeelabs.github.io/assets/brand/logo-512.png">
-
-  <!-- Structured Data -->
-  <script type="application/ld+json">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ayengee Labs | Privacy-First Mobile &amp; Applied AI Engineering Studio</title>
+<meta content="Ayengee Labs is an independent software and applied AI engineering studio in Maharashtra, India, building privacy-first native Android apps, token-optimized LLM pipelines, and offline-first data platforms." name="description"/>
+<meta content="#F8F9FA" name="theme-color"/>
+<!-- Icons & Manifest -->
+<link href="/assets/brand/logo-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/assets/brand/logo-128.png" rel="apple-touch-icon" sizes="128x128"/>
+<link href="/site.webmanifest" rel="manifest"/>
+<!-- Open Graph / Social Preview -->
+<meta content="website" property="og:type"/>
+<meta content="https://ayengeelabs.github.io/" property="og:url"/>
+<meta content="Ayengee Labs | Privacy-First Mobile &amp; Applied AI Studio" property="og:title"/>
+<meta content="Engineering privacy-first native Android applications, token-optimized LLM pipelines, and offline-first data platforms from Maharashtra, India." property="og:description"/>
+<meta content="https://ayengeelabs.github.io/assets/brand/logo-512.png" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="Ayengee Labs | Privacy-First Mobile &amp; Applied AI Studio" name="twitter:title"/>
+<meta content="Engineering privacy-first native Android applications, token-optimized LLM pipelines, and offline-first data platforms." name="twitter:description"/>
+<meta content="https://ayengeelabs.github.io/assets/brand/logo-512.png" name="twitter:image"/>
+<!-- Structured Data -->
+<script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -46,581 +44,558 @@
     ]
   }
   </script>
-
-  <script>
+<script>
     (function(){try{var t=localStorage.getItem('ayengee-theme');if(!t||t==='default')t='warm-slate';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="/assets/brand/theme.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="/assets/brand/theme.css" rel="stylesheet"/>
 </head>
 <body class="min-h-screen flex flex-col font-sans">
-  <!-- Sticky Header -->
-  <header class="themed-header sticky top-0 z-40 border-b px-4 sm:px-6 py-3.5">
-    <div class="max-w-6xl w-full mx-auto flex items-center justify-between gap-3">
-      <a href="/" class="inline-flex items-center gap-2.5 hover:opacity-90 transition flex-shrink-0">
-        <span class="brand-logo-wrap">
-          <img src="/assets/brand/logo-64.png" alt="Ayengee Labs logo" width="32" height="32" class="w-8 h-8 object-contain">
-        </span>
-        <span class="text-lg sm:text-xl font-bold tracking-tight text-t-primary">AYENGEE<span class="text-brand">LABS</span></span>
-      </a>
-
-      <div class="flex items-center gap-3 sm:gap-5">
-        <nav class="hidden md:flex items-center gap-5 text-sm font-medium">
-          <a href="#philosophy" class="themed-nav-link">Philosophy</a>
-          <a href="#apps" class="themed-nav-link">Products</a>
-          <a href="#services" class="themed-nav-link">Services</a>
-          <a href="/contact.html" class="themed-nav-link">Contact</a>
-        </nav>
-        <div data-theme-switcher></div>
-      </div>
-    </div>
-    <!-- Compact Mobile Nav -->
-    <nav aria-label="Mobile navigation" class="mobile-nav-strip md:hidden max-w-6xl w-full mx-auto flex items-center gap-5 text-xs font-medium pt-2.5 mt-2.5 border-t themed-divider overflow-x-auto">
-      <a href="#philosophy" class="themed-nav-link whitespace-nowrap">Philosophy</a>
-      <a href="#apps" class="themed-nav-link whitespace-nowrap">Products</a>
-      <a href="#services" class="themed-nav-link whitespace-nowrap">Services</a>
-      <a href="/contact.html" class="themed-nav-link whitespace-nowrap">Contact &amp; Support</a>
-    </nav>
-  </header>
-
-  <main class="flex-grow">
-    <!-- Hero Section -->
-    <section class="hero-backdrop border-b themed-divider">
-      <div class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-14 sm:py-20">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          <div class="lg:col-span-8">
-            <span class="pill-brand inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-mono font-semibold uppercase tracking-wider mb-5">
-              <span class="w-1.5 h-1.5 rounded-full bg-current"></span>
-              Maharashtra, India &bull; Independent Software &amp; Applied AI Studio
+<!-- Sticky Header -->
+<header class="themed-header sticky top-0 z-40 border-b px-4 sm:px-6 py-3.5">
+<div class="max-w-6xl w-full mx-auto flex items-center justify-between gap-3">
+<a class="inline-flex items-center gap-2.5 hover:opacity-90 transition flex-shrink-0" href="/">
+<span class="brand-logo-wrap">
+<img alt="Ayengee Labs logo" class="w-8 h-8 object-contain" height="32" src="/assets/brand/logo-64.png" width="32"/>
+</span>
+<span class="text-lg sm:text-xl font-bold tracking-tight text-t-primary">AYENGEE<span class="text-brand">LABS</span></span>
+</a>
+<div class="flex items-center gap-3 sm:gap-5">
+<nav class="hidden md:flex items-center gap-5 text-sm font-medium">
+<a class="themed-nav-link" data-i18n="index.t1" href="#philosophy">Philosophy</a>
+<a class="themed-nav-link" data-i18n="index.t2" href="#apps">Products</a>
+<a class="themed-nav-link" data-i18n="index.t3" href="#services">Services</a>
+<a class="themed-nav-link" data-i18n="index.t4" href="/contact.html">Contact</a>
+</nav>
+<div data-lang-switcher=""></div>
+<div data-theme-switcher=""></div>
+</div>
+</div>
+<!-- Compact Mobile Nav -->
+<nav aria-label="Mobile navigation" class="mobile-nav-strip md:hidden max-w-6xl w-full mx-auto flex items-center gap-5 text-xs font-medium pt-2.5 mt-2.5 border-t themed-divider overflow-x-auto">
+<a class="themed-nav-link whitespace-nowrap" data-i18n="index.t1" href="#philosophy">Philosophy</a>
+<a class="themed-nav-link whitespace-nowrap" data-i18n="index.t2" href="#apps">Products</a>
+<a class="themed-nav-link whitespace-nowrap" data-i18n="index.t3" href="#services">Services</a>
+<a class="themed-nav-link whitespace-nowrap" data-i18n="index.t5" href="/contact.html">Contact &amp; Support</a>
+</nav>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="hero-backdrop border-b themed-divider">
+<div class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-14 sm:py-20">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+<div class="lg:col-span-8">
+<span class="pill-brand inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-mono font-semibold uppercase tracking-wider mb-5" data-i18n-html="index.t6">
+<span class="w-1.5 h-1.5 rounded-full bg-current"></span>
+              Maharashtra, India • Independent Software &amp; Applied AI Studio
             </span>
-            <h1 class="text-3xl sm:text-5xl font-extrabold text-t-primary leading-[1.12] tracking-tight">
+<h1 class="text-3xl sm:text-5xl font-extrabold text-t-primary leading-[1.12] tracking-tight" data-i18n="index.t7">
               Engineering Privacy-First Mobile Applications &amp; High-Efficiency AI Systems.
             </h1>
-            <p class="mt-5 text-base sm:text-lg text-t-secondary leading-relaxed max-w-2xl">
+<p class="mt-5 text-base sm:text-lg text-t-secondary leading-relaxed max-w-2xl" data-i18n-html="index.t8">
               Founded in Maharashtra, India, by a Master of Computer Applications (MCA) alumnus of <strong class="text-t-primary font-semibold">Veermata Jijabai Technological Institute (VJTI), Mumbai</strong>. We design, architect, and ship production-grade native Android applications, token-optimized LLM pipelines, and offline-first data platforms built for speed, security, and real-world reliability.
             </p>
-            <div class="mt-8 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
-              <a href="mailto:ayengee@gmail.com?subject=Custom%20Android%20App%20Inquiry" class="btn-brand inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold">
-                <span>Hire Us / Start a Project</span>
-                <span aria-hidden="true">&rarr;</span>
-              </a>
-              <a href="#apps" class="btn-secondary inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold">
+<div class="mt-8 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
+<a class="btn-brand inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" href="mailto:ayengee@gmail.com?subject=Custom%20Android%20App%20Inquiry">
+<span data-i18n="index.t9">Hire Us / Start a Project</span>
+<span aria-hidden="true">→</span>
+</a>
+<a class="btn-secondary inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" data-i18n="index.t10" href="#apps">
                 Explore Products
               </a>
-            </div>
-          </div>
-
-          <!-- Brand Identity Showcase Card (Uses 128px Logo cleanly) -->
-          <div class="lg:col-span-4">
-            <div class="themed-card rounded-3xl p-6 sm:p-7 flex flex-col items-start">
-              <div class="flex items-center gap-4 mb-5">
-                <span class="brand-logo-wrap-lg">
-                  <img src="/assets/brand/logo-128.png" alt="Ayengee Labs emblem" width="64" height="64" class="w-16 h-16 object-contain">
-                </span>
-                <div>
-                  <div class="text-sm font-bold text-t-primary">Ayengee Labs</div>
-                  <div class="text-xs font-mono text-t-muted">Play Console Publisher</div>
-                </div>
-              </div>
-              <div class="w-full space-y-2.5 pt-4 border-t themed-divider text-xs">
-                <div class="flex items-center justify-between gap-2">
-                  <span class="text-t-muted font-mono">Mobile Core</span>
-                  <span class="text-t-primary font-medium">Kotlin &amp; Compose M3</span>
-                </div>
-                <div class="flex items-center justify-between gap-2">
-                  <span class="text-t-muted font-mono">Security</span>
-                  <span class="text-t-primary font-medium">SQLCipher 256-bit AES</span>
-                </div>
-                <div class="flex items-center justify-between gap-2">
-                  <span class="text-t-muted font-mono">Applied AI</span>
-                  <span class="text-t-primary font-medium">Local LLM &amp; ML Kit</span>
-                </div>
-                <div class="flex items-center justify-between gap-2">
-                  <span class="text-t-muted font-mono">Flagship Launch</span>
-                  <a href="/apps/pomoone.html" class="link-pomo font-semibold hover:underline">Pomo-One &rarr;</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Core Engineering Philosophy -->
-    <section id="philosophy" class="scroll-mt-20 py-16 sm:py-20 border-b themed-divider">
-      <div class="max-w-6xl w-full mx-auto px-4 sm:px-6">
-        <div class="max-w-2xl mb-10">
-          <span class="text-xs uppercase tracking-widest text-brand font-mono font-semibold">How We Build</span>
-          <h2 class="text-2xl sm:text-3xl font-bold text-t-primary tracking-tight mt-2">Core Engineering Philosophy</h2>
-          <p class="text-sm sm:text-base text-t-secondary mt-2">
+</div>
+</div>
+<!-- Brand Identity Showcase Card (Uses 128px Logo cleanly) -->
+<div class="lg:col-span-4">
+<div class="themed-card rounded-3xl p-6 sm:p-7 flex flex-col items-start">
+<div class="flex items-center gap-4 mb-5">
+<span class="brand-logo-wrap-lg">
+<img alt="Ayengee Labs emblem" class="w-16 h-16 object-contain" height="64" src="/assets/brand/logo-128.png" width="64"/>
+</span>
+<div>
+<div class="text-sm font-bold text-t-primary" data-i18n="index.t115">Ayengee Labs</div>
+<div class="text-xs font-mono text-t-muted" data-i18n="index.t116">Play Console Publisher</div>
+</div>
+</div>
+<div class="w-full space-y-2.5 pt-4 border-t themed-divider text-xs">
+<div class="flex items-center justify-between gap-2">
+<span class="text-t-muted font-mono" data-i18n="index.t11">Mobile Core</span>
+<span class="text-t-primary font-medium" data-i18n="index.t12">Kotlin &amp; Compose M3</span>
+</div>
+<div class="flex items-center justify-between gap-2">
+<span class="text-t-muted font-mono" data-i18n="index.t13">Security</span>
+<span class="text-t-primary font-medium" data-i18n="index.t14">SQLCipher 256-bit AES</span>
+</div>
+<div class="flex items-center justify-between gap-2">
+<span class="text-t-muted font-mono" data-i18n="index.t15">Applied AI</span>
+<span class="text-t-primary font-medium" data-i18n="index.t16">Local LLM &amp; ML Kit</span>
+</div>
+<div class="flex items-center justify-between gap-2">
+<span class="text-t-muted font-mono" data-i18n="index.t17">Flagship Launch</span>
+<a class="link-pomo font-semibold hover:underline" data-i18n="index.t18" href="/apps/pomoone.html">Pomo-One →</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Engineering Philosophy -->
+<section class="scroll-mt-20 py-16 sm:py-20 border-b themed-divider" id="philosophy">
+<div class="max-w-6xl w-full mx-auto px-4 sm:px-6">
+<div class="max-w-2xl mb-10">
+<span class="text-xs uppercase tracking-widest text-brand font-mono font-semibold" data-i18n="index.t19">How We Build</span>
+<h2 class="text-2xl sm:text-3xl font-bold text-t-primary tracking-tight mt-2" data-i18n="index.t20">Core Engineering Philosophy</h2>
+<p class="text-sm sm:text-base text-t-secondary mt-2" data-i18n="index.t21">
             Every system we ship is anchored in privacy, computational efficiency, and native platform craft.
           </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- Pillar 1 -->
-          <div class="themed-card rounded-2xl p-5 sm:p-6">
-            <div class="w-10 h-10 rounded-xl pill-brand inline-flex items-center justify-center mb-4">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
-              </svg>
-            </div>
-            <h3 class="text-lg font-bold text-t-primary mb-2">Privacy &amp; Sovereignty by Design</h3>
-            <p class="text-sm text-t-secondary leading-relaxed">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Pillar 1 -->
+<div class="themed-card rounded-2xl p-5 sm:p-6">
+<div class="w-10 h-10 rounded-xl pill-brand inline-flex items-center justify-center mb-4">
+<svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-lg font-bold text-t-primary mb-2" data-i18n="index.t22">Privacy &amp; Sovereignty by Design</h3>
+<p class="text-sm text-t-secondary leading-relaxed" data-i18n="index.t23">
               Software should respect user ownership. Our mobile architectures prioritize 100% local-first execution, hardware-backed Android KeyStore security, 256-bit SQLCipher encryption, and zero-knowledge client-side cloud backups—eliminating unnecessary server dependencies and tracking.
             </p>
-          </div>
-
-          <!-- Pillar 2 -->
-          <div class="themed-card rounded-2xl p-5 sm:p-6">
-            <div class="w-10 h-10 rounded-xl pill-brand inline-flex items-center justify-center mb-4">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
-              </svg>
-            </div>
-            <h3 class="text-lg font-bold text-t-primary mb-2">Token- &amp; Compute-Efficient AI</h3>
-            <p class="text-sm text-t-secondary leading-relaxed">
+</div>
+<!-- Pillar 2 -->
+<div class="themed-card rounded-2xl p-5 sm:p-6">
+<div class="w-10 h-10 rounded-xl pill-brand inline-flex items-center justify-center mb-4">
+<svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M13 10V3L4 14h7v7l9-11h-7z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-lg font-bold text-t-primary mb-2" data-i18n="index.t24">Token- &amp; Compute-Efficient AI</h3>
+<p class="text-sm text-t-secondary leading-relaxed" data-i18n="index.t25">
               Rather than bloated cloud wrappers, we engineer multi-stage preprocessing pipelines, structured JSON schemas, on-device vector similarity engines, and local LLM workflows (Gemma 4) that maximize extraction accuracy while slashing token and inference costs.
             </p>
-          </div>
-
-          <!-- Pillar 3 -->
-          <div class="themed-card rounded-2xl p-5 sm:p-6 md:col-span-2 lg:col-span-1">
-            <div class="w-10 h-10 rounded-xl pill-brand inline-flex items-center justify-center mb-4">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
-              </svg>
-            </div>
-            <h3 class="text-lg font-bold text-t-primary mb-2">Craftsmanship Across Form Factors</h3>
-            <p class="text-sm text-t-secondary leading-relaxed">
+</div>
+<!-- Pillar 3 -->
+<div class="themed-card rounded-2xl p-5 sm:p-6 md:col-span-2 lg:col-span-1">
+<div class="w-10 h-10 rounded-xl pill-brand inline-flex items-center justify-center mb-4">
+<svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-lg font-bold text-t-primary mb-2" data-i18n="index.t26">Craftsmanship Across Form Factors</h3>
+<p class="text-sm text-t-secondary leading-relaxed" data-i18n="index.t27">
               Built natively with Kotlin and Jetpack Compose (Material 3 Expressive), every interface is tuned for sub-second cold starts, 16 KB page-size alignment for modern Android kernels, WCAG accessibility, and adaptive layouts across phones, foldables, tablets, and Windows desktop.
             </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Active Products & Eduplay Sub-Branch -->
-    <section id="apps" class="scroll-mt-20 py-16 sm:py-20 border-b themed-divider">
-      <div class="max-w-6xl w-full mx-auto px-4 sm:px-6">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-10 pb-3 border-b themed-divider">
-          <div>
-            <span class="text-xs uppercase tracking-widest text-brand font-mono font-semibold">Portfolio &amp; Ecosystem</span>
-            <h2 class="text-2xl sm:text-3xl font-bold text-t-primary tracking-tight mt-1">Products &amp; Sub-Branches</h2>
-          </div>
-          <span class="text-xs font-mono text-t-muted">Pomo-One Launching &bull; Others Under Development</span>
-        </div>
-
-        <!-- Symmetrical 6-card grid: 5 Android Apps + Eduplay Educational Sub-Branch -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- 1. Pomo-One (Flagship Launch) -->
-          <article class="themed-card themed-card-interactive rounded-2xl p-6 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between gap-3 mb-4">
-                <img src="/assets/pomoone/appicon_light.jpeg" alt="Pomo-One App Icon" class="w-12 h-12 rounded-[22%] object-cover flex-shrink-0" style="box-shadow: 0 4px 14px -1px rgba(0,0,0,0.18), 0 0 0 1px rgba(0,0,0,0.06);">
-                <span class="badge-pomo text-[11px] font-mono font-semibold px-2.5 py-1 rounded-full whitespace-nowrap">
+</div>
+</div>
+</div>
+</section>
+<!-- Active Products & Eduplay Sub-Branch -->
+<section class="scroll-mt-20 py-16 sm:py-20 border-b themed-divider" id="apps">
+<div class="max-w-6xl w-full mx-auto px-4 sm:px-6">
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-10 pb-3 border-b themed-divider">
+<div>
+<span class="text-xs uppercase tracking-widest text-brand font-mono font-semibold" data-i18n="index.t28">Portfolio &amp; Ecosystem</span>
+<h2 class="text-2xl sm:text-3xl font-bold text-t-primary tracking-tight mt-1" data-i18n="index.t29">Products &amp; Sub-Branches</h2>
+</div>
+<span class="text-xs font-mono text-t-muted" data-i18n="index.t30">Pomo-One Launching • Others Under Development</span>
+</div>
+<!-- Symmetrical 6-card grid: 5 Android Apps + Eduplay Educational Sub-Branch -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- 1. Pomo-One (Flagship Launch) -->
+<article class="themed-card themed-card-interactive rounded-2xl p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-3 mb-4">
+<img alt="Pomo-One App Icon" class="w-12 h-12 rounded-[22%] object-cover flex-shrink-0" src="/assets/pomoone/appicon_light.jpeg" style="box-shadow: 0 4px 14px -1px rgba(0,0,0,0.18), 0 0 0 1px rgba(0,0,0,0.06);"/>
+<span class="badge-pomo text-[11px] font-mono font-semibold px-2.5 py-1 rounded-full whitespace-nowrap" data-i18n="index.t31">
                   Launching Soon
                 </span>
-              </div>
-              <h3 class="text-2xl font-bold tracking-tight text-t-primary mb-2">Pomo-One</h3>
-              <p class="text-sm text-t-secondary leading-relaxed mb-5">
+</div>
+<h3 class="text-2xl font-bold tracking-tight text-t-primary mb-2">Pomo-One</h3>
+<p class="text-sm text-t-secondary leading-relaxed mb-5" data-i18n="index.t32">
                 A zero-distraction Swiss minimalist focus timer and deep-work instrument built for Android with zero internet permissions. Enforces cognitive boundaries using native Focus Shield (DND &amp; grayscale), multi-sensor pickup detection, an acoustic metronome, and an objective Focus Score dashboard.
               </p>
-              <div class="flex flex-wrap gap-1.5 mb-5">
-                <span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md">Zero Internet</span>
-                <span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md">Focus Shield</span>
-                <span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md">No Subscriptions</span>
-              </div>
-            </div>
-            <div class="flex items-center justify-between pt-4 border-t themed-divider">
-              <a href="/apps/pomoone.html" class="link-pomo text-sm font-semibold hover:underline inline-flex items-center gap-1">
-                <span>Product Details</span> <span aria-hidden="true">&rarr;</span>
-              </a>
-              <a href="/privacy/pomoone.html" class="text-xs text-t-muted hover:text-t-primary hover:underline">Privacy Policy</a>
-            </div>
-          </article>
-
-          <!-- 2. Telepath -->
-          <article class="themed-card themed-card-interactive rounded-2xl p-6 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between gap-3 mb-4">
-                <div class="w-12 h-12 rounded-xl badge-telepath flex items-center justify-center text-xl flex-shrink-0" aria-hidden="true">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path>
-                  </svg>
-                </div>
-                <span class="badge-telepath text-[11px] font-mono font-medium px-2.5 py-1 rounded-full whitespace-nowrap">
+<div class="flex flex-wrap gap-1.5 mb-5">
+<span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md" data-i18n="index.t33">Zero Internet</span>
+<span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md" data-i18n="index.t34">Focus Shield</span>
+<span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md" data-i18n="index.t35">No Subscriptions</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4 border-t themed-divider">
+<a class="link-pomo text-sm font-semibold hover:underline inline-flex items-center gap-1" href="/apps/pomoone.html">
+<span data-i18n="index.t36">Product Details</span> <span aria-hidden="true">→</span>
+</a>
+<a class="text-xs text-t-muted hover:text-t-primary hover:underline" data-i18n="index.t37" href="/privacy/pomoone.html">Privacy Policy</a>
+</div>
+</article>
+<!-- 2. Telepath -->
+<article class="themed-card themed-card-interactive rounded-2xl p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-3 mb-4">
+<div aria-hidden="true" class="w-12 h-12 rounded-xl badge-telepath flex items-center justify-center text-xl flex-shrink-0">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+</svg>
+</div>
+<span class="badge-telepath text-[11px] font-mono font-medium px-2.5 py-1 rounded-full whitespace-nowrap" data-i18n="index.t38">
                   Under Development
                 </span>
-              </div>
-              <h3 class="text-2xl font-bold tracking-tight text-t-primary mb-2">Telepath</h3>
-              <p class="text-sm text-t-secondary leading-relaxed mb-5">
+</div>
+<h3 class="text-2xl font-bold tracking-tight text-t-primary mb-2">Telepath</h3>
+<p class="text-sm text-t-secondary leading-relaxed mb-5" data-i18n="index.t39">
                 A private, local-first self-chat and thought-organization app secured by 256-bit SQLCipher encryption. Transforms fragmented text, voice notes, links, and images into follow-up threads, actionable tasks, and project workspaces with on-device semantic search and client-side encrypted Google Drive backups.
               </p>
-              <div class="flex flex-wrap gap-1.5 mb-5">
-                <span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md">SQLCipher 256</span>
-                <span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md">Semantic Search</span>
-                <span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md">25+ Locales</span>
-              </div>
-            </div>
-            <div class="flex items-center justify-between pt-4 border-t themed-divider">
-              <a href="/apps/telepath.html" class="link-telepath text-sm font-semibold hover:underline inline-flex items-center gap-1">
-                <span>Product Details</span> <span aria-hidden="true">&rarr;</span>
-              </a>
-              <a href="/privacy/telepath.html" class="text-xs text-t-muted hover:text-t-primary hover:underline">Privacy Policy</a>
-            </div>
-          </article>
-
-          <!-- 3. FortressFi -->
-          <article class="themed-card themed-card-interactive rounded-2xl p-6 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between gap-3 mb-4">
-                <div class="w-12 h-12 rounded-xl badge-fortress flex items-center justify-center flex-shrink-0" aria-hidden="true">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
-                  </svg>
-                </div>
-                <span class="badge-fortress text-[11px] font-mono font-medium px-2.5 py-1 rounded-full whitespace-nowrap">
+<div class="flex flex-wrap gap-1.5 mb-5">
+<span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md" data-i18n="index.t40">SQLCipher 256</span>
+<span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md" data-i18n="index.t41">Semantic Search</span>
+<span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md" data-i18n="index.t42">25+ Locales</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4 border-t themed-divider">
+<a class="link-telepath text-sm font-semibold hover:underline inline-flex items-center gap-1" href="/apps/telepath.html">
+<span data-i18n="index.t36">Product Details</span> <span aria-hidden="true">→</span>
+</a>
+<a class="text-xs text-t-muted hover:text-t-primary hover:underline" data-i18n="index.t37" href="/privacy/telepath.html">Privacy Policy</a>
+</div>
+</article>
+<!-- 3. FortressFi -->
+<article class="themed-card themed-card-interactive rounded-2xl p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-3 mb-4">
+<div aria-hidden="true" class="w-12 h-12 rounded-xl badge-fortress flex items-center justify-center flex-shrink-0">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+</svg>
+</div>
+<span class="badge-fortress text-[11px] font-mono font-medium px-2.5 py-1 rounded-full whitespace-nowrap" data-i18n="index.t38">
                   Under Development
                 </span>
-              </div>
-              <h3 class="text-2xl font-bold tracking-tight text-t-primary mb-2">FortressFi</h3>
-              <p class="text-sm text-t-secondary leading-relaxed mb-5">
+</div>
+<h3 class="text-2xl font-bold tracking-tight text-t-primary mb-2">FortressFi</h3>
+<p class="text-sm text-t-secondary leading-relaxed mb-5" data-i18n="index.t43">
                 An offline-first personal, family, and business financial manager with SQLCipher encryption and hardware-backed biometric vault isolation. Supports 170+ global currencies, localized Indian and Western numbering, multilingual voice expense parsing, and on-device ML Kit receipt OCR.
               </p>
-              <div class="flex flex-wrap gap-1.5 mb-5">
-                <span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md">170+ Currencies</span>
-                <span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md">Receipt OCR</span>
-                <span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md">Biometric Vault</span>
-              </div>
-            </div>
-            <div class="flex items-center justify-between pt-4 border-t themed-divider">
-              <a href="/apps/fortressfi.html" class="link-fortress text-sm font-semibold hover:underline inline-flex items-center gap-1">
-                <span>Product Details</span> <span aria-hidden="true">&rarr;</span>
-              </a>
-              <a href="/privacy/fortressfi.html" class="text-xs text-t-muted hover:text-t-primary hover:underline">Privacy Policy</a>
-            </div>
-          </article>
-
-          <!-- 4. Fitrep -->
-          <article class="themed-card themed-card-interactive rounded-2xl p-6 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between gap-3 mb-4">
-                <div class="w-12 h-12 rounded-xl badge-fitrep flex items-center justify-center flex-shrink-0" aria-hidden="true">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 12h16M7 8v8m10-8v8M2 10v4m20-4v4"></path>
-                  </svg>
-                </div>
-                <span class="badge-fitrep text-[11px] font-mono font-medium px-2.5 py-1 rounded-full whitespace-nowrap">
+<div class="flex flex-wrap gap-1.5 mb-5">
+<span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md" data-i18n="index.t44">170+ Currencies</span>
+<span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md" data-i18n="index.t45">Receipt OCR</span>
+<span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md" data-i18n="index.t46">Biometric Vault</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4 border-t themed-divider">
+<a class="link-fortress text-sm font-semibold hover:underline inline-flex items-center gap-1" href="/apps/fortressfi.html">
+<span data-i18n="index.t36">Product Details</span> <span aria-hidden="true">→</span>
+</a>
+<a class="text-xs text-t-muted hover:text-t-primary hover:underline" data-i18n="index.t37" href="/privacy/fortressfi.html">Privacy Policy</a>
+</div>
+</article>
+<!-- 4. Fitrep -->
+<article class="themed-card themed-card-interactive rounded-2xl p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-3 mb-4">
+<div aria-hidden="true" class="w-12 h-12 rounded-xl badge-fitrep flex items-center justify-center flex-shrink-0">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M4 12h16M7 8v8m10-8v8M2 10v4m20-4v4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+</svg>
+</div>
+<span class="badge-fitrep text-[11px] font-mono font-medium px-2.5 py-1 rounded-full whitespace-nowrap" data-i18n="index.t38">
                   Under Development
                 </span>
-              </div>
-              <h3 class="text-2xl font-bold tracking-tight text-t-primary mb-2">Fitrep</h3>
-              <p class="text-sm text-t-secondary leading-relaxed mb-5">
+</div>
+<h3 class="text-2xl font-bold tracking-tight text-t-primary mb-2">Fitrep</h3>
+<p class="text-sm text-t-secondary leading-relaxed mb-5" data-i18n="index.t47">
                 A native Android strength progression and workout tracking app built with Kotlin, Jetpack Compose, and Room. Features live session timers, interactive warmup and routine checklists, post-workout hydration calculations, and an AI workout plan generator importing structured routines from ChatGPT or Gemini.
               </p>
-              <div class="flex flex-wrap gap-1.5 mb-5">
-                <span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md">Live Timers</span>
-                <span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md">AI Plan Import</span>
-                <span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md">Offline-First</span>
-              </div>
-            </div>
-            <div class="flex items-center justify-between pt-4 border-t themed-divider">
-              <a href="/apps/fitrep.html" class="link-fitrep text-sm font-semibold hover:underline inline-flex items-center gap-1">
-                <span>Product Preview</span> <span aria-hidden="true">&rarr;</span>
-              </a>
-              <span class="text-xs font-mono text-t-muted">Android App</span>
-            </div>
-          </article>
-
-          <!-- 5. myca -->
-          <article class="themed-card themed-card-interactive rounded-2xl p-6 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between gap-3 mb-4">
-                <div class="w-12 h-12 rounded-xl badge-myca flex items-center justify-center flex-shrink-0" aria-hidden="true">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
-                  </svg>
-                </div>
-                <span class="badge-myca text-[11px] font-mono font-medium px-2.5 py-1 rounded-full whitespace-nowrap">
+<div class="flex flex-wrap gap-1.5 mb-5">
+<span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md" data-i18n="index.t48">Live Timers</span>
+<span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md" data-i18n="index.t49">AI Plan Import</span>
+<span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md" data-i18n="index.t50">Offline-First</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4 border-t themed-divider">
+<a class="link-fitrep text-sm font-semibold hover:underline inline-flex items-center gap-1" href="/apps/fitrep.html">
+<span data-i18n="index.t51">Product Preview</span> <span aria-hidden="true">→</span>
+</a>
+<span class="text-xs font-mono text-t-muted" data-i18n="index.t52">Android App</span>
+</div>
+</article>
+<!-- 5. myca -->
+<article class="themed-card themed-card-interactive rounded-2xl p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-3 mb-4">
+<div aria-hidden="true" class="w-12 h-12 rounded-xl badge-myca flex items-center justify-center flex-shrink-0">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+</svg>
+</div>
+<span class="badge-myca text-[11px] font-mono font-medium px-2.5 py-1 rounded-full whitespace-nowrap" data-i18n="index.t38">
                   Under Development
                 </span>
-              </div>
-              <h3 class="text-2xl font-bold tracking-tight text-t-primary mb-2">myca</h3>
-              <p class="text-sm text-t-secondary leading-relaxed mb-5">
+</div>
+<h3 class="text-2xl font-bold tracking-tight text-t-primary mb-2">myca</h3>
+<p class="text-sm text-t-secondary leading-relaxed mb-5" data-i18n="index.t53">
                 An offline-first revision platform designed for CA Intermediate candidates preparing for Financial Management and Strategic Management. Combines SuperMemo SM-2 spaced repetition with interactive 3D flip flashcards, micro-tests, exam readiness analytics, and a draggable motivational overlay.
               </p>
-              <div class="flex flex-wrap gap-1.5 mb-5">
-                <span class="badge-eduplay text-[11px] font-mono px-2 py-0.5 rounded-md">Eduplay Division</span>
-                <span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md">SuperMemo SM-2</span>
-                <span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md">3D Flashcards</span>
-              </div>
-            </div>
-            <div class="flex items-center justify-between pt-4 border-t themed-divider">
-              <a href="/apps/myca.html" class="link-myca text-sm font-semibold hover:underline inline-flex items-center gap-1">
-                <span>Product Preview</span> <span aria-hidden="true">&rarr;</span>
-              </a>
-              <span class="text-xs font-mono text-t-muted">CA Intermediate</span>
-            </div>
-          </article>
-
-          <!-- 6. Eduplay (Educational Sub-Branch) -->
-          <article class="themed-card-dashed rounded-2xl p-6 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between gap-3 mb-4">
-                <div class="w-12 h-12 rounded-xl badge-eduplay flex items-center justify-center flex-shrink-0" aria-hidden="true">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222"></path>
-                  </svg>
-                </div>
-                <span class="badge-eduplay text-[11px] font-mono font-semibold px-2.5 py-1 rounded-full whitespace-nowrap">
+<div class="flex flex-wrap gap-1.5 mb-5">
+<span class="badge-eduplay text-[11px] font-mono px-2 py-0.5 rounded-md" data-i18n="index.t54">Eduplay Division</span>
+<span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md" data-i18n="index.t55">SuperMemo SM-2</span>
+<span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md" data-i18n="index.t56">3D Flashcards</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4 border-t themed-divider">
+<a class="link-myca text-sm font-semibold hover:underline inline-flex items-center gap-1" href="/apps/myca.html">
+<span data-i18n="index.t51">Product Preview</span> <span aria-hidden="true">→</span>
+</a>
+<span class="text-xs font-mono text-t-muted" data-i18n="index.t57">CA Intermediate</span>
+</div>
+</article>
+<!-- 6. Eduplay (Educational Sub-Branch) -->
+<article class="themed-card-dashed rounded-2xl p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-3 mb-4">
+<div aria-hidden="true" class="w-12 h-12 rounded-xl badge-eduplay flex items-center justify-center flex-shrink-0">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+</svg>
+</div>
+<span class="badge-eduplay text-[11px] font-mono font-semibold px-2.5 py-1 rounded-full whitespace-nowrap" data-i18n="index.t58">
                   EdTech Sub-Branch
                 </span>
-              </div>
-              <h3 class="text-2xl font-bold tracking-tight text-t-primary mb-2">Eduplay</h3>
-              <p class="text-sm text-t-secondary leading-relaxed mb-5">
-                Ayengee Labs&rsquo; dedicated educational applications sub-branch. Focuses on adaptive spaced-repetition tools, automated syllabus structuring, and distraction-free study apps—currently incubating <strong class="text-t-primary">myca</strong> and upcoming exam-prep suites.
+</div>
+<h3 class="text-2xl font-bold tracking-tight text-t-primary mb-2">Eduplay</h3>
+<p class="text-sm text-t-secondary leading-relaxed mb-5" data-i18n-html="index.t59">
+                Ayengee Labs’ dedicated educational applications sub-branch. Focuses on adaptive spaced-repetition tools, automated syllabus structuring, and distraction-free study apps—currently incubating <strong class="text-t-primary">myca</strong> and upcoming exam-prep suites.
               </p>
-              <div class="flex flex-wrap gap-1.5 mb-5">
-                <span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md">Sub-Branch</span>
-                <span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md">Family Safe</span>
-                <span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md">Zero Ads</span>
-              </div>
-            </div>
-            <div class="flex items-center justify-between pt-4 border-t themed-divider">
-              <a href="/apps/eduplay.html" class="link-eduplay text-sm font-semibold hover:underline inline-flex items-center gap-1">
-                <span>Explore Division</span> <span aria-hidden="true">&rarr;</span>
-              </a>
-              <a href="/privacy/eduplay.html" class="text-xs text-t-muted hover:text-t-primary hover:underline">Privacy Policy</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Hire Us — 6 Structured Engineering Services -->
-    <section id="services" class="scroll-mt-20 py-16 sm:py-20 border-b themed-divider themed-section-alt">
-      <div class="max-w-6xl w-full mx-auto px-4 sm:px-6">
-        <div class="max-w-3xl mb-10">
-          <span class="text-xs uppercase tracking-widest text-brand font-mono font-semibold">Hire Us &bull; Capabilities</span>
-          <h2 class="text-2xl sm:text-3xl font-bold text-t-primary tracking-tight mt-2">Engineering Services</h2>
-          <p class="text-sm sm:text-base text-t-secondary mt-2">
+<div class="flex flex-wrap gap-1.5 mb-5">
+<span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md" data-i18n="index.t60">Sub-Branch</span>
+<span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md" data-i18n="index.t61">Family Safe</span>
+<span class="chip-neutral text-[11px] font-mono px-2 py-0.5 rounded-md" data-i18n="index.t62">Zero Ads</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4 border-t themed-divider">
+<a class="link-eduplay text-sm font-semibold hover:underline inline-flex items-center gap-1" href="/apps/eduplay.html">
+<span data-i18n="index.t63">Explore Division</span> <span aria-hidden="true">→</span>
+</a>
+<a class="text-xs text-t-muted hover:text-t-primary hover:underline" data-i18n="index.t37" href="/privacy/eduplay.html">Privacy Policy</a>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Hire Us — 6 Structured Engineering Services -->
+<section class="scroll-mt-20 py-16 sm:py-20 border-b themed-divider themed-section-alt" id="services">
+<div class="max-w-6xl w-full mx-auto px-4 sm:px-6">
+<div class="max-w-3xl mb-10">
+<span class="text-xs uppercase tracking-widest text-brand font-mono font-semibold" data-i18n="index.t64">Hire Us • Capabilities</span>
+<h2 class="text-2xl sm:text-3xl font-bold text-t-primary tracking-tight mt-2" data-i18n="index.t65">Engineering Services</h2>
+<p class="text-sm sm:text-base text-t-secondary mt-2" data-i18n="index.t66">
             Partner with Ayengee Labs for end-to-end native Android delivery, token-efficient AI orchestration, offline-first security engineering, and automated data platforms.
           </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- Service 1 -->
-          <div class="themed-card rounded-2xl p-6 flex flex-col justify-between">
-            <div>
-              <div class="text-xs font-mono text-brand font-semibold mb-2">01 &bull; MOBILE</div>
-              <h3 class="text-lg font-bold text-t-primary leading-snug">Custom Native Android App Development</h3>
-              <p class="text-xs font-medium text-t-muted mt-1 mb-3">High-performance, modern Android applications built from first principles.</p>
-              <p class="text-sm text-t-secondary leading-relaxed mb-4">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Service 1 -->
+<div class="themed-card rounded-2xl p-6 flex flex-col justify-between">
+<div>
+<div class="text-xs font-mono text-brand font-semibold mb-2" data-i18n="index.t117">01 • MOBILE</div>
+<h3 class="text-lg font-bold text-t-primary leading-snug" data-i18n="index.t67">Custom Native Android App Development</h3>
+<p class="text-xs font-medium text-t-muted mt-1 mb-3" data-i18n="index.t68">High-performance, modern Android applications built from first principles.</p>
+<p class="text-sm text-t-secondary leading-relaxed mb-4" data-i18n="index.t69">
                 End-to-end architecture, UI/UX design, and Play Store deployment with Kotlin, Jetpack Compose, and Material 3—tailored for phones, tablets, foldables, and PC to pass strict Play Console reviews.
               </p>
-              <ul class="text-xs text-t-secondary space-y-1.5 mb-4 list-disc pl-4">
-                <li>Jetpack Compose UI &amp; Glance Home Widgets</li>
-                <li>Offline-first Room/SQLite &amp; WorkManager</li>
-                <li>Play Billing 7/8 (IAP &amp; Subscriptions)</li>
-                <li>Multi-language localization &amp; WCAG accessibility</li>
-              </ul>
-              <div class="flex flex-wrap gap-1.5 mb-4">
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Kotlin</span>
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Compose</span>
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Material 3</span>
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Hilt/Koin</span>
-              </div>
+<ul class="text-xs text-t-secondary space-y-1.5 mb-4 list-disc pl-4">
+<li data-i18n="index.t70">Jetpack Compose UI &amp; Glance Home Widgets</li>
+<li data-i18n="index.t71">Offline-first Room/SQLite &amp; WorkManager</li>
+<li data-i18n="index.t72">Play Billing 7/8 (IAP &amp; Subscriptions)</li>
+<li data-i18n="index.t73">Multi-language localization &amp; WCAG accessibility</li>
+</ul>
+<div class="flex flex-wrap gap-1.5 mb-4">
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Kotlin</span>
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Compose</span>
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Material 3</span>
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Hilt/Koin</span>
+</div>
+</div>
+<div class="pt-3 border-t themed-divider text-xs text-t-muted">
+<strong class="text-t-primary">Proof:</strong> 5+ Android architectures (<em>Telepath, Pomo-One, FortressFi, Fitrep, myca</em>).
             </div>
-            <div class="pt-3 border-t themed-divider text-xs text-t-muted">
-              <strong class="text-t-primary">Proof:</strong> 5+ Android architectures (<em>Telepath, Pomo-One, FortressFi, Fitrep, myca</em>).
-            </div>
-          </div>
-
-          <!-- Service 2 -->
-          <div class="themed-card rounded-2xl p-6 flex flex-col justify-between">
-            <div>
-              <div class="text-xs font-mono text-brand font-semibold mb-2">02 &bull; MOBILE AI</div>
-              <h3 class="text-lg font-bold text-t-primary leading-snug">AI-Integrated Mobile Applications</h3>
-              <p class="text-xs font-medium text-t-muted mt-1 mb-3">Intelligent mobile workflows powered by on-device ML &amp; structured LLMs.</p>
-              <p class="text-sm text-t-secondary leading-relaxed mb-4">
+</div>
+<!-- Service 2 -->
+<div class="themed-card rounded-2xl p-6 flex flex-col justify-between">
+<div>
+<div class="text-xs font-mono text-brand font-semibold mb-2" data-i18n="index.t118">02 • MOBILE AI</div>
+<h3 class="text-lg font-bold text-t-primary leading-snug" data-i18n="index.t74">AI-Integrated Mobile Applications</h3>
+<p class="text-xs font-medium text-t-muted mt-1 mb-3" data-i18n="index.t75">Intelligent mobile workflows powered by on-device ML &amp; structured LLMs.</p>
+<p class="text-sm text-t-secondary leading-relaxed mb-4" data-i18n="index.t76">
                 Practical artificial intelligence embedded directly into mobile flows without sacrificing speed or privacy—from voice intent parsing and receipt OCR to structured LLM JSON importers.
               </p>
-              <ul class="text-xs text-t-secondary space-y-1.5 mb-4 list-disc pl-4">
-                <li>On-device semantic search &amp; TF-IDF/Cosine similarity</li>
-                <li>Multi-locale speech-to-text pipelines</li>
-                <li>ML Kit OCR &amp; document scanning</li>
-                <li>Structured LLM coaching &amp; plan generators</li>
-              </ul>
-              <div class="flex flex-wrap gap-1.5 mb-4">
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">ML Kit</span>
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">MediaPipe</span>
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Gemini / OpenAI</span>
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Coroutines</span>
-              </div>
+<ul class="text-xs text-t-secondary space-y-1.5 mb-4 list-disc pl-4">
+<li data-i18n="index.t77">On-device semantic search &amp; TF-IDF/Cosine similarity</li>
+<li data-i18n="index.t78">Multi-locale speech-to-text pipelines</li>
+<li data-i18n="index.t79">ML Kit OCR &amp; document scanning</li>
+<li data-i18n="index.t80">Structured LLM coaching &amp; plan generators</li>
+</ul>
+<div class="flex flex-wrap gap-1.5 mb-4">
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">ML Kit</span>
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">MediaPipe</span>
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Gemini / OpenAI</span>
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Coroutines</span>
+</div>
+</div>
+<div class="pt-3 border-t themed-divider text-xs text-t-muted">
+<strong class="text-t-primary">Proof:</strong> 10+ language voice parsing (<em>FortressFi</em>), 25+ locale dictation (<em>Telepath</em>), AI plans (<em>Fitrep</em>).
             </div>
-            <div class="pt-3 border-t themed-divider text-xs text-t-muted">
-              <strong class="text-t-primary">Proof:</strong> 10+ language voice parsing (<em>FortressFi</em>), 25+ locale dictation (<em>Telepath</em>), AI plans (<em>Fitrep</em>).
-            </div>
-          </div>
-
-          <!-- Service 3 -->
-          <div class="themed-card rounded-2xl p-6 flex flex-col justify-between">
-            <div>
-              <div class="text-xs font-mono text-brand font-semibold mb-2">03 &bull; LLM PIPELINES</div>
-              <h3 class="text-lg font-bold text-t-primary leading-snug">LLM Data Pipelines &amp; Token Optimization</h3>
-              <p class="text-xs font-medium text-t-muted mt-1 mb-3">Lossless document extraction and context compression for production AI.</p>
-              <p class="text-sm text-t-secondary leading-relaxed mb-4">
+</div>
+<!-- Service 3 -->
+<div class="themed-card rounded-2xl p-6 flex flex-col justify-between">
+<div>
+<div class="text-xs font-mono text-brand font-semibold mb-2" data-i18n="index.t119">03 • LLM PIPELINES</div>
+<h3 class="text-lg font-bold text-t-primary leading-snug" data-i18n="index.t81">LLM Data Pipelines &amp; Token Optimization</h3>
+<p class="text-xs font-medium text-t-muted mt-1 mb-3" data-i18n="index.t82">Lossless document extraction and context compression for production AI.</p>
+<p class="text-sm text-t-secondary leading-relaxed mb-4" data-i18n="index.t83">
                 Raw PDFs and design trees waste context windows and inflate API bills. We engineer multi-stage preprocessing, chunking, and schema-enforced extraction engines for clean, LLM-ready output.
               </p>
-              <ul class="text-xs text-t-secondary space-y-1.5 mb-4 list-disc pl-4">
-                <li>Unstructured PDF-to-JSON knowledge extraction</li>
-                <li>Concept-aware chunking &amp; schema enforcement</li>
-                <li>Prompt &amp; context compression pipelines</li>
-                <li>Automated token/byte ablation benchmarking</li>
-              </ul>
-              <div class="flex flex-wrap gap-1.5 mb-4">
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Python</span>
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Gemma 4</span>
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">MARKER PDF</span>
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">tiktoken</span>
-              </div>
+<ul class="text-xs text-t-secondary space-y-1.5 mb-4 list-disc pl-4">
+<li data-i18n="index.t84">Unstructured PDF-to-JSON knowledge extraction</li>
+<li data-i18n="index.t85">Concept-aware chunking &amp; schema enforcement</li>
+<li data-i18n="index.t86">Prompt &amp; context compression pipelines</li>
+<li data-i18n="index.t87">Automated token/byte ablation benchmarking</li>
+</ul>
+<div class="flex flex-wrap gap-1.5 mb-4">
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Python</span>
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Gemma 4</span>
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">MARKER PDF</span>
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">tiktoken</span>
+</div>
+</div>
+<div class="pt-3 border-t themed-divider text-xs text-t-muted">
+<strong class="text-t-primary">Proof:</strong> ~85% token reduction on Figma-to-Code UI trees; 500+ textbook pages → 25-field JSON.
             </div>
-            <div class="pt-3 border-t themed-divider text-xs text-t-muted">
-              <strong class="text-t-primary">Proof:</strong> ~85% token reduction on Figma-to-Code UI trees; 500+ textbook pages &rarr; 25-field JSON.
-            </div>
-          </div>
-
-          <!-- Service 4 -->
-          <div class="themed-card rounded-2xl p-6 flex flex-col justify-between">
-            <div>
-              <div class="text-xs font-mono text-brand font-semibold mb-2">04 &bull; SECURITY</div>
-              <h3 class="text-lg font-bold text-t-primary leading-snug">Security-First &amp; Offline-First Systems</h3>
-              <p class="text-xs font-medium text-t-muted mt-1 mb-3">Zero-knowledge storage, biometric locks, and air-gapped reliability.</p>
-              <p class="text-sm text-t-secondary leading-relaxed mb-4">
+</div>
+<!-- Service 4 -->
+<div class="themed-card rounded-2xl p-6 flex flex-col justify-between">
+<div>
+<div class="text-xs font-mono text-brand font-semibold mb-2" data-i18n="index.t120">04 • SECURITY</div>
+<h3 class="text-lg font-bold text-t-primary leading-snug" data-i18n="index.t88">Security-First &amp; Offline-First Systems</h3>
+<p class="text-xs font-medium text-t-muted mt-1 mb-3" data-i18n="index.t89">Zero-knowledge storage, biometric locks, and air-gapped reliability.</p>
+<p class="text-sm text-t-secondary leading-relaxed mb-4" data-i18n="index.t90">
                 Engineered for fintech, healthcare, legal, and productivity domains where data leaks are unacceptable—operating 100% offline with hardware-backed cryptography and private cloud backups.
               </p>
-              <ul class="text-xs text-t-secondary space-y-1.5 mb-4 list-disc pl-4">
-                <li>256-bit SQLCipher encrypted local databases</li>
-                <li>Android KeyStore &amp; BiometricPrompt CryptoObject</li>
-                <li>AES-256-GCM client-side Google Drive backups</li>
-                <li>GDPR / DPDP compliance erasure workflows</li>
-              </ul>
-              <div class="flex flex-wrap gap-1.5 mb-4">
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">SQLCipher</span>
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">KeyStore</span>
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Biometric API</span>
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">AES-256-GCM</span>
-              </div>
+<ul class="text-xs text-t-secondary space-y-1.5 mb-4 list-disc pl-4">
+<li data-i18n="index.t91">256-bit SQLCipher encrypted local databases</li>
+<li data-i18n="index.t92">Android KeyStore &amp; BiometricPrompt CryptoObject</li>
+<li data-i18n="index.t93">AES-256-GCM client-side Google Drive backups</li>
+<li data-i18n="index.t94">GDPR / DPDP compliance erasure workflows</li>
+</ul>
+<div class="flex flex-wrap gap-1.5 mb-4">
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">SQLCipher</span>
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">KeyStore</span>
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Biometric API</span>
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">AES-256-GCM</span>
+</div>
+</div>
+<div class="pt-3 border-t themed-divider text-xs text-t-muted">
+<strong class="text-t-primary">Proof:</strong> Multi-vault biometric isolation (<em>FortressFi</em>) &amp; zero-knowledge cloud vaults (<em>Telepath</em>).
             </div>
-            <div class="pt-3 border-t themed-divider text-xs text-t-muted">
-              <strong class="text-t-primary">Proof:</strong> Multi-vault biometric isolation (<em>FortressFi</em>) &amp; zero-knowledge cloud vaults (<em>Telepath</em>).
-            </div>
-          </div>
-
-          <!-- Service 5 -->
-          <div class="themed-card rounded-2xl p-6 flex flex-col justify-between">
-            <div>
-              <div class="text-xs font-mono text-brand font-semibold mb-2">05 &bull; DATA &amp; ML</div>
-              <h3 class="text-lg font-bold text-t-primary leading-snug">Automated ETL &amp; Predictive Dashboards</h3>
-              <p class="text-xs font-medium text-t-muted mt-1 mb-3">Turn scattered data into automated pipelines and real-time intelligence.</p>
-              <p class="text-sm text-t-secondary leading-relaxed mb-4">
+</div>
+<!-- Service 5 -->
+<div class="themed-card rounded-2xl p-6 flex flex-col justify-between">
+<div>
+<div class="text-xs font-mono text-brand font-semibold mb-2" data-i18n="index.t121">05 • DATA &amp; ML</div>
+<h3 class="text-lg font-bold text-t-primary leading-snug" data-i18n="index.t95">Automated ETL &amp; Predictive Dashboards</h3>
+<p class="text-xs font-medium text-t-muted mt-1 mb-3" data-i18n="index.t96">Turn scattered data into automated pipelines and real-time intelligence.</p>
+<p class="text-sm text-t-secondary leading-relaxed mb-4" data-i18n="index.t97">
                 Repeatable data ingestion pipelines, real-time API monitors, and machine learning forecasting models paired with interactive analytical dashboards and automated multi-channel alerts.
               </p>
-              <ul class="text-xs text-t-secondary space-y-1.5 mb-4 list-disc pl-4">
-                <li>Automated web scraping &amp; SQL/SQLite ETL</li>
-                <li>Real-time geospatial &amp; sensor data ingestion</li>
-                <li>Predictive ML modeling &amp; forecasting</li>
-                <li>Automated SMS &amp; social alert workflows</li>
-              </ul>
-              <div class="flex flex-wrap gap-1.5 mb-4">
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Pandas</span>
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">XGBoost</span>
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Streamlit</span>
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Plotly / Twilio</span>
-              </div>
+<ul class="text-xs text-t-secondary space-y-1.5 mb-4 list-disc pl-4">
+<li data-i18n="index.t98">Automated web scraping &amp; SQL/SQLite ETL</li>
+<li data-i18n="index.t99">Real-time geospatial &amp; sensor data ingestion</li>
+<li data-i18n="index.t100">Predictive ML modeling &amp; forecasting</li>
+<li data-i18n="index.t101">Automated SMS &amp; social alert workflows</li>
+</ul>
+<div class="flex flex-wrap gap-1.5 mb-4">
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Pandas</span>
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">XGBoost</span>
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Streamlit</span>
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Plotly / Twilio</span>
+</div>
+</div>
+<div class="pt-3 border-t themed-divider text-xs text-t-muted">
+<strong class="text-t-primary">Proof:</strong> Real-time USGS seismic risk dashboard with SMS alerts &amp; financial batch ETL pipelines.
             </div>
-            <div class="pt-3 border-t themed-divider text-xs text-t-muted">
-              <strong class="text-t-primary">Proof:</strong> Real-time USGS seismic risk dashboard with SMS alerts &amp; financial batch ETL pipelines.
-            </div>
-          </div>
-
-          <!-- Service 6 -->
-          <div class="themed-card rounded-2xl p-6 flex flex-col justify-between">
-            <div>
-              <div class="text-xs font-mono text-brand font-semibold mb-2">06 &bull; EDTECH</div>
-              <h3 class="text-lg font-bold text-t-primary leading-snug">EdTech &amp; Spaced-Repetition Systems</h3>
-              <p class="text-xs font-medium text-t-muted mt-1 mb-3">Adaptive learning engines, flashcards, and exam-prep platforms.</p>
-              <p class="text-sm text-t-secondary leading-relaxed mb-4">
+</div>
+<!-- Service 6 -->
+<div class="themed-card rounded-2xl p-6 flex flex-col justify-between">
+<div>
+<div class="text-xs font-mono text-brand font-semibold mb-2" data-i18n="index.t122">06 • EDTECH</div>
+<h3 class="text-lg font-bold text-t-primary leading-snug" data-i18n="index.t102">EdTech &amp; Spaced-Repetition Systems</h3>
+<p class="text-xs font-medium text-t-muted mt-1 mb-3" data-i18n="index.t103">Adaptive learning engines, flashcards, and exam-prep platforms.</p>
+<p class="text-sm text-t-secondary leading-relaxed mb-4" data-i18n="index.t104">
                 Engaging, high-retention learning platforms pairing cognitive science algorithms (SuperMemo SM-2) with structured syllabus ingestion, mastery analytics, and distraction-free study UI.
               </p>
-              <ul class="text-xs text-t-secondary space-y-1.5 mb-4 list-disc pl-4">
-                <li>SuperMemo SM-2 spaced-repetition schedulers</li>
-                <li>Interactive flashcard &amp; micro-test modules</li>
-                <li>Exam readiness &amp; mastery dashboards</li>
-                <li>Automated study material JSON pipelines</li>
-              </ul>
-              <div class="flex flex-wrap gap-1.5 mb-4">
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">SM-2</span>
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Compose</span>
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Room</span>
-                <span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Python Extractors</span>
-              </div>
+<ul class="text-xs text-t-secondary space-y-1.5 mb-4 list-disc pl-4">
+<li data-i18n="index.t105">SuperMemo SM-2 spaced-repetition schedulers</li>
+<li data-i18n="index.t106">Interactive flashcard &amp; micro-test modules</li>
+<li data-i18n="index.t107">Exam readiness &amp; mastery dashboards</li>
+<li data-i18n="index.t108">Automated study material JSON pipelines</li>
+</ul>
+<div class="flex flex-wrap gap-1.5 mb-4">
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">SM-2</span>
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Compose</span>
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Room</span>
+<span class="chip-neutral text-[10px] font-mono px-2 py-0.5 rounded">Python Extractors</span>
+</div>
+</div>
+<div class="pt-3 border-t themed-divider text-xs text-t-muted">
+<strong class="text-t-primary">Proof:</strong> Built <em>myca</em> (CA Intermediate FM/SM revision platform under the <em>Eduplay</em> division).
             </div>
-            <div class="pt-3 border-t themed-divider text-xs text-t-muted">
-              <strong class="text-t-primary">Proof:</strong> Built <em>myca</em> (CA Intermediate FM/SM revision platform under the <em>Eduplay</em> division).
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Custom Project / Hire Us CTA Banner (Mirrored from Company Profile Section 3) -->
-    <section class="py-16 sm:py-20">
-      <div class="max-w-6xl w-full mx-auto px-4 sm:px-6">
-        <div class="themed-cta-banner rounded-3xl p-6 sm:p-10 lg:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-6 sm:gap-8">
-          <div class="max-w-2xl">
-            <span class="pill-brand inline-block text-[11px] font-mono font-semibold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
+</div>
+</div>
+</div>
+</section>
+<!-- Custom Project / Hire Us CTA Banner (Mirrored from Company Profile Section 3) -->
+<section class="py-16 sm:py-20">
+<div class="max-w-6xl w-full mx-auto px-4 sm:px-6">
+<div class="themed-cta-banner rounded-3xl p-6 sm:p-10 lg:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-6 sm:gap-8">
+<div class="max-w-2xl">
+<span class="pill-brand inline-block text-[11px] font-mono font-semibold uppercase tracking-wider px-3 py-1 rounded-full mb-4" data-i18n="index.t109">
               Available for Custom Engagements
             </span>
-            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-t-primary tracking-tight">
+<h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-t-primary tracking-tight" data-i18n="index.t110">
               Custom Android Apps &amp; AI Systems Built on Demand
             </h2>
-            <p class="text-sm sm:text-base text-t-secondary mt-3 leading-relaxed">
+<p class="text-sm sm:text-base text-t-secondary mt-3 leading-relaxed" data-i18n="index.t111">
               Ayengee Labs partners with founders, businesses, and creators to design and build custom native Android applications, on-device AI automations, and offline-first tools—from MVP architecture to Google Play Console compliance and launch.
             </p>
-          </div>
-          <div class="flex flex-col sm:flex-row lg:flex-col gap-3 flex-shrink-0">
-            <a href="mailto:ayengee@gmail.com?subject=Custom%20Android%20App%20Inquiry" class="btn-brand px-6 py-3.5 rounded-xl text-sm font-semibold text-center whitespace-nowrap">
-              Inquire via Email &rarr;
+</div>
+<div class="flex flex-col sm:flex-row lg:flex-col gap-3 flex-shrink-0">
+<a class="btn-brand px-6 py-3.5 rounded-xl text-sm font-semibold text-center whitespace-nowrap" data-i18n="index.t112" href="mailto:ayengee@gmail.com?subject=Custom%20Android%20App%20Inquiry">
+              Inquire via Email →
             </a>
-            <a href="/contact.html" class="btn-secondary px-6 py-3.5 rounded-xl text-sm font-semibold text-center whitespace-nowrap">
+<a class="btn-secondary px-6 py-3.5 rounded-xl text-sm font-semibold text-center whitespace-nowrap" data-i18n="index.t113" href="/contact.html">
               Contact &amp; Office Details
             </a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="themed-footer border-t py-8 px-4 sm:px-6 text-xs">
-    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
-      <div class="flex items-center gap-2.5">
-        <span class="brand-logo-wrap" style="padding: 2px; border-radius: 7px;">
-          <img src="/assets/brand/logo-64.png" alt="Ayengee Labs" width="24" height="24" class="w-6 h-6 object-contain">
-        </span>
-        <span>&copy; 2026 Ayengee Labs &bull; Nagpur, Maharashtra, India</span>
-      </div>
-      <div class="flex flex-wrap items-center justify-center gap-4">
-        <a href="#apps" class="themed-nav-link hover:underline">Products</a>
-        <a href="#services" class="themed-nav-link hover:underline">Services</a>
-        <a href="/contact.html" class="themed-nav-link hover:underline">Contact &amp; Support</a>
-        <a href="https://github.com/ayengeelabs/ayengeelabs.github.io" target="_blank" rel="noopener noreferrer" class="themed-nav-link hover:underline">GitHub</a>
-      </div>
-    </div>
-  </footer>
-
-  <script src="/assets/brand/theme.js"></script>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="themed-footer border-t py-8 px-4 sm:px-6 text-xs">
+<div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+<div class="flex items-center gap-2.5">
+<span class="brand-logo-wrap" style="padding: 2px; border-radius: 7px;">
+<img alt="Ayengee Labs" class="w-6 h-6 object-contain" height="24" src="/assets/brand/logo-64.png" width="24"/>
+</span>
+<span data-i18n="index.t114">© 2026 Ayengee Labs • Nagpur, Maharashtra, India</span>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-4">
+<a class="themed-nav-link hover:underline" data-i18n="index.t2" href="#apps">Products</a>
+<a class="themed-nav-link hover:underline" data-i18n="index.t3" href="#services">Services</a>
+<a class="themed-nav-link hover:underline" data-i18n="index.t5" href="/contact.html">Contact &amp; Support</a>
+<a class="themed-nav-link hover:underline" href="https://github.com/ayengeelabs/ayengeelabs.github.io" rel="noopener noreferrer" target="_blank">GitHub</a>
+</div>
+</div>
+</footer>
+<script src="/assets/i18n/i18n.js"></script>
+<script src="/assets/brand/theme.js"></script>
 </body>
 </html>

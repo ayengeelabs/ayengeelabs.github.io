@@ -21,6 +21,19 @@
     }
   }
 
+  function getTranslatedThemeMeta(t) {
+    var dict = window.AyengeeI18n && window.AyengeeI18n.getDict ? window.AyengeeI18n.getDict() : null;
+    if (!dict) return t;
+    return {
+      id: t.id,
+      label: dict['theme.' + t.id + '.label'] || t.label,
+      short: dict['theme.' + t.id + '.short'] || t.short,
+      desc: dict['theme.' + t.id + '.desc'] || t.desc,
+      swatch: t.swatch,
+      ring: t.ring
+    };
+  }
+
   function applyTheme(themeId) {
     var next = VALID_IDS.has(themeId) ? themeId : DEFAULT_THEME;
     document.documentElement.setAttribute('data-theme', next);
@@ -29,7 +42,8 @@
     } catch (e) {}
 
     // Update every mounted switcher UI on the page
-    var themeMeta = THEMES.find(function (t) { return t.id === next; }) || THEMES[0];
+    var rawMeta = THEMES.find(function (t) { return t.id === next; }) || THEMES[0];
+    var themeMeta = getTranslatedThemeMeta(rawMeta);
     document.querySelectorAll('[data-theme-label]').forEach(function (el) {
       el.textContent = themeMeta.short;
     });
@@ -37,11 +51,21 @@
       el.style.backgroundColor = themeMeta.swatch;
       el.style.borderColor = themeMeta.ring;
     });
+    document.querySelectorAll('[data-theme-heading]').forEach(function (el) {
+      var dict = window.AyengeeI18n && window.AyengeeI18n.getDict ? window.AyengeeI18n.getDict() : null;
+      el.textContent = (dict && dict['theme.menuTitle']) || 'Visual Mood';
+    });
     document.querySelectorAll('[data-theme-option]').forEach(function (btn) {
-      var active = btn.getAttribute('data-theme-option') === next;
+      var id = btn.getAttribute('data-theme-option');
+      var active = id === next;
       btn.setAttribute('aria-checked', active ? 'true' : 'false');
       var check = btn.querySelector('[data-theme-check]');
       if (check) check.classList.toggle('hidden', !active);
+      var meta = getTranslatedThemeMeta(THEMES.find(function (t) { return t.id === id; }) || rawMeta);
+      var lEl = btn.querySelector('[data-theme-opt-label]');
+      var dEl = btn.querySelector('[data-theme-opt-desc]');
+      if (lEl) lEl.textContent = meta.label;
+      if (dEl) dEl.textContent = meta.desc;
     });
 
     // Update browser chrome theme-color meta tag if present
@@ -59,8 +83,8 @@
           '<div class="flex items-center gap-2.5">' +
             '<span class="w-4 h-4 rounded-full inline-block flex-shrink-0 border" style="background:' + t.swatch + '; border-color:' + t.ring + ';"></span>' +
             '<div>' +
-              '<div class="font-semibold leading-tight">' + t.label + '</div>' +
-              '<div class="text-[10px] text-t-muted leading-tight mt-0.5">' + t.desc + '</div>' +
+              '<div data-theme-opt-label class="font-semibold leading-tight">' + t.label + '</div>' +
+              '<div data-theme-opt-desc class="text-[10px] text-t-muted leading-tight mt-0.5">' + t.desc + '</div>' +
             '</div>' +
           '</div>' +
           '<span data-theme-check class="text-brand font-bold hidden ml-2">&#10003;</span>' +
@@ -79,7 +103,7 @@
           '</svg>' +
         '</button>' +
         '<div role="menu" data-theme-menu class="theme-dropdown-panel hidden absolute right-0 mt-2 w-[min(16rem,calc(100vw-2rem))] rounded-2xl p-2 z-50">' +
-          '<div class="px-3 py-1.5 text-[10px] font-mono uppercase tracking-wider text-t-muted">Visual Mood</div>' +
+          '<div data-theme-heading class="px-3 py-1.5 text-[10px] font-mono uppercase tracking-wider text-t-muted">Visual Mood</div>' +
           optionsHTML +
         '</div>' +
       '</div>'
@@ -136,10 +160,16 @@
     if (e.key === 'Escape') closeAllMenus();
   });
 
+  // Re-apply translated theme labels whenever language changes
+  window.addEventListener('ayengee:langchange', function () {
+    applyTheme(getSavedTheme());
+  });
+
   // Expose minimal API
   window.AyengeeTheme = {
     set: applyTheme,
     get: getSavedTheme,
+    refreshLabels: function () { applyTheme(getSavedTheme()); },
     themes: THEMES
   };
 

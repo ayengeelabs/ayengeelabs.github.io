@@ -1,449 +1,414 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="warm-slate">
+
+<html data-i18n-desc="pomoone.metaDesc" data-i18n-title="pomoone.metaTitle" data-theme="warm-slate" lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pomo-One | Swiss Minimalist Focus Instrument</title>
-  <meta name="description" content="Pomo-One is a zero-distraction Swiss minimalist focus timer and deep-work instrument for Android with zero internet permissions, native Focus Shield (DND &amp; grayscale), pickup detection, and zero subscriptions.">
-  <meta name="theme-color" content="#F8F9FA">
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/logo-32.png">
-  <link rel="apple-touch-icon" sizes="128x128" href="/assets/brand/logo-128.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <meta property="og:title" content="Pomo-One | Swiss Minimalist Focus Instrument">
-  <meta property="og:description" content="Zero-distraction deep-work timer with zero internet permissions, Focus Shield, pickup alerts, and an acoustic metronome.">
-  <meta property="og:image" content="https://ayengeelabs.github.io/assets/brand/logo-512.png">
-  <script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pomo-One | Swiss Minimalist Focus Instrument</title>
+<meta content="Pomo-One is a zero-distraction Swiss minimalist focus timer and deep-work instrument for Android with zero internet permissions, native Focus Shield (DND &amp; grayscale), pickup detection, and zero subscriptions." name="description"/>
+<meta content="#F8F9FA" name="theme-color"/>
+<link href="/assets/brand/logo-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/assets/brand/logo-128.png" rel="apple-touch-icon" sizes="128x128"/>
+<link href="/site.webmanifest" rel="manifest"/>
+<meta content="Pomo-One | Swiss Minimalist Focus Instrument" property="og:title"/>
+<meta content="Zero-distraction deep-work timer with zero internet permissions, Focus Shield, pickup alerts, and an acoustic metronome." property="og:description"/>
+<meta content="https://ayengeelabs.github.io/assets/brand/logo-512.png" property="og:image"/>
+<script>
     (function(){try{var t=localStorage.getItem('ayengee-theme');if(!t||t==='default')t='warm-slate';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="/assets/brand/theme.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="/assets/brand/theme.css" rel="stylesheet"/>
 </head>
 <body class="min-h-screen flex flex-col font-sans">
-  <!-- Sticky Header -->
-  <header class="themed-header sticky top-0 z-40 border-b px-4 sm:px-6 py-3.5">
-    <div class="max-w-6xl w-full mx-auto flex items-center justify-between gap-3">
-      <a href="/" class="inline-flex items-center gap-2.5 text-sm themed-nav-link font-medium">
-        <span class="brand-logo-wrap" style="padding: 2px; border-radius: 7px;">
-          <img src="/assets/brand/logo-64.png" alt="Ayengee Labs" width="24" height="24" class="w-6 h-6 object-contain">
-        </span>
-        <span>&larr; Ayengee Labs</span>
-      </a>
-      <div class="flex items-center gap-3 sm:gap-4 text-xs">
-        <a href="#guide" class="hidden md:inline themed-nav-link">User Guide</a>
-        <a href="#faq" class="hidden md:inline themed-nav-link">FAQ</a>
-        <a href="/terms/pomoone.html" class="hidden sm:inline themed-nav-link">Terms</a>
-        <a href="/privacy/pomoone.html" class="hidden sm:inline themed-nav-link">Privacy</a>
-        <a href="/contact.html" class="hidden sm:inline link-pomo font-semibold hover:underline">Support</a>
-        <div data-theme-switcher></div>
-      </div>
-    </div>
-    <nav aria-label="Pomo-One sections" class="mobile-nav-strip md:hidden max-w-6xl w-full mx-auto flex items-center gap-5 text-xs font-medium pt-2.5 mt-2.5 border-t themed-divider overflow-x-auto">
-      <a href="#features" class="themed-nav-link whitespace-nowrap">Features</a>
-      <a href="#guide" class="themed-nav-link whitespace-nowrap">User Guide</a>
-      <a href="#faq" class="themed-nav-link whitespace-nowrap">FAQ</a>
-      <a href="/terms/pomoone.html" class="themed-nav-link whitespace-nowrap">Terms</a>
-      <a href="/privacy/pomoone.html" class="themed-nav-link whitespace-nowrap">Privacy</a>
-      <a href="/contact.html" class="link-pomo font-semibold whitespace-nowrap">Support</a>
-    </nav>
-  </header>
-
-  <main class="max-w-5xl w-full mx-auto px-4 sm:px-6 py-12 flex-grow">
-    <!-- Hero Section -->
-    <div class="pb-12 border-b themed-divider">
-      <div class="flex flex-col sm:flex-row sm:items-center gap-4 mb-5">
-        <img src="/assets/pomoone/appicon_light.jpeg" alt="Pomo-One Icon" class="w-16 h-16 sm:w-20 sm:h-20 rounded-[22%] object-cover flex-shrink-0" style="box-shadow: 0 10px 25px -3px rgba(249, 115, 22, 0.25), 0 0 0 1px rgba(148, 163, 184, 0.2);">
-        <div>
-          <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full badge-pomo text-xs font-mono font-semibold">
-            <span>Launching Soon</span> &bull; <span>Android</span> &bull; <span>Zero Internet Permissions</span>
-          </div>
-          <p class="text-xs font-mono text-t-muted mt-1.5">Flagship Release &bull; Version 1.0.0 &bull; Package: com.pomoone.app</p>
-        </div>
-      </div>
-      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-t-primary tracking-tight leading-tight">
-        Reclaim your deep focus.<br class="hidden sm:inline"> Zero distractions. Zero paywalls.
+<!-- Sticky Header -->
+<header class="themed-header sticky top-0 z-40 border-b px-4 sm:px-6 py-3.5">
+<div class="max-w-6xl w-full mx-auto flex items-center justify-between gap-3">
+<a class="inline-flex items-center gap-2.5 text-sm themed-nav-link font-medium" href="/">
+<span class="brand-logo-wrap" style="padding: 2px; border-radius: 7px;">
+<img alt="Ayengee Labs" class="w-6 h-6 object-contain" height="24" src="/assets/brand/logo-64.png" width="24"/>
+</span>
+<span data-i18n="pomoone.t1">← Ayengee Labs</span>
+</a>
+<div class="flex items-center gap-3 sm:gap-4 text-xs">
+<a class="hidden md:inline themed-nav-link" data-i18n="pomoone.t2" href="#guide">User Guide</a>
+<a class="hidden md:inline themed-nav-link" data-i18n="pomoone.t3" href="#faq">FAQ</a>
+<a class="hidden sm:inline themed-nav-link" data-i18n="pomoone.t4" href="/terms/pomoone.html">Terms</a>
+<a class="hidden sm:inline themed-nav-link" data-i18n="pomoone.t5" href="/privacy/pomoone.html">Privacy</a>
+<a class="hidden sm:inline link-pomo font-semibold hover:underline" data-i18n="pomoone.t6" href="/contact.html">Support</a>
+<div data-lang-switcher=""></div>
+<div data-theme-switcher=""></div>
+</div>
+</div>
+<nav aria-label="Pomo-One sections" class="mobile-nav-strip md:hidden max-w-6xl w-full mx-auto flex items-center gap-5 text-xs font-medium pt-2.5 mt-2.5 border-t themed-divider overflow-x-auto">
+<a class="themed-nav-link whitespace-nowrap" data-i18n="pomoone.t7" href="#features">Features</a>
+<a class="themed-nav-link whitespace-nowrap" data-i18n="pomoone.t2" href="#guide">User Guide</a>
+<a class="themed-nav-link whitespace-nowrap" data-i18n="pomoone.t3" href="#faq">FAQ</a>
+<a class="themed-nav-link whitespace-nowrap" data-i18n="pomoone.t4" href="/terms/pomoone.html">Terms</a>
+<a class="themed-nav-link whitespace-nowrap" data-i18n="pomoone.t5" href="/privacy/pomoone.html">Privacy</a>
+<a class="link-pomo font-semibold whitespace-nowrap" data-i18n="pomoone.t6" href="/contact.html">Support</a>
+</nav>
+</header>
+<main class="max-w-5xl w-full mx-auto px-4 sm:px-6 py-12 flex-grow">
+<!-- Hero Section -->
+<div class="pb-12 border-b themed-divider">
+<div class="flex flex-col sm:flex-row sm:items-center gap-4 mb-5">
+<img alt="Pomo-One Icon" class="w-16 h-16 sm:w-20 sm:h-20 rounded-[22%] object-cover flex-shrink-0" src="/assets/pomoone/appicon_light.jpeg" style="box-shadow: 0 10px 25px -3px rgba(249, 115, 22, 0.25), 0 0 0 1px rgba(148, 163, 184, 0.2);"/>
+<div>
+<div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full badge-pomo text-xs font-mono font-semibold">
+<span data-i18n="index.t31">Launching Soon</span> • <span data-i18n="pomoone.t8">Android</span> • <span data-i18n="pomoone.t9">Zero Internet Permissions</span>
+</div>
+<p class="text-xs font-mono text-t-muted mt-1.5" data-i18n="pomoone.t10">Flagship Release • Version 1.0.0 • Package: com.pomoone.app</p>
+</div>
+</div>
+<h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-t-primary tracking-tight leading-tight" data-i18n-html="pomoone.t11">
+        Reclaim your deep focus.<br class="hidden sm:inline"/> Zero distractions. Zero paywalls.
       </h1>
-      <p class="text-xl sm:text-2xl link-pomo font-semibold mt-3">
+<p class="text-xl sm:text-2xl link-pomo font-semibold mt-3" data-i18n="pomoone.t12">
         Pomo-One: Intentional Focus &amp; Stillness
       </p>
-      <p class="text-t-secondary mt-4 text-base sm:text-lg max-w-2xl leading-relaxed">
+<p class="text-t-secondary mt-4 text-base sm:text-lg max-w-2xl leading-relaxed" data-i18n="pomoone.t13">
         A zero-distraction Swiss minimalist focus timer and deep-work instrument built for Android with zero internet permissions. It enforces cognitive boundaries using native Focus Shield, multi-sensor pickup detection, an acoustic metronome, and an objective Focus Score dashboard.
       </p>
-
-      <!-- CTA and Micro-trust -->
-      <div class="mt-8 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
-        <a href="https://play.google.com/store/apps" class="px-7 py-3.5 bg-orange-600 hover:bg-orange-500 text-white font-semibold rounded-xl transition inline-block text-center shadow-lg shadow-orange-600/25">
-          Get on Google Play &rarr;
+<!-- CTA and Micro-trust -->
+<div class="mt-8 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
+<a class="px-7 py-3.5 bg-orange-600 hover:bg-orange-500 text-white font-semibold rounded-xl transition inline-block text-center shadow-lg shadow-orange-600/25" data-i18n="pomoone.t14" href="https://play.google.com/store/apps">
+          Get on Google Play →
         </a>
-        <a href="#features" class="btn-secondary px-6 py-3.5 font-semibold rounded-xl text-sm text-center">
+<a class="btn-secondary px-6 py-3.5 font-semibold rounded-xl text-sm text-center" data-i18n="pomoone.t15" href="#features">
           Explore Features
         </a>
-        <a href="/contact.html" class="btn-secondary px-6 py-3.5 font-semibold rounded-xl text-sm text-center link-pomo">
+<a class="btn-secondary px-6 py-3.5 font-semibold rounded-xl text-sm text-center link-pomo" data-i18n="pomoone.t16" href="/contact.html">
           Support &amp; Contact
         </a>
-      </div>
-
-      <div class="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-xs font-mono text-t-muted">
-        <span>&bull; Pay Once, Own Forever</span>
-        <span>&bull; Zero Internet Permissions</span>
-        <span>&bull; Zero Ads &amp; Trackers</span>
-        <span>&bull; Physical Stillness Sensors</span>
-      </div>
-    </div>
-
-    <!-- Product Pillars / Features -->
-    <section id="features" class="py-14 border-b themed-divider">
-      <div class="max-w-2xl mb-10">
-        <h2 class="text-2xl sm:text-3xl font-bold text-t-primary tracking-tight">Built to Defend Human Attention</h2>
-        <p class="text-t-secondary mt-3 text-sm sm:text-base">
+</div>
+<div class="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-xs font-mono text-t-muted">
+<span data-i18n="pomoone.t17">• Pay Once, Own Forever</span>
+<span data-i18n="pomoone.t18">• Zero Internet Permissions</span>
+<span data-i18n="pomoone.t19">• Zero Ads &amp; Trackers</span>
+<span data-i18n="pomoone.t20">• Physical Stillness Sensors</span>
+</div>
+</div>
+<!-- Product Pillars / Features -->
+<section class="py-14 border-b themed-divider" id="features">
+<div class="max-w-2xl mb-10">
+<h2 class="text-2xl sm:text-3xl font-bold text-t-primary tracking-tight" data-i18n="pomoone.t21">Built to Defend Human Attention</h2>
+<p class="text-t-secondary mt-3 text-sm sm:text-base" data-i18n="pomoone.t22">
           Most timer apps are cluttered with monthly subscriptions, gamified noise, and surveillance trackers. Pomo-One strips away cognitive noise to give you an uncompromising instrument of deep work.
         </p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div class="themed-card rounded-2xl p-6">
-          <div class="text-2xl mb-3">🛡️</div>
-          <h3 class="text-lg font-bold text-t-primary mb-2">Focus Shield (Do Not Disturb)</h3>
-          <p class="text-sm text-t-secondary leading-relaxed">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="themed-card rounded-2xl p-6">
+<div class="text-2xl mb-3">🛡️</div>
+<h3 class="text-lg font-bold text-t-primary mb-2" data-i18n="pomoone.t23">Focus Shield (Do Not Disturb)</h3>
+<p class="text-sm text-t-secondary leading-relaxed" data-i18n="pomoone.t24">
             Deep Android integration triggers system Do Not Disturb, turns your screen grayscale, silences notifications, and dims wallpaper luminance to build an impenetrable focus sanctuary.
           </p>
-        </div>
-
-        <div class="themed-card rounded-2xl p-6">
-          <div class="text-2xl mb-3">📳</div>
-          <h3 class="text-lg font-bold text-t-primary mb-2">Physical Pickup Alert</h3>
-          <p class="text-sm text-t-secondary leading-relaxed">
-            Dual-baseline accelerometer and gyroscope sensors detect if you lift your phone from your desk or stand. Involuntary hand micro-tremors prevent cheating&mdash;encouraging you to leave your phone at rest.
+</div>
+<div class="themed-card rounded-2xl p-6">
+<div class="text-2xl mb-3">📳</div>
+<h3 class="text-lg font-bold text-t-primary mb-2" data-i18n="pomoone.t25">Physical Pickup Alert</h3>
+<p class="text-sm text-t-secondary leading-relaxed" data-i18n="pomoone.t26">
+            Dual-baseline accelerometer and gyroscope sensors detect if you lift your phone from your desk or stand. Involuntary hand micro-tremors prevent cheating—encouraging you to leave your phone at rest.
           </p>
-        </div>
-
-        <div class="themed-card rounded-2xl p-6">
-          <div class="text-2xl mb-3">⏱️</div>
-          <h3 class="text-lg font-bold text-t-primary mb-2">3 Canvas Clock Faces &amp; Independent Numerals</h3>
-          <p class="text-sm text-t-secondary leading-relaxed">
+</div>
+<div class="themed-card rounded-2xl p-6">
+<div class="text-2xl mb-3">⏱️</div>
+<h3 class="text-lg font-bold text-t-primary mb-2" data-i18n="pomoone.t27">3 Canvas Clock Faces &amp; Independent Numerals</h3>
+<p class="text-sm text-t-secondary leading-relaxed" data-i18n="pomoone.t28">
             Choose between Radial Arc Rings, Dot Matrix Grid, or Ambient Horizon Vessel. Decouple your clock numeral system (Western Arabic, Eastern Arabic, Devanagari, or East Asian CJK) from your app language.
           </p>
-        </div>
-
-        <div class="themed-card rounded-2xl p-6">
-          <div class="text-2xl mb-3">🎵</div>
-          <h3 class="text-lg font-bold text-t-primary mb-2">60 BPM Acoustic Metronome &amp; Hardware Volume Keys</h3>
-          <p class="text-sm text-t-secondary leading-relaxed">
-            Cognitive acoustic woodblock pulses synthesized at 60 BPM (Baroque tempo) to entrain alpha-wave brain oscillations. Adjust tempo (40&ndash;120 BPM) or tweak sound volume in 5% steps using your phone&rsquo;s physical volume buttons.
+</div>
+<div class="themed-card rounded-2xl p-6">
+<div class="text-2xl mb-3">🎵</div>
+<h3 class="text-lg font-bold text-t-primary mb-2" data-i18n="pomoone.t29">60 BPM Acoustic Metronome &amp; Hardware Volume Keys</h3>
+<p class="text-sm text-t-secondary leading-relaxed" data-i18n="pomoone.t30">
+            Cognitive acoustic woodblock pulses synthesized at 60 BPM (Baroque tempo) to entrain alpha-wave brain oscillations. Adjust tempo (40–120 BPM) or tweak sound volume in 5% steps using your phone’s physical volume buttons.
           </p>
-        </div>
-
-        <div class="themed-card rounded-2xl p-6">
-          <div class="text-2xl mb-3">📊</div>
-          <h3 class="text-lg font-bold text-t-primary mb-2">5-Tier Focus Score &amp; Peak Hour Visualizer</h3>
-          <p class="text-sm text-t-secondary leading-relaxed">
+</div>
+<div class="themed-card rounded-2xl p-6">
+<div class="text-2xl mb-3">📊</div>
+<h3 class="text-lg font-bold text-t-primary mb-2" data-i18n="pomoone.t31">5-Tier Focus Score &amp; Peak Hour Visualizer</h3>
+<p class="text-sm text-t-secondary leading-relaxed" data-i18n="pomoone.t32">
             Objective Focus Scoring measures session discipline across 5 intuitive color tiers (Mint Green to Stop Crimson). Explore navigable monthly consistency heatmaps, 24-hour peak focus hours, and export Swiss-styled posters.
           </p>
-        </div>
-
-        <div class="themed-card rounded-2xl p-6">
-          <div class="text-2xl mb-3">🔒</div>
-          <h3 class="text-lg font-bold text-t-primary mb-2">100% Local-First &amp; Google Account Licensing</h3>
-          <p class="text-sm text-t-secondary leading-relaxed">
-            Sign in with Google via secure account chooser with Google Play Licensing (LVL) verification. All session records and reflections are preserved strictly on your phone&rsquo;s encrypted SQLite database&mdash;zero telemetry, zero cloud tracking.
+</div>
+<div class="themed-card rounded-2xl p-6">
+<div class="text-2xl mb-3">🔒</div>
+<h3 class="text-lg font-bold text-t-primary mb-2" data-i18n="pomoone.t33">100% Local-First &amp; Google Account Licensing</h3>
+<p class="text-sm text-t-secondary leading-relaxed" data-i18n="pomoone.t34">
+            Sign in with Google via secure account chooser with Google Play Licensing (LVL) verification. All session records and reflections are preserved strictly on your phone’s encrypted SQLite database—zero telemetry, zero cloud tracking.
           </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Pricing / Ownership Section -->
-    <section class="py-14 border-b themed-divider">
-      <div class="text-center max-w-xl mx-auto mb-10">
-        <h2 class="text-2xl sm:text-3xl font-bold text-t-primary tracking-tight">Radical Simplicity. No Subscriptions.</h2>
-        <p class="text-t-secondary mt-2 text-sm">One upfront purchase on Google Play. Zero recurring monthly fees, zero ads, zero locked features.</p>
-      </div>
-
-      <div class="themed-card max-w-md mx-auto p-6 sm:p-8 rounded-3xl relative text-center" style="border-color: var(--badge-border-pomo);">
-        <span class="inline-block bg-orange-600 text-white text-[11px] font-mono uppercase tracking-wider px-3 py-1 rounded-full mb-4">
+</div>
+</div>
+</section>
+<!-- Pricing / Ownership Section -->
+<section class="py-14 border-b themed-divider">
+<div class="text-center max-w-xl mx-auto mb-10">
+<h2 class="text-2xl sm:text-3xl font-bold text-t-primary tracking-tight" data-i18n="pomoone.t35">Radical Simplicity. No Subscriptions.</h2>
+<p class="text-t-secondary mt-2 text-sm" data-i18n="pomoone.t36">One upfront purchase on Google Play. Zero recurring monthly fees, zero ads, zero locked features.</p>
+</div>
+<div class="themed-card max-w-md mx-auto p-6 sm:p-8 rounded-3xl relative text-center" style="border-color: var(--badge-border-pomo);">
+<span class="inline-block bg-orange-600 text-white text-[11px] font-mono uppercase tracking-wider px-3 py-1 rounded-full mb-4" data-i18n="pomoone.t37">
           Complete Professional License
         </span>
-        <h3 class="text-2xl font-bold text-t-primary">Perpetual Ownership</h3>
-        <p class="text-t-muted text-xs mt-1">Pay once, own forever on Google Play</p>
-
-        <div class="my-6">
-          <span class="text-4xl sm:text-5xl font-extrabold text-t-primary">Full Access</span>
-          <p class="text-xs link-pomo font-mono font-semibold mt-1">All Current &amp; Future Updates Included</p>
-        </div>
-
-        <ul class="text-sm text-t-secondary space-y-2.5 text-left mb-8 max-w-xs mx-auto">
-          <li class="flex items-center gap-2">&#10003; All 3 Minimalist Clock Canvas Faces</li>
-          <li class="flex items-center gap-2">&#10003; 4 Independent Numeral Systems</li>
-          <li class="flex items-center gap-2">&#10003; 11 Interface Languages Supported</li>
-          <li class="flex items-center gap-2">&#10003; Physical Stillness Sensors &amp; Pickup Alerts</li>
-          <li class="flex items-center gap-2">&#10003; Focus Shield (Grayscale + Zen DND)</li>
-          <li class="flex items-center gap-2">&#10003; 60 BPM Synthetic Acoustic Metronome</li>
-          <li class="flex items-center gap-2">&#10003; Hardware Volume Up/Down Key Control</li>
-          <li class="flex items-center gap-2">&#10003; Navigable Heatmap &amp; Peak Hour Charts</li>
-          <li class="flex items-center gap-2">&#10003; High-Res Swiss Poster Session Sharing</li>
-          <li class="flex items-center gap-2">&#10003; OLED Dark, Warm Paper &amp; E-Ink Themes</li>
-          <li class="flex items-center gap-2 link-pomo font-medium">&#10003; 100% Ad-Free, Tracker-Free &amp; Local-First</li>
-        </ul>
-
-        <a href="https://play.google.com/store/apps" class="w-full block py-3.5 bg-orange-600 hover:bg-orange-500 text-white font-semibold rounded-xl transition text-center shadow-lg shadow-orange-600/25">
+<h3 class="text-2xl font-bold text-t-primary" data-i18n="pomoone.t38">Perpetual Ownership</h3>
+<p class="text-t-muted text-xs mt-1" data-i18n="pomoone.t39">Pay once, own forever on Google Play</p>
+<div class="my-6">
+<span class="text-4xl sm:text-5xl font-extrabold text-t-primary" data-i18n="pomoone.t40">Full Access</span>
+<p class="text-xs link-pomo font-mono font-semibold mt-1" data-i18n="pomoone.t41">All Current &amp; Future Updates Included</p>
+</div>
+<ul class="text-sm text-t-secondary space-y-2.5 text-left mb-8 max-w-xs mx-auto">
+<li class="flex items-center gap-2" data-i18n="pomoone.t42">✓ All 3 Minimalist Clock Canvas Faces</li>
+<li class="flex items-center gap-2" data-i18n="pomoone.t43">✓ 4 Independent Numeral Systems</li>
+<li class="flex items-center gap-2" data-i18n="pomoone.t44">✓ 11 Interface Languages Supported</li>
+<li class="flex items-center gap-2" data-i18n="pomoone.t45">✓ Physical Stillness Sensors &amp; Pickup Alerts</li>
+<li class="flex items-center gap-2" data-i18n="pomoone.t46">✓ Focus Shield (Grayscale + Zen DND)</li>
+<li class="flex items-center gap-2" data-i18n="pomoone.t47">✓ 60 BPM Synthetic Acoustic Metronome</li>
+<li class="flex items-center gap-2" data-i18n="pomoone.t48">✓ Hardware Volume Up/Down Key Control</li>
+<li class="flex items-center gap-2" data-i18n="pomoone.t49">✓ Navigable Heatmap &amp; Peak Hour Charts</li>
+<li class="flex items-center gap-2" data-i18n="pomoone.t50">✓ High-Res Swiss Poster Session Sharing</li>
+<li class="flex items-center gap-2" data-i18n="pomoone.t51">✓ OLED Dark, Warm Paper &amp; E-Ink Themes</li>
+<li class="flex items-center gap-2 link-pomo font-medium" data-i18n="pomoone.t52">✓ 100% Ad-Free, Tracker-Free &amp; Local-First</li>
+</ul>
+<a class="w-full block py-3.5 bg-orange-600 hover:bg-orange-500 text-white font-semibold rounded-xl transition text-center shadow-lg shadow-orange-600/25" data-i18n="pomoone.t53" href="https://play.google.com/store/apps">
           Get Pomo-One on Google Play
         </a>
-      </div>
-    </section>
-
-    <!-- User Guide Section -->
-    <section id="guide" class="scroll-mt-20 py-14 border-b themed-divider">
-      <div class="max-w-2xl mb-10">
-        <span class="text-xs uppercase tracking-widest link-pomo font-mono font-semibold">Manual &amp; Walkthrough</span>
-        <h2 class="text-2xl sm:text-3xl font-bold text-t-primary tracking-tight mt-2">Comprehensive User Guide</h2>
-        <p class="text-t-secondary mt-2 text-sm">
+</div>
+</section>
+<!-- User Guide Section -->
+<section class="scroll-mt-20 py-14 border-b themed-divider" id="guide">
+<div class="max-w-2xl mb-10">
+<span class="text-xs uppercase tracking-widest link-pomo font-mono font-semibold" data-i18n="pomoone.t54">Manual &amp; Walkthrough</span>
+<h2 class="text-2xl sm:text-3xl font-bold text-t-primary tracking-tight mt-2" data-i18n="pomoone.t55">Comprehensive User Guide</h2>
+<p class="text-t-secondary mt-2 text-sm" data-i18n="pomoone.t56">
           Everything you need to master your focus workflows, configure clock numerals, and understand session telemetry.
         </p>
-      </div>
-
-      <div class="space-y-6 prose-themed">
-        <div class="themed-card rounded-2xl p-6">
-          <h3 class="text-lg font-bold mb-2">1. Authentication, Google Sign-In &amp; Local-First Access</h3>
-          <p class="text-sm leading-relaxed mb-3">
+</div>
+<div class="space-y-6 prose-themed">
+<div class="themed-card rounded-2xl p-6">
+<h3 class="text-lg font-bold mb-2" data-i18n="pomoone.t57">1. Authentication, Google Sign-In &amp; Local-First Access</h3>
+<p class="text-sm leading-relaxed mb-3" data-i18n="pomoone.t58">
             Pomo-One combines verified Google Play ownership with uncompromising on-device privacy:
           </p>
-          <ul class="list-disc pl-5 space-y-1.5 text-sm">
-            <li><strong>Google Account Chooser &amp; License Verification:</strong> On initial launch, select your Google Account. Pomo-One interfaces with the official <strong>Google Play Licensing (LVL)</strong> service via secure IPC to verify that the active account owns a valid license.</li>
-            <li><strong>Passkey / Credential Manager:</strong> Native fallback via Android&rsquo;s Credential Manager ensures safe, passwordless authentication without exposing credentials to the app.</li>
-            <li><strong>Local-First Device Sovereignty:</strong> All focus logs, reflections, and metrics are preserved strictly inside your phone&rsquo;s encrypted SQLite database&mdash;no cloud telemetry or company tracking servers required.</li>
-          </ul>
-        </div>
-
-        <div class="themed-card rounded-2xl p-6">
-          <h3 class="text-lg font-bold mb-2">2. Clock Faces, Gestures &amp; Independent Numerals</h3>
-          <p class="text-sm leading-relaxed mb-3">
+<ul class="list-disc pl-5 space-y-1.5 text-sm">
+<li data-i18n-html="pomoone.t59"><strong>Google Account Chooser &amp; License Verification:</strong> On initial launch, select your Google Account. Pomo-One interfaces with the official <strong>Google Play Licensing (LVL)</strong> service via secure IPC to verify that the active account owns a valid license.</li>
+<li data-i18n-html="pomoone.t60"><strong>Passkey / Credential Manager:</strong> Native fallback via Android’s Credential Manager ensures safe, passwordless authentication without exposing credentials to the app.</li>
+<li data-i18n-html="pomoone.t61"><strong>Local-First Device Sovereignty:</strong> All focus logs, reflections, and metrics are preserved strictly inside your phone’s encrypted SQLite database—no cloud telemetry or company tracking servers required.</li>
+</ul>
+</div>
+<div class="themed-card rounded-2xl p-6">
+<h3 class="text-lg font-bold mb-2" data-i18n="pomoone.t62">2. Clock Faces, Gestures &amp; Independent Numerals</h3>
+<p class="text-sm leading-relaxed mb-3" data-i18n="pomoone.t63">
             Switch between three minimalist clock faces at the top of the Clock screen:
           </p>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs mb-4">
-            <div class="themed-card-sub p-3.5 rounded-xl">
-              <strong class="text-t-primary block mb-1">Radial Arc Clock</strong>
-              <p>Drag along the Outer Ring to scrub Focus (1&ndash;120m); drag along the Inner Ring for Break (1&ndash;30m).</p>
-            </div>
-            <div class="themed-card-sub p-3.5 rounded-xl">
-              <strong class="text-t-primary block mb-1">Dot Matrix Grid</strong>
-              <p>60 luminous points extinguish sequentially. Drag vertically for Focus; horizontally for Break.</p>
-            </div>
-            <div class="themed-card-sub p-3.5 rounded-xl sm:col-span-2 lg:col-span-1">
-              <strong class="text-t-primary block mb-1">Horizon Vessel</strong>
-              <p>A calm reservoir of time. Drag vertically to adjust Focus; horizontally to adjust Break.</p>
-            </div>
-          </div>
-          <p class="text-sm leading-relaxed mb-2">
-            <strong>Independent Clock Numerals:</strong> Select custom numerals for your clock faces, rhythm presets, edit time sliders, and calendar independently from your interface language (<em>Western Arabic</em>, <em>Eastern Arabic</em>, <em>Devanagari</em>, or <em>East Asian CJK</em>).
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs mb-4">
+<div class="themed-card-sub p-3.5 rounded-xl">
+<strong class="text-t-primary block mb-1">Radial Arc Clock</strong>
+<p data-i18n="pomoone.t64">Drag along the Outer Ring to scrub Focus (1–120m); drag along the Inner Ring for Break (1–30m).</p>
+</div>
+<div class="themed-card-sub p-3.5 rounded-xl">
+<strong class="text-t-primary block mb-1">Dot Matrix Grid</strong>
+<p data-i18n="pomoone.t65">60 luminous points extinguish sequentially. Drag vertically for Focus; horizontally for Break.</p>
+</div>
+<div class="themed-card-sub p-3.5 rounded-xl sm:col-span-2 lg:col-span-1">
+<strong class="text-t-primary block mb-1">Horizon Vessel</strong>
+<p data-i18n="pomoone.t66">A calm reservoir of time. Drag vertically to adjust Focus; horizontally to adjust Break.</p>
+</div>
+</div>
+<p class="text-sm leading-relaxed mb-2" data-i18n-html="pomoone.t67">
+<strong>Independent Clock Numerals:</strong> Select custom numerals for your clock faces, rhythm presets, edit time sliders, and calendar independently from your interface language (<em>Western Arabic</em>, <em>Eastern Arabic</em>, <em>Devanagari</em>, or <em>East Asian CJK</em>).
           </p>
-          <p class="text-xs text-t-muted">
-            <strong>Pro-tip:</strong> Tap any interval capsule (15/3, 25/5, 50/10, 90/20) for instant presets, or long-press any capsule to overwrite it with your custom settings.
+<p class="text-xs text-t-muted" data-i18n-html="pomoone.t68">
+<strong>Pro-tip:</strong> Tap any interval capsule (15/3, 25/5, 50/10, 90/20) for instant presets, or long-press any capsule to overwrite it with your custom settings.
           </p>
-        </div>
-
-        <div class="themed-card rounded-2xl p-6">
-          <h3 class="text-lg font-bold mb-2">3. Active Focus Mode &amp; Flow Restoration</h3>
-          <ul class="list-disc pl-5 space-y-1.5 text-sm">
-            <li><strong>Auto-Maximization:</strong> If you do not touch the screen for 4 seconds, all navigation banners fade out and the clock smoothly expands to fill the entire display.</li>
-            <li><strong>Awakening:</strong> Tap anywhere on the screen at any time to smoothly restore navigation controls.</li>
-            <li><strong>Flow-Restoration Banner:</strong> If you temporarily exit to check setup details, tap the top <em>"Return to Active Focus Mode"</em> banner to jump right back. Because returning is a positive action, it is strictly excluded from touch penalties and never increments your distraction count.</li>
-            <li><strong>Safe Stop:</strong> Press and hold the Stop button for 1.5 seconds to prevent accidental cancellation of your hard-earned focus streaks.</li>
-          </ul>
-        </div>
-
-        <div class="themed-card rounded-2xl p-6">
-          <h3 class="text-lg font-bold mb-2">4. Focus Protection Tools &amp; Hardware Volume Keys</h3>
-          <ul class="list-disc pl-5 space-y-1.5 text-sm">
-            <li><strong>Focus Shield (Shield Icon):</strong> Engages Android&rsquo;s Zen Mode, muting notifications, dimming wallpaper, enabling night mode, and shifting the display to grayscale.</li>
-            <li><strong>60 BPM Metronome (Pendulum Icon):</strong> Plays an acoustic woodblock pulse calibrated to Baroque largo tempo for alpha-wave entrainment. Drag up/down on the button to adjust tempo (40&ndash;120 BPM).</li>
-            <li><strong>Hardware Volume Keys:</strong> Adjust app sound volume in 5% increments directly via your phone&rsquo;s physical volume up/down buttons from any screen without opening Settings.</li>
-            <li><strong>Pickup Alert (Tilted Phone Icon):</strong> Arms dual-baseline sensors. If the phone is lifted from your desk or stand, the screen flashes crimson with tactile alerts until returned to rest.</li>
-          </ul>
-        </div>
-
-        <div class="themed-card rounded-2xl p-6">
-          <h3 class="text-lg font-bold mb-2">5. Visual Analytics, 5-Tier Scoring &amp; Poster Sharing</h3>
-          <ul class="list-disc pl-5 space-y-1.5 text-sm">
-            <li><strong>Monthly Focus Consistency Calendar:</strong> Navigable day-by-day heatmap with month/year navigation buttons, quick "Today" snap-back, and a continuous Swiss color gradient bar (0m &rarr; 120m+).</li>
-            <li><strong>Peak Focus Hours:</strong> 24-column distribution showing peak focus hours throughout the day with date-by-date navigation.</li>
-            <li><strong>Interruption Breakdown:</strong> Dropdown selector allowing you to view distractions over Today, 7 Days, 30 Days, or All Time. Universal touch tracking intercepts background taps during active sessions.</li>
-            <li><strong>5-Tier Score Buckets:</strong> Chronological session history categorized into Mint Green (90&ndash;100%), Break Cyan (75&ndash;89%), Focus Blue (50&ndash;74%), Warm Amber (25&ndash;49%), and Stop Crimson (0&ndash;24%).</li>
-            <li><strong>Swiss Poster Sharing:</strong> Tap the Share button on any completed session to generate a high-resolution Swiss poster PNG to share across social apps or save locally.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ Section -->
-    <section id="faq" class="scroll-mt-20 py-14 border-b themed-divider">
-      <div class="max-w-2xl mb-10">
-        <span class="text-xs uppercase tracking-widest link-pomo font-mono font-semibold">Answers</span>
-        <h2 class="text-2xl sm:text-3xl font-bold text-t-primary tracking-tight mt-2">Frequently Asked Questions</h2>
-        <p class="text-t-secondary mt-2 text-sm">
+</div>
+<div class="themed-card rounded-2xl p-6">
+<h3 class="text-lg font-bold mb-2" data-i18n="pomoone.t69">3. Active Focus Mode &amp; Flow Restoration</h3>
+<ul class="list-disc pl-5 space-y-1.5 text-sm">
+<li data-i18n-html="pomoone.t70"><strong>Auto-Maximization:</strong> If you do not touch the screen for 4 seconds, all navigation banners fade out and the clock smoothly expands to fill the entire display.</li>
+<li data-i18n-html="pomoone.t71"><strong>Awakening:</strong> Tap anywhere on the screen at any time to smoothly restore navigation controls.</li>
+<li data-i18n-html="pomoone.t72"><strong>Flow-Restoration Banner:</strong> If you temporarily exit to check setup details, tap the top <em>"Return to Active Focus Mode"</em> banner to jump right back. Because returning is a positive action, it is strictly excluded from touch penalties and never increments your distraction count.</li>
+<li data-i18n-html="pomoone.t73"><strong>Safe Stop:</strong> Press and hold the Stop button for 1.5 seconds to prevent accidental cancellation of your hard-earned focus streaks.</li>
+</ul>
+</div>
+<div class="themed-card rounded-2xl p-6">
+<h3 class="text-lg font-bold mb-2" data-i18n="pomoone.t74">4. Focus Protection Tools &amp; Hardware Volume Keys</h3>
+<ul class="list-disc pl-5 space-y-1.5 text-sm">
+<li data-i18n-html="pomoone.t75"><strong>Focus Shield (Shield Icon):</strong> Engages Android’s Zen Mode, muting notifications, dimming wallpaper, enabling night mode, and shifting the display to grayscale.</li>
+<li data-i18n-html="pomoone.t76"><strong>60 BPM Metronome (Pendulum Icon):</strong> Plays an acoustic woodblock pulse calibrated to Baroque largo tempo for alpha-wave entrainment. Drag up/down on the button to adjust tempo (40–120 BPM).</li>
+<li data-i18n-html="pomoone.t77"><strong>Hardware Volume Keys:</strong> Adjust app sound volume in 5% increments directly via your phone’s physical volume up/down buttons from any screen without opening Settings.</li>
+<li data-i18n-html="pomoone.t78"><strong>Pickup Alert (Tilted Phone Icon):</strong> Arms dual-baseline sensors. If the phone is lifted from your desk or stand, the screen flashes crimson with tactile alerts until returned to rest.</li>
+</ul>
+</div>
+<div class="themed-card rounded-2xl p-6">
+<h3 class="text-lg font-bold mb-2" data-i18n="pomoone.t79">5. Visual Analytics, 5-Tier Scoring &amp; Poster Sharing</h3>
+<ul class="list-disc pl-5 space-y-1.5 text-sm">
+<li data-i18n-html="pomoone.t80"><strong>Monthly Focus Consistency Calendar:</strong> Navigable day-by-day heatmap with month/year navigation buttons, quick "Today" snap-back, and a continuous Swiss color gradient bar (0m → 120m+).</li>
+<li data-i18n-html="pomoone.t81"><strong>Peak Focus Hours:</strong> 24-column distribution showing peak focus hours throughout the day with date-by-date navigation.</li>
+<li data-i18n-html="pomoone.t82"><strong>Interruption Breakdown:</strong> Dropdown selector allowing you to view distractions over Today, 7 Days, 30 Days, or All Time. Universal touch tracking intercepts background taps during active sessions.</li>
+<li data-i18n-html="pomoone.t83"><strong>5-Tier Score Buckets:</strong> Chronological session history categorized into Mint Green (90–100%), Break Cyan (75–89%), Focus Blue (50–74%), Warm Amber (25–49%), and Stop Crimson (0–24%).</li>
+<li data-i18n-html="pomoone.t84"><strong>Swiss Poster Sharing:</strong> Tap the Share button on any completed session to generate a high-resolution Swiss poster PNG to share across social apps or save locally.</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="scroll-mt-20 py-14 border-b themed-divider" id="faq">
+<div class="max-w-2xl mb-10">
+<span class="text-xs uppercase tracking-widest link-pomo font-mono font-semibold" data-i18n="pomoone.t85">Answers</span>
+<h2 class="text-2xl sm:text-3xl font-bold text-t-primary tracking-tight mt-2" data-i18n="pomoone.t86">Frequently Asked Questions</h2>
+<p class="text-t-secondary mt-2 text-sm" data-i18n="pomoone.t87">
           Common questions about hardware enforcement, privacy, battery optimization, and licensing.
         </p>
-      </div>
-
-      <div class="space-y-4">
-        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
-          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
-            <span>Why is there no subscription or paywall in Pomo-One?</span>
-            <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
-          </summary>
-          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
+</div>
+<div class="space-y-4">
+<details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+<summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base" data-i18n-html="pomoone.t88">
+<span>Why is there no subscription or paywall in Pomo-One?</span>
+<span class="ml-4 link-pomo group-open:rotate-180 transition-transform">▼</span>
+</summary>
+<p class="mt-4 text-sm text-t-secondary leading-relaxed" data-i18n="pomoone.t89">
             Pomo-One is listed as an upfront paid application on Google Play. We believe knowledge workers, developers, and students suffer from acute subscription fatigue for utilities that should simply work. Once purchased, every feature and all future updates are permanently unlocked with zero recurring fees or upsells.
           </p>
-        </details>
-
-        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
-          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
-            <span>Does Pomo-One require an active internet connection?</span>
-            <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
-          </summary>
-          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
+</details>
+<details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+<summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base" data-i18n-html="pomoone.t90">
+<span>Does Pomo-One require an active internet connection?</span>
+<span class="ml-4 link-pomo group-open:rotate-180 transition-transform">▼</span>
+</summary>
+<p class="mt-4 text-sm text-t-secondary leading-relaxed" data-i18n="pomoone.t91">
             No. Pomo-One is architected with zero internet permissions as an offline-first, local-first utility. All timers, sensors, audio synthesis, and database logs operate completely offline.
           </p>
-        </details>
-
-        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
-          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
-            <span>How is authentication and Google account licensing handled?</span>
-            <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
-          </summary>
-          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
-            When signing in on initial launch, Pomo-One uses Android&rsquo;s native Google account chooser so you can select your Google account. It then communicates directly with the Google Play Licensing (LVL) service on your device via secure AIDL IPC to confirm that this account owns a valid purchase of Pomo-One. This ensures unauthorized accounts on a multi-account device cannot bypass licensing, while keeping 100% of your session logs strictly on your device without transmitting telemetry.
+</details>
+<details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+<summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base" data-i18n-html="pomoone.t92">
+<span>How is authentication and Google account licensing handled?</span>
+<span class="ml-4 link-pomo group-open:rotate-180 transition-transform">▼</span>
+</summary>
+<p class="mt-4 text-sm text-t-secondary leading-relaxed" data-i18n="pomoone.t93">
+            When signing in on initial launch, Pomo-One uses Android’s native Google account chooser so you can select your Google account. It then communicates directly with the Google Play Licensing (LVL) service on your device via secure AIDL IPC to confirm that this account owns a valid purchase of Pomo-One. This ensures unauthorized accounts on a multi-account device cannot bypass licensing, while keeping 100% of your session logs strictly on your device without transmitting telemetry.
           </p>
-        </details>
-
-        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
-          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
-            <span>Can I use the app in one language and keep the clock in another numeral system?</span>
-            <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
-          </summary>
-          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
+</details>
+<details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+<summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base" data-i18n-html="pomoone.t94">
+<span>Can I use the app in one language and keep the clock in another numeral system?</span>
+<span class="ml-4 link-pomo group-open:rotate-180 transition-transform">▼</span>
+</summary>
+<p class="mt-4 text-sm text-t-secondary leading-relaxed" data-i18n="pomoone.t95">
             Yes. Pomo-One purposefully decouples the App Language setting from the Clock Numerals setting. You can use the menus in English, French, or Japanese while having the countdown clock, presets, edit time sliders, and calendar render in native Devanagari, Eastern Arabic, or East Asian CJK numerals. Both settings can be adjusted at any time in Settings.
           </p>
-        </details>
-
-        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
-          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
-            <span>Can I use Pomo-One on a tilted desk stand or charging dock?</span>
-            <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
-          </summary>
-          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
+</details>
+<details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+<summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base" data-i18n-html="pomoone.t96">
+<span>Can I use Pomo-One on a tilted desk stand or charging dock?</span>
+<span class="ml-4 link-pomo group-open:rotate-180 transition-transform">▼</span>
+</summary>
+<p class="mt-4 text-sm text-t-secondary leading-relaxed" data-i18n="pomoone.t97">
             Yes. Pomo-One uses a dual-baseline orientation engine. When you start a session with your phone on a tilted stand, the app registers that exact angle as your resting baseline. If you lift the phone, the alert fires; if returned to either your tilted stand or laid flat on your desk, stability is recognized instantly.
           </p>
-        </details>
-
-        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
-          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
-            <span>What happens if I pick up my phone during a focus session?</span>
-            <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
-          </summary>
-          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
+</details>
+<details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+<summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base" data-i18n-html="pomoone.t98">
+<span>What happens if I pick up my phone during a focus session?</span>
+<span class="ml-4 link-pomo group-open:rotate-180 transition-transform">▼</span>
+</summary>
+<p class="mt-4 text-sm text-t-secondary leading-relaxed" data-i18n="pomoone.t99">
             If Pickup Alert is enabled, lifting your phone triggers a full-screen alert and rhythmic haptic pulses until you place the phone back down. In addition, any screen touches will be counted as interruptions toward your Focus Score.
           </p>
-        </details>
-
-        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
-          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
-            <span>What if I need emergency calls during deep work?</span>
-            <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
-          </summary>
-          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
-            Pomo-One strictly respects your Android system-level Priority DND overrides. You can configure Starred Contacts or Repeat Callers in your device settings (Sound &amp; Vibration &rarr; Do Not Disturb &rarr; People). Critical calls will still ring through while non-essential notifications remain muted.
+</details>
+<details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+<summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base" data-i18n-html="pomoone.t100">
+<span>What if I need emergency calls during deep work?</span>
+<span class="ml-4 link-pomo group-open:rotate-180 transition-transform">▼</span>
+</summary>
+<p class="mt-4 text-sm text-t-secondary leading-relaxed" data-i18n="pomoone.t101">
+            Pomo-One strictly respects your Android system-level Priority DND overrides. You can configure Starred Contacts or Repeat Callers in your device settings (Sound &amp; Vibration → Do Not Disturb → People). Critical calls will still ring through while non-essential notifications remain muted.
           </p>
-        </details>
-
-        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
-          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
-            <span>Will keeping the screen on drain my phone battery?</span>
-            <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
-          </summary>
-          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
+</details>
+<details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+<summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base" data-i18n-html="pomoone.t102">
+<span>Will keeping the screen on drain my phone battery?</span>
+<span class="ml-4 link-pomo group-open:rotate-180 transition-transform">▼</span>
+</summary>
+<p class="mt-4 text-sm text-t-secondary leading-relaxed" data-i18n="pomoone.t103">
             Pomo-One is heavily optimized for energy efficiency. In OLED Dark Theme, black pixels are completely powered off, reducing battery drain by up to 60%. Inactivity Maximization dims unnecessary buttons, and canvas graphics run on hardware-accelerated pipelines without redundant redraw cycles.
           </p>
-        </details>
-
-        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
-          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
-            <span>How is the Focus Score calculated?</span>
-            <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
-          </summary>
-          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
+</details>
+<details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+<summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base" data-i18n-html="pomoone.t104">
+<span>How is the Focus Score calculated?</span>
+<span class="ml-4 link-pomo group-open:rotate-180 transition-transform">▼</span>
+</summary>
+<p class="mt-4 text-sm text-t-secondary leading-relaxed" data-i18n="pomoone.t105">
             Your Focus Score measures how uninterrupted your session was. You start at 100%, and points are deducted if you pick up your phone, touch the screen, or end early. Unbroken sessions with 0 pickups and zero touch interruptions receive a pristine 100% score.
           </p>
-        </details>
-
-        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
-          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
-            <span>What happens if the app is force-closed or swiped away during a session?</span>
-            <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
-          </summary>
-          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
-            Pomo-One features resilient foreground lifecycle protection. If the app is swiped away from Android&rsquo;s recents menu or terminated by the OS, the foreground service and startup reconciler intercept the event. The session is safely recorded in your history with actual time focused, flagged with an early stop penalty, and tagged as "Stopped early" with an accurate score.
+</details>
+<details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+<summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base" data-i18n-html="pomoone.t106">
+<span>What happens if the app is force-closed or swiped away during a session?</span>
+<span class="ml-4 link-pomo group-open:rotate-180 transition-transform">▼</span>
+</summary>
+<p class="mt-4 text-sm text-t-secondary leading-relaxed" data-i18n="pomoone.t107">
+            Pomo-One features resilient foreground lifecycle protection. If the app is swiped away from Android’s recents menu or terminated by the OS, the foreground service and startup reconciler intercept the event. The session is safely recorded in your history with actual time focused, flagged with an early stop penalty, and tagged as "Stopped early" with an accurate score.
           </p>
-        </details>
-
-        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
-          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
-            <span>Can I adjust sound volume without opening the Settings screen?</span>
-            <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
-          </summary>
-          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
-            Yes. Pomo-One captures your device&rsquo;s physical volume up and down buttons globally. Pressing either button adjusts the app&rsquo;s sound volume in 5% increments with subtle haptic confirmation from any screen without interrupting your session.
+</details>
+<details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+<summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base" data-i18n-html="pomoone.t108">
+<span>Can I adjust sound volume without opening the Settings screen?</span>
+<span class="ml-4 link-pomo group-open:rotate-180 transition-transform">▼</span>
+</summary>
+<p class="mt-4 text-sm text-t-secondary leading-relaxed" data-i18n="pomoone.t109">
+            Yes. Pomo-One captures your device’s physical volume up and down buttons globally. Pressing either button adjusts the app’s sound volume in 5% increments with subtle haptic confirmation from any screen without interrupting your session.
           </p>
-        </details>
-
-        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
-          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
-            <span>Are there advertisements or tracking SDKs in Pomo-One?</span>
-            <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
-          </summary>
-          <p class="mt-4 text-sm text-t-secondary leading-relaxed">
+</details>
+<details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+<summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base" data-i18n-html="pomoone.t110">
+<span>Are there advertisements or tracking SDKs in Pomo-One?</span>
+<span class="ml-4 link-pomo group-open:rotate-180 transition-transform">▼</span>
+</summary>
+<p class="mt-4 text-sm text-t-secondary leading-relaxed" data-i18n="pomoone.t111">
             Never. Pomo-One contains zero advertising SDKs, zero Facebook/Google tracking pixels, zero analytics agents, and zero third-party telemetry. Your focus data is deeply personal and never leaves your device.
           </p>
-        </details>
-      </div>
-    </section>
-
-    <!-- Account / Data Deletion Portal (Google Play Policy Compliance) -->
-    <section id="delete-account" class="scroll-mt-20 py-14 border-b themed-divider">
-      <div class="themed-card rounded-2xl p-6 prose-themed">
-        <h2 class="text-xl font-bold mb-2">Data Deletion &amp; Account Control</h2>
-        <p class="text-sm leading-relaxed mb-4">
+</details>
+</div>
+</section>
+<!-- Account / Data Deletion Portal (Google Play Policy Compliance) -->
+<section class="scroll-mt-20 py-14 border-b themed-divider" id="delete-account">
+<div class="themed-card rounded-2xl p-6 prose-themed">
+<h2 class="text-xl font-bold mb-2" data-i18n="pomoone.t112">Data Deletion &amp; Account Control</h2>
+<p class="text-sm leading-relaxed mb-4" data-i18n="pomoone.t113">
           In adherence to Google Play data transparency standards, Pomo-One provides immediate and comprehensive data deletion controls:
         </p>
-        <ul class="list-disc pl-5 space-y-2 text-sm mb-6">
-          <li><strong>In-App Reset:</strong> Open <em>Settings &rarr; Reset All Data</em> inside Pomo-One to execute an instant database purge that permanently wipes all session history, metrics, and preferences from your device.</li>
-          <li><strong>App Uninstall:</strong> Uninstalling Pomo-One instructs Android to immediately erase the app&rsquo;s sandboxed storage directory, permanently deleting all local databases.</li>
-          <li><strong>Zero Remote Retention:</strong> Because Pomo-One does not transmit or store data on external company servers, no remote logs exist to delete.</li>
-        </ul>
-        <p class="text-xs text-t-muted font-mono">
-          For verification or data privacy inquiries, contact <a href="mailto:support.ayengee@gmail.com" class="link-pomo underline">support.ayengee@gmail.com</a>.
+<ul class="list-disc pl-5 space-y-2 text-sm mb-6">
+<li data-i18n-html="pomoone.t114"><strong>In-App Reset:</strong> Open <em>Settings → Reset All Data</em> inside Pomo-One to execute an instant database purge that permanently wipes all session history, metrics, and preferences from your device.</li>
+<li data-i18n-html="pomoone.t115"><strong>App Uninstall:</strong> Uninstalling Pomo-One instructs Android to immediately erase the app’s sandboxed storage directory, permanently deleting all local databases.</li>
+<li data-i18n-html="pomoone.t116"><strong>Zero Remote Retention:</strong> Because Pomo-One does not transmit or store data on external company servers, no remote logs exist to delete.</li>
+</ul>
+<p class="text-xs text-t-muted font-mono" data-i18n-html="pomoone.t117">
+          For verification or data privacy inquiries, contact <a class="link-pomo underline" href="mailto:support.ayengee@gmail.com">support.ayengee@gmail.com</a>.
         </p>
+</div>
+</section>
+<!-- App Verification & Legal Links -->
+<section class="pt-10 flex flex-wrap items-center justify-between gap-6 text-sm text-t-muted">
+<div class="flex flex-wrap items-center gap-4">
+<a class="themed-nav-link hover:underline" data-i18n="pomoone.t2" href="#guide">User Guide</a>
+<span>•</span>
+<a class="link-pomo hover:underline font-medium" data-i18n="index.t37" href="/privacy/pomoone.html">Privacy Policy</a>
+<span>•</span>
+<a class="link-pomo hover:underline font-medium" data-i18n="pomoone.t118" href="/terms/pomoone.html">Terms of Service</a>
+<span>•</span>
+<a class="themed-nav-link hover:underline" data-i18n="index.t5" href="/contact.html">Contact &amp; Support</a>
+</div>
+<div class="text-xs font-mono" data-i18n="pomoone.t119">
+        Published by Ayengee Labs • Platform: Android 8.0+
       </div>
-    </section>
-
-    <!-- App Verification & Legal Links -->
-    <section class="pt-10 flex flex-wrap items-center justify-between gap-6 text-sm text-t-muted">
-      <div class="flex flex-wrap items-center gap-4">
-        <a href="#guide" class="themed-nav-link hover:underline">User Guide</a>
-        <span>&bull;</span>
-        <a href="/privacy/pomoone.html" class="link-pomo hover:underline font-medium">Privacy Policy</a>
-        <span>&bull;</span>
-        <a href="/terms/pomoone.html" class="link-pomo hover:underline font-medium">Terms of Service</a>
-        <span>&bull;</span>
-        <a href="/contact.html" class="themed-nav-link hover:underline">Contact &amp; Support</a>
-      </div>
-      <div class="text-xs font-mono">
-        Published by Ayengee Labs &bull; Platform: Android 8.0+
-      </div>
-    </section>
-  </main>
-
-  <footer class="themed-footer border-t py-6 px-4 text-center text-xs">
-    &copy; 2026 Ayengee Labs &bull; Nagpur, Maharashtra, India
+</section>
+</main>
+<footer class="themed-footer border-t py-6 px-4 text-center text-xs" data-i18n="index.t114">
+    © 2026 Ayengee Labs • Nagpur, Maharashtra, India
   </footer>
-
-  <script src="/assets/brand/theme.js"></script>
+<script src="/assets/i18n/i18n.js"></script>
+<script src="/assets/brand/theme.js"></script>
 </body>
 </html>
