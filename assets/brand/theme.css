@@ -355,13 +355,56 @@
 html {
   color-scheme: var(--color-scheme);
   scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
   background-color: var(--bg-canvas);
   color: var(--text-primary);
+  overflow-x: clip;
+  overflow-wrap: break-word;
   transition: background-color 0.22s ease, color 0.22s ease;
   -webkit-font-smoothing: antialiased;
+}
+
+img, svg {
+  max-width: 100%;
+}
+
+main, section, article {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+section[id] {
+  scroll-margin-top: 7.25rem;
+}
+
+@media (min-width: 768px) {
+  section[id] {
+    scroll-margin-top: 5rem;
+  }
+}
+
+a[href^="mailto:"] {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.mobile-nav-strip {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.mobile-nav-strip::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 639px) {
+  .themed-nav-link {
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+  }
 }
 
 .hero-backdrop {
@@ -509,6 +552,8 @@ body {
   background-color: var(--code-bg);
   border: 1px solid var(--code-border);
   color: var(--code-text);
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 /* Per-product semantic badge helpers */

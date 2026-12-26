@@ -37,6 +37,14 @@
         <div data-theme-switcher></div>
       </div>
     </div>
+    <nav aria-label="Telepath sections" class="mobile-nav-strip md:hidden max-w-6xl w-full mx-auto flex items-center gap-5 text-xs font-medium pt-2.5 mt-2.5 border-t themed-divider overflow-x-auto">
+      <a href="#how-it-works" class="themed-nav-link whitespace-nowrap">Features</a>
+      <a href="#faq" class="themed-nav-link whitespace-nowrap">FAQ</a>
+      <a href="/guide/telepath.html" class="themed-nav-link whitespace-nowrap">User Guide</a>
+      <a href="/terms/telepath.html" class="themed-nav-link whitespace-nowrap">Terms</a>
+      <a href="/privacy/telepath.html" class="themed-nav-link whitespace-nowrap">Privacy</a>
+      <a href="/contact.html" class="link-telepath font-semibold whitespace-nowrap">Support</a>
+    </nav>
   </header>
 
   <main class="max-w-5xl w-full mx-auto px-4 sm:px-6 py-12 flex-grow">
@@ -45,7 +53,7 @@
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full badge-telepath text-xs font-mono font-semibold mb-4">
         <span>Under Development</span> &bull; <span>Android</span> &bull; <span>Zero Cloud Custody</span>
       </div>
-      <h1 class="text-4xl sm:text-6xl font-extrabold text-t-primary tracking-tight leading-tight">
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-t-primary tracking-tight leading-tight">
         Stop texting yourself in WhatsApp.
       </h1>
       <p class="text-xl sm:text-2xl link-telepath font-semibold mt-3">
@@ -56,14 +64,14 @@
       </p>
 
       <!-- CTA and Micro-trust -->
-      <div class="mt-8 flex flex-wrap items-center gap-3.5">
+      <div class="mt-8 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
         <a href="/contact.html" class="px-7 py-3.5 bg-violet-600 hover:bg-violet-500 text-white font-semibold rounded-xl transition inline-block text-center shadow-lg shadow-violet-600/25">
           Request Early Access &rarr;
         </a>
-        <a href="#how-it-works" class="btn-secondary px-6 py-3.5 font-semibold rounded-xl text-sm">
+        <a href="#how-it-works" class="btn-secondary px-6 py-3.5 font-semibold rounded-xl text-sm text-center">
           See How It Works
         </a>
-        <a href="/guide/telepath.html" class="btn-secondary px-6 py-3.5 font-semibold rounded-xl text-sm link-telepath">
+        <a href="/guide/telepath.html" class="btn-secondary px-6 py-3.5 font-semibold rounded-xl text-sm text-center link-telepath">
           Read User Manual &rarr;
         </a>
       </div>
@@ -205,7 +213,7 @@
     <!-- Social Proof Quotes -->
     <section class="py-14 border-b themed-divider">
       <h2 class="text-xl font-bold text-t-primary mb-8 text-center">Built for Mind Clarity</h2>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         <blockquote class="themed-card rounded-xl p-5 text-sm text-t-secondary flex flex-col justify-between">
           <p class="italic mb-4">&ldquo;I used to have a WhatsApp group where I was the only member. Finding anything from two weeks ago was impossible. Telepath gave me the speed, but with the structure I desperately needed.&rdquo;</p>
           <footer class="text-xs link-telepath font-mono">&mdash; Rohan S., Indie Hacker</footer>
@@ -214,7 +222,7 @@
           <p class="italic mb-4">&ldquo;The voice dictation in Hindi and English combined with on-device encryption made this my daily driver for private journaling and client takeaways.&rdquo;</p>
           <footer class="text-xs link-telepath font-mono">&mdash; Priya M., Product Designer</footer>
         </blockquote>
-        <blockquote class="themed-card rounded-xl p-5 text-sm text-t-secondary flex flex-col justify-between">
+        <blockquote class="themed-card rounded-xl p-5 text-sm text-t-secondary flex flex-col justify-between md:col-span-2 lg:col-span-1">
           <p class="italic mb-4">&ldquo;A note-taking app that doesn&rsquo;t force me to create a database before writing down a simple idea. It&rsquo;s calm, fast, and completely private.&rdquo;</p>
           <footer class="text-xs link-telepath font-mono">&mdash; David K., Software Architect</footer>
         </blockquote>
@@ -232,8 +240,8 @@
       </div>
 
       <div class="space-y-4">
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>What makes Telepath different from standard note apps like Google Keep or Notion?</span>
             <span class="ml-4 link-telepath group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
@@ -242,8 +250,8 @@
           </p>
         </details>
 
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>Do I need to create an account?</span>
             <span class="ml-4 link-telepath group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
@@ -252,8 +260,8 @@
           </p>
         </details>
 
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>Where are my notes stored? Can Ayengee Labs read them?</span>
             <span class="ml-4 link-telepath group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
@@ -262,8 +270,8 @@
           </p>
         </details>
 
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>How does Voice Dictation work? Is my audio sent to third-party servers?</span>
             <span class="ml-4 link-telepath group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
@@ -272,8 +280,8 @@
           </p>
         </details>
 
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>How does Google Drive Cloud Backup work?</span>
             <span class="ml-4 link-telepath group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
@@ -282,8 +290,8 @@
           </p>
         </details>
 
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>What happens if I have more than 3 custom project folders and my Pro subscription ends?</span>
             <span class="ml-4 link-telepath group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
@@ -292,8 +300,8 @@
           </p>
         </details>
 
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>Can I export my data if I want to switch apps?</span>
             <span class="ml-4 link-telepath group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
@@ -302,8 +310,8 @@
           </p>
         </details>
 
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>Are there advertisements in Telepath?</span>
             <span class="ml-4 link-telepath group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>

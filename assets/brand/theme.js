@@ -55,7 +55,7 @@
     var optionsHTML = THEMES.map(function (t) {
       return (
         '<button type="button" role="menuitemradio" aria-checked="false" data-theme-option="' + t.id + '" ' +
-        'class="theme-option-btn w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-left text-xs cursor-pointer">' +
+        'class="theme-option-btn w-full flex items-center justify-between px-3 py-2.5 min-h-[44px] rounded-xl text-left text-xs cursor-pointer">' +
           '<div class="flex items-center gap-2.5">' +
             '<span class="w-4 h-4 rounded-full inline-block flex-shrink-0 border" style="background:' + t.swatch + '; border-color:' + t.ring + ';"></span>' +
             '<div>' +
@@ -78,7 +78,7 @@
             '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>' +
           '</svg>' +
         '</button>' +
-        '<div role="menu" data-theme-menu class="theme-dropdown-panel hidden absolute right-0 mt-2 w-64 rounded-2xl p-2 z-50">' +
+        '<div role="menu" data-theme-menu class="theme-dropdown-panel hidden absolute right-0 mt-2 w-[min(16rem,calc(100vw-2rem))] rounded-2xl p-2 z-50">' +
           '<div class="px-3 py-1.5 text-[10px] font-mono uppercase tracking-wider text-t-muted">Visual Mood</div>' +
           optionsHTML +
         '</div>' +

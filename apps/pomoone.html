@@ -37,6 +37,14 @@
         <div data-theme-switcher></div>
       </div>
     </div>
+    <nav aria-label="Pomo-One sections" class="mobile-nav-strip md:hidden max-w-6xl w-full mx-auto flex items-center gap-5 text-xs font-medium pt-2.5 mt-2.5 border-t themed-divider overflow-x-auto">
+      <a href="#features" class="themed-nav-link whitespace-nowrap">Features</a>
+      <a href="#guide" class="themed-nav-link whitespace-nowrap">User Guide</a>
+      <a href="#faq" class="themed-nav-link whitespace-nowrap">FAQ</a>
+      <a href="/terms/pomoone.html" class="themed-nav-link whitespace-nowrap">Terms</a>
+      <a href="/privacy/pomoone.html" class="themed-nav-link whitespace-nowrap">Privacy</a>
+      <a href="/contact.html" class="link-pomo font-semibold whitespace-nowrap">Support</a>
+    </nav>
   </header>
 
   <main class="max-w-5xl w-full mx-auto px-4 sm:px-6 py-12 flex-grow">
@@ -51,7 +59,7 @@
           <p class="text-xs font-mono text-t-muted mt-1.5">Flagship Release &bull; Version 1.0.0 &bull; Package: com.pomoone.app</p>
         </div>
       </div>
-      <h1 class="text-4xl sm:text-5xl font-extrabold text-t-primary tracking-tight leading-tight">
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-t-primary tracking-tight leading-tight">
         Reclaim your deep focus.<br class="hidden sm:inline"> Zero distractions. Zero paywalls.
       </h1>
       <p class="text-xl sm:text-2xl link-pomo font-semibold mt-3">
@@ -62,14 +70,14 @@
       </p>
 
       <!-- CTA and Micro-trust -->
-      <div class="mt-8 flex flex-wrap items-center gap-3.5">
+      <div class="mt-8 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
         <a href="https://play.google.com/store/apps" class="px-7 py-3.5 bg-orange-600 hover:bg-orange-500 text-white font-semibold rounded-xl transition inline-block text-center shadow-lg shadow-orange-600/25">
           Get on Google Play &rarr;
         </a>
-        <a href="#features" class="btn-secondary px-6 py-3.5 font-semibold rounded-xl text-sm">
+        <a href="#features" class="btn-secondary px-6 py-3.5 font-semibold rounded-xl text-sm text-center">
           Explore Features
         </a>
-        <a href="/contact.html" class="btn-secondary px-6 py-3.5 font-semibold rounded-xl text-sm link-pomo">
+        <a href="/contact.html" class="btn-secondary px-6 py-3.5 font-semibold rounded-xl text-sm text-center link-pomo">
           Support &amp; Contact
         </a>
       </div>
@@ -149,7 +157,7 @@
         <p class="text-t-secondary mt-2 text-sm">One upfront purchase on Google Play. Zero recurring monthly fees, zero ads, zero locked features.</p>
       </div>
 
-      <div class="themed-card max-w-md mx-auto p-8 rounded-3xl relative text-center" style="border-color: var(--badge-border-pomo);">
+      <div class="themed-card max-w-md mx-auto p-6 sm:p-8 rounded-3xl relative text-center" style="border-color: var(--badge-border-pomo);">
         <span class="inline-block bg-orange-600 text-white text-[11px] font-mono uppercase tracking-wider px-3 py-1 rounded-full mb-4">
           Complete Professional License
         </span>
@@ -209,7 +217,7 @@
           <p class="text-sm leading-relaxed mb-3">
             Switch between three minimalist clock faces at the top of the Clock screen:
           </p>
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs mb-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs mb-4">
             <div class="themed-card-sub p-3.5 rounded-xl">
               <strong class="text-t-primary block mb-1">Radial Arc Clock</strong>
               <p>Drag along the Outer Ring to scrub Focus (1&ndash;120m); drag along the Inner Ring for Break (1&ndash;30m).</p>
@@ -218,7 +226,7 @@
               <strong class="text-t-primary block mb-1">Dot Matrix Grid</strong>
               <p>60 luminous points extinguish sequentially. Drag vertically for Focus; horizontally for Break.</p>
             </div>
-            <div class="themed-card-sub p-3.5 rounded-xl">
+            <div class="themed-card-sub p-3.5 rounded-xl sm:col-span-2 lg:col-span-1">
               <strong class="text-t-primary block mb-1">Horizon Vessel</strong>
               <p>A calm reservoir of time. Drag vertically to adjust Focus; horizontally to adjust Break.</p>
             </div>
@@ -275,8 +283,8 @@
       </div>
 
       <div class="space-y-4">
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>Why is there no subscription or paywall in Pomo-One?</span>
             <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
@@ -285,8 +293,8 @@
           </p>
         </details>
 
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>Does Pomo-One require an active internet connection?</span>
             <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
@@ -295,8 +303,8 @@
           </p>
         </details>
 
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>How is authentication and Google account licensing handled?</span>
             <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
@@ -305,8 +313,8 @@
           </p>
         </details>
 
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>Can I use the app in one language and keep the clock in another numeral system?</span>
             <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
@@ -315,8 +323,8 @@
           </p>
         </details>
 
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>Can I use Pomo-One on a tilted desk stand or charging dock?</span>
             <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
@@ -325,8 +333,8 @@
           </p>
         </details>
 
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>What happens if I pick up my phone during a focus session?</span>
             <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
@@ -335,8 +343,8 @@
           </p>
         </details>
 
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>What if I need emergency calls during deep work?</span>
             <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
@@ -345,8 +353,8 @@
           </p>
         </details>
 
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>Will keeping the screen on drain my phone battery?</span>
             <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
@@ -355,8 +363,8 @@
           </p>
         </details>
 
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>How is the Focus Score calculated?</span>
             <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
@@ -365,8 +373,8 @@
           </p>
         </details>
 
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>What happens if the app is force-closed or swiped away during a session?</span>
             <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
@@ -375,8 +383,8 @@
           </p>
         </details>
 
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>Can I adjust sound volume without opening the Settings screen?</span>
             <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
@@ -385,8 +393,8 @@
           </p>
         </details>
 
-        <details class="themed-details group themed-card rounded-2xl p-6">
-          <summary class="flex items-center justify-between cursor-pointer font-bold text-t-primary text-base">
+        <details class="themed-details group themed-card rounded-2xl p-4 sm:p-6">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-bold text-t-primary text-sm sm:text-base">
             <span>Are there advertisements or tracking SDKs in Pomo-One?</span>
             <span class="ml-4 link-pomo group-open:rotate-180 transition-transform">&#9660;</span>
           </summary>
