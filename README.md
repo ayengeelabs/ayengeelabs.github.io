@@ -33,5 +33,5 @@ This repository hosts the official website, engineering services showcase, produ
 
 ## Brand & Theme System
 - **Logo Assets** (`assets/brand/`): True cropped, bicubic-resampled transparent PNGs derived from `assets/Company_assets/logo/512_clean.png` (`logo-32.png`, `logo-64.png`, `logo-128.png`, `logo-512.png`).
-- **4-Mood Theme Switcher** (`assets/brand/theme.css`, `assets/brand/theme.js`): Site-wide CSS-variable theme switcher (`Midnight Obsidian` default, `Warm Slate & Oatmeal`, `Minimalist Cool Frost`, `Warm Editorial Sand`) persisted via `localStorage` with logo-matched cyan/azure brand accents.
+- **4-Mood Theme Switcher** (`assets/brand/theme.css`, `assets/brand/theme.js`): Site-wide CSS-variable theme switcher (`Warm Slate & Oatmeal` default, `Minimalist Cool Frost`, `Warm Editorial Sand`, `Midnight Obsidian`) persisted via `localStorage` with logo-matched cyan/azure brand accents.
 - **Tech Stack**: Semantic HTML5, Tailwind CSS CDN, zero build step.

@@ -1,8 +1,7 @@
 /* Ayengee Labs — Shared Design System & 4-Mood Theme Engine */
 /* Brand palette derived from official logo: Cyan #01EBFB → Azure #1A80EB → Indigo #2829AB → Navy #182363 */
 
-:root,
-[data-theme="default"] {
+[data-theme="midnight-obsidian"] {
   --color-scheme: dark;
   --bg-canvas: #0B0D13;
   --bg-section-alt: rgba(255, 255, 255, 0.02);
@@ -91,6 +90,7 @@
   --cta-border: rgba(56, 189, 248, 0.3);
 }
 
+:root,
 [data-theme="warm-slate"] {
   --color-scheme: light;
   --bg-canvas: #F8F9FA;

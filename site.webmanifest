@@ -4,7 +4,7 @@
   "description": "Engineering privacy-first mobile applications and high-efficiency AI systems.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0B0D13",
+  "background_color": "#F8F9FA",
   "theme_color": "#1A80EB",
   "icons": [
     {

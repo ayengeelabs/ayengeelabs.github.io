@@ -2,25 +2,27 @@
 (function () {
   const STORAGE_KEY = 'ayengee-theme';
   const THEMES = [
-    { id: 'default', label: 'Midnight Obsidian', short: 'Default', desc: 'Default Dark Mode', swatch: '#0B0D13', ring: '#475569' },
-    { id: 'warm-slate', label: 'Warm Slate & Oatmeal', short: 'Warm Slate', desc: '2026 Crisp Light', swatch: '#F8F9FA', ring: '#CBD5E1' },
+    { id: 'warm-slate', label: 'Warm Slate & Oatmeal', short: 'Warm Slate', desc: 'Default Light Mode', swatch: '#F8F9FA', ring: '#CBD5E1' },
     { id: 'cool-frost', label: 'Minimalist Cool Frost', short: 'Cool Frost', desc: 'Nordic Ice Light', swatch: '#F0F4F8', ring: '#93C5FD' },
-    { id: 'editorial-sand', label: 'Warm Editorial Sand', short: 'Editorial Sand', desc: 'Warm Linen Light', swatch: '#FAF7F2', ring: '#D6D3D1' }
+    { id: 'editorial-sand', label: 'Warm Editorial Sand', short: 'Editorial Sand', desc: 'Warm Linen Light', swatch: '#FAF7F2', ring: '#D6D3D1' },
+    { id: 'midnight-obsidian', label: 'Midnight Obsidian', short: 'Midnight', desc: 'Dark Mode', swatch: '#0B0D13', ring: '#475569' }
   ];
 
+  const DEFAULT_THEME = 'warm-slate';
   const VALID_IDS = new Set(THEMES.map(function (t) { return t.id; }));
 
   function getSavedTheme() {
     try {
       var v = localStorage.getItem(STORAGE_KEY);
-      return VALID_IDS.has(v) ? v : 'default';
+      if (v === 'default') return DEFAULT_THEME;
+      return VALID_IDS.has(v) ? v : DEFAULT_THEME;
     } catch (e) {
-      return 'default';
+      return DEFAULT_THEME;
     }
   }
 
   function applyTheme(themeId) {
-    var next = VALID_IDS.has(themeId) ? themeId : 'default';
+    var next = VALID_IDS.has(themeId) ? themeId : DEFAULT_THEME;
     document.documentElement.setAttribute('data-theme', next);
     try {
       localStorage.setItem(STORAGE_KEY, next);
@@ -71,7 +73,7 @@
         '<button type="button" data-theme-toggle aria-haspopup="menu" aria-expanded="false" aria-label="Change color theme" ' +
         'class="theme-switcher-btn inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-medium cursor-pointer whitespace-nowrap">' +
           '<span data-theme-swatch-current class="w-3 h-3 rounded-full border inline-block flex-shrink-0"></span>' +
-          '<span class="hidden sm:inline" data-theme-label>Default</span>' +
+          '<span class="hidden sm:inline" data-theme-label>Warm Slate</span>' +
           '<svg class="w-3.5 h-3.5 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">' +
             '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>' +
           '</svg>' +
